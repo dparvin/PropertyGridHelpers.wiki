@@ -9,41 +9,6 @@ Generic version of Enum Text Converter
 **Namespace:** <a href="47340f83-a85e-140f-1a32-2c7426b456f5">PropertyGridHelpers.Converters</a>  
 **Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+a681a072c5ae61baab02aed909d1baa35f16ae17
 
-**C#**
-``` C#
-public class EnumTextConverter<T> : EnumTextConverter
-where T : Enum
-
-```
-**VB**
-``` VB
-Public Class EnumTextConverter(Of T As Enum)
-	Inherits EnumTextConverter
-```
-**C++**
-``` C++
-generic<typename T>
-where T : Enum
-public ref class EnumTextConverter : public EnumTextConverter
-```
-**F#**
-``` F#
-type EnumTextConverter<'T when 'T : Enum> = 
-    class
-        inherit EnumTextConverter
-    end
-```
-**J#**
-``` J#
-J# supports the use of generic APIs, but not the declaration of new ones.
-```
-**X#**
-``` X#
- CLASS EnumTextConverter<T> INHERIT EnumTextConverter
-WHERE T : Enum
-
-```
-
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter" target="_blank" rel="noopener noreferrer">TypeConverter</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.enumconverter" target="_blank" rel="noopener noreferrer">EnumConverter</a>  →  <a href="54943335-1067-9956-d948-87b7b16292c8">EnumTextConverter</a>  →  EnumTextConverter(T)</td></tr>
 </table>
 

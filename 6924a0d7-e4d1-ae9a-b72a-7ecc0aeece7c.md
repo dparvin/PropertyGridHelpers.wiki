@@ -9,38 +9,6 @@ Generic class for dealing with a list of items of a specific type
 **Namespace:** <a href="55b08ecb-508b-2ac2-ccf8-f0a0f5119782">PropertyGridHelpers.UIEditors</a>  
 **Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+a681a072c5ae61baab02aed909d1baa35f16ae17
 
-**C#**
-``` C#
-public class CollectionUIEditor<T> : CollectionEditor
-
-```
-**VB**
-``` VB
-Public Class CollectionUIEditor(Of T)
-	Inherits CollectionEditor
-```
-**C++**
-``` C++
-generic<typename T>
-public ref class CollectionUIEditor : public CollectionEditor
-```
-**F#**
-``` F#
-type CollectionUIEditor<'T> = 
-    class
-        inherit CollectionEditor
-    end
-```
-**J#**
-``` J#
-J# supports the use of generic APIs, but not the declaration of new ones.
-```
-**X#**
-``` X#
- CLASS CollectionUIEditor<T> INHERIT CollectionEditor
-
-```
-
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.drawing.design.uitypeeditor" target="_blank" rel="noopener noreferrer">UITypeEditor</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.design.collectioneditor" target="_blank" rel="noopener noreferrer">CollectionEditor</a>  →  CollectionUIEditor(T)</td></tr>
 </table>
 

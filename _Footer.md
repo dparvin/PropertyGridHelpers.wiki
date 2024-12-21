@@ -1,6 +1,6 @@
-﻿A Sandcastle Documented Class Library
+﻿PropertyGridHelpers Documenation
 
 
 
 
-Send comments on this topic to [](mailto:?Subject=A%20Sandcastle%20Documented%20Class%20Library)
+Send comments on this topic to [](mailto:?Subject=PropertyGridHelpers%20Documenation)
