@@ -7,7 +7,7 @@ Generic class for dealing with a list of items of a specific type
 
 ## Definition
 **Namespace:** <a href="55b08ecb-508b-2ac2-ccf8-f0a0f5119782">PropertyGridHelpers.UIEditors</a>  
-**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+a681a072c5ae61baab02aed909d1baa35f16ae17
+**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+dc4023b657594251e632a9d3692c27503abe764e
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.drawing.design.uitypeeditor" target="_blank" rel="noopener noreferrer">UITypeEditor</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.design.collectioneditor" target="_blank" rel="noopener noreferrer">CollectionEditor</a>  →  CollectionUIEditor(T)</td></tr>
 </table>

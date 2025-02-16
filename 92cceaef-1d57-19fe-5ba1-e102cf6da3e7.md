@@ -7,7 +7,7 @@ Initializes a new instance of the <a href="6924a0d7-e4d1-ae9a-b72a-7ecc0aeece7c"
 
 ## Definition
 **Namespace:** <a href="55b08ecb-508b-2ac2-ccf8-f0a0f5119782">PropertyGridHelpers.UIEditors</a>  
-**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+a681a072c5ae61baab02aed909d1baa35f16ae17
+**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+dc4023b657594251e632a9d3692c27503abe764e
 
 ## See Also
 

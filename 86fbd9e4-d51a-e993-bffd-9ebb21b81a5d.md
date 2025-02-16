@@ -7,7 +7,7 @@ Generic version of Enum Text Converter
 
 ## Definition
 **Namespace:** <a href="47340f83-a85e-140f-1a32-2c7426b456f5">PropertyGridHelpers.Converters</a>  
-**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+a681a072c5ae61baab02aed909d1baa35f16ae17
+**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+dc4023b657594251e632a9d3692c27503abe764e
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter" target="_blank" rel="noopener noreferrer">TypeConverter</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.enumconverter" target="_blank" rel="noopener noreferrer">EnumConverter</a>  →  <a href="54943335-1067-9956-d948-87b7b16292c8">EnumTextConverter</a>  →  EnumTextConverter(T)</td></tr>
 </table>
@@ -148,8 +148,8 @@ This converter is used to display specialized text in the PropertyGrid where the
 <td><a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter.getstandardvalues#system-componentmodel-typeconverter-getstandardvalues" target="_blank" rel="noopener noreferrer">GetStandardValues()</a></td>
 <td>Returns a collection of standard values from the default context for the data type this type converter is designed for.<br />(Inherited from <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter" target="_blank" rel="noopener noreferrer">TypeConverter</a>)</td></tr>
 <tr>
-<td><a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.enumconverter.getstandardvalues#system-componentmodel-enumconverter-getstandardvalues(system-componentmodel-itypedescriptorcontext)" target="_blank" rel="noopener noreferrer">GetStandardValues(ITypeDescriptorContext)</a></td>
-<td>Gets a collection of standard values for the data type this validator is designed for.<br />(Inherited from <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.enumconverter" target="_blank" rel="noopener noreferrer">EnumConverter</a>)</td></tr>
+<td><a href="d1dde223-5901-c53d-4df2-3186c1acfef1">GetStandardValues(ITypeDescriptorContext)</a></td>
+<td>Gets the standard values.<br />(Inherited from <a href="54943335-1067-9956-d948-87b7b16292c8">EnumTextConverter</a>)</td></tr>
 <tr>
 <td><a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter.getstandardvaluesexclusive#system-componentmodel-typeconverter-getstandardvaluesexclusive" target="_blank" rel="noopener noreferrer">GetStandardValuesExclusive()</a></td>
 <td>Returns whether the collection of standard values returned from <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter.getstandardvalues#system-componentmodel-typeconverter-getstandardvalues" target="_blank" rel="noopener noreferrer">GetStandardValues()</a> is an exclusive list.<br />(Inherited from <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter" target="_blank" rel="noopener noreferrer">TypeConverter</a>)</td></tr>

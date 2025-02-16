@@ -17,6 +17,15 @@ PropertyGridHelpers is a .NET library designed to enhance and extend the functio
 <td><a href="47340f83-a85e-140f-1a32-2c7426b456f5">PropertyGridHelpers.Converters</a></td>
 <td /></tr>
 <tr>
+<td><a href="9764195c-b3cb-7cab-5c6b-9969018a1825">PropertyGridHelpers.Enums</a></td>
+<td /></tr>
+<tr>
+<td><a href="c973ff91-39dc-5d44-ddd3-101fdafdba09">PropertyGridHelpers.Support</a></td>
+<td /></tr>
+<tr>
+<td><a href="a7336de5-9c2d-ed12-67c5-014c09a7dfcb">PropertyGridHelpers.TypeDescriptors</a></td>
+<td /></tr>
+<tr>
 <td><a href="55b08ecb-508b-2ac2-ccf8-f0a0f5119782">PropertyGridHelpers.UIEditors</a></td>
 <td /></tr>
 </table>
