@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2024.12.15.0" projectFile="C:\Projects\Repos\dparvin\PropertyGridHelpers\Code\Sandcastle\PropertyGridHelpers.shfbproj" started="2/16/2025 1:00:12 AM">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2024.12.15.0" projectFile="C:\Projects\Repos\dparvin\PropertyGridHelpers\Code\Sandcastle\PropertyGridHelpers.shfbproj" started="2/16/2025 1:40:17 AM">
 <buildStep step="Initializing">
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
 Locating components in the following folder(s):
@@ -33,20 +33,20 @@ Generating shared content files (en-US, English (United States))...
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0436
+    Last step completed in 00:00:00.0160
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-44af4dfb-eb7a-4efc-9a35-646282d7fab4.proj]
-Build started 2/16/2025 1:00:14 AM.
+[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-67f783ef-35f7-49e8-8cdf-96cc6c914c3d.proj]
+Build started 2/16/2025 1:40:18 AM.
 
-Project &quot;C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-44af4dfb-eb7a-4efc-9a35-646282d7fab4.proj&quot; on node 1 (default targets).
+Project &quot;C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-67f783ef-35f7-49e8-8cdf-96cc6c914c3d.proj&quot; on node 1 (default targets).
 PrepareForBuild:
   Creating directory &quot;obj\Debug\&quot;.
 GenerateRefInfo:
   Microsoft.Build (v17.13.9+e0f243f1e205c45b3b04097facd9948a881f9047)
   c Microsoft Corporation. All rights reserved.
-MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Projects\Repos\dparvin\PropertyGridHelpers\Code\PropertyGridHelpers\bin\Debug\net472\PropertyGridHelpers.dll&#39; does not exist or could not be loaded.  Source context information is unavailable. [C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-44af4dfb-eb7a-4efc-9a35-646282d7fab4.proj]
+MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\Projects\Repos\dparvin\PropertyGridHelpers\Code\PropertyGridHelpers\bin\Debug\net472\PropertyGridHelpers.dll&#39; does not exist or could not be loaded.  Source context information is unavailable. [C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-67f783ef-35f7-49e8-8cdf-96cc6c914c3d.proj]
   Loaded 1 assemblies for reflection and 2 dependency assemblies.
   Using framework redirect &#39;System.Design, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Design, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
@@ -57,29 +57,29 @@ MRefBuilder : warning : The program database (PDB) file associated with &#39;C:\
   Wrote information on 7 namespaces, 23 types, and 101 members
   Merging duplicate type and member information
   Merged 0 duplicate type(s) and 0 duplicate member(s)
-Done Building Project &quot;C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-44af4dfb-eb7a-4efc-9a35-646282d7fab4.proj&quot; (default targets).
-    Last step completed in 00:00:01.8331
+Done Building Project &quot;C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\GenerateRefInfo-67f783ef-35f7-49e8-8cdf-96cc6c914c3d.proj&quot; (default targets).
+    Last step completed in 00:00:01.3900
 </buildStep>
 <buildStep step="ApplyDocumentModel">
 Applying document model to reflection output...
-    Last step completed in 00:00:00.2409
+    Last step completed in 00:00:00.1809
 </buildStep>
 <buildStep step="AddNamespaceGroups">
 Adding namespace group entries...
 Added 0 namespace group entries
-    Last step completed in 00:00:00.2471
+    Last step completed in 00:00:00.1773
 </buildStep>
 <buildStep step="AddApiTopicFilenames">
 Adding topic filenames to API members...
-    Last step completed in 00:00:00.2356
+    Last step completed in 00:00:00.1719
 </buildStep>
 <buildStep step="GenerateApiTopicManifest">
 Generating API topic manifest...
-    Last step completed in 00:00:00.1838
+    Last step completed in 00:00:00.1593
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:00.0394
+    Last step completed in 00:00:00.0320
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -93,28 +93,27 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file for API content...
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.0491
+    Last step completed in 00:00:00.0431
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
-    Last step completed in 00:00:00.3135
+    Last step completed in 00:00:00.2636
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
-    Last step completed in 00:00:00.0022
+    Last step completed in 00:00:00.0024
 </buildStep>
 <buildStep step="MergeCustomConfigs">
 Merging custom build component configurations
 C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\BuildAssembler.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00.0426
+    Last step completed in 00:00:00.0264
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
 Loading configuration...
 Processing topics...
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.Attributes] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.EnumImageAttribute.Exists(System.Enum)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.EnumImageAttribute.Get(System.Enum)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.EnumImageAttribute.GetEnumImage(System.Enum)] Missing &lt;returns&gt; documentation
@@ -123,26 +122,20 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.En
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.EnumTextAttribute.Get(System.Enum)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Exists(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Get(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.Controls] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(PropertyGridHelpers.Controls.FlagCheckedListBoxItem)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(System.Int32,System.String)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Controls.FlagCheckedListBox.GetCurrentValue] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.Converters] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.EnumTextConverter.GetStandardValues(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Converters.TypeConverter`1.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.Enums] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.Support] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Support.Support.GetFileExtension(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Support.Support.GetResourcePath(System.ComponentModel.ITypeDescriptorContext,System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.Support.Support.GetResourcesNames(System.Type)] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.TypeDescriptors] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.GetService(System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.OnComponentChanging] Missing &lt;returns&gt; documentation
-SHFB: Warning BE0066: ShowMissingComponent: [N:PropertyGridHelpers.UIEditors] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.CollectionUIEditor`1.CreateInstance(System.Type)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.EditValue(System.ComponentModel.ITypeDescriptorContext,System.IServiceProvider,System.Object)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.GetEditStyle(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
@@ -154,11 +147,11 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.Ima
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetPaintValueSupported(System.ComponentModel.ITypeDescriptorContext)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetTargetSizes(System.Drawing.Bitmap,System.Drawing.Rectangle)] Missing &lt;returns&gt; documentation
 Processed 194 topic(s)
-39 warning(s)
+32 warning(s)
 CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 8 of 15.
 CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 6 of 30.
 SaveComponent: Waiting for the document writer task to finish (2 Markdown API file(s) remaining)...
-    Last step completed in 00:00:10.2860
+    Last step completed in 00:00:08.0801
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -168,26 +161,26 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdo
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertSecurity.png -&gt; C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\Output\Markdown\media\AlertSecurity.png
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\media\AlertToDo.png -&gt; C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\Output\Markdown\media\AlertToDo.png
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Markdown\MarkdownContent\_Footer.md -&gt; C:\Projects\Repos\dparvin\PropertyGridHelpers.wiki\Working\Output\Markdown\_Footer.md
-    Last step completed in 00:00:00.0200
+    Last step completed in 00:00:00.0150
 </buildStep>
 <buildStep step="GenerateHelpProject">
 Executing informational Generate Help Project build step for plug-ins (not used for Markdown)
-    Last step completed in 00:00:00.0000
+    Last step completed in 00:00:00.0010
 </buildStep>
 <buildStep step="CompilingHelpFile">
 Generating markdown content...
 Finished generating 194 topics
 Copying content to output folder...
 Finished copying 202 files
-    Last step completed in 00:00:01.4493
+    Last step completed in 00:00:00.9976
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0773
+    Last step completed in 00:00:00.0554
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2/16/2025 1:00:29 AM.  Total time: 00:00:16.4965
+Build completed successfully at 2/16/2025 1:40:30 AM.  Total time: 00:00:13.0026
 
 </buildStep>
 </shfbBuild>

@@ -7,7 +7,7 @@ Generic version of Enum Text Converter
 
 ## Definition
 **Namespace:** <a href="47340f83-a85e-140f-1a32-2c7426b456f5">PropertyGridHelpers.Converters</a>  
-**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+dc4023b657594251e632a9d3692c27503abe764e
+**Assembly:** PropertyGridHelpers (in PropertyGridHelpers.dll) Version: 1.0.0+fbf3d0b3a24694ca8a461a71c6045e2d0cee3558
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.typeconverter" target="_blank" rel="noopener noreferrer">TypeConverter</a>  →  <a href="https://learn.microsoft.com/dotnet/api/system.componentmodel.enumconverter" target="_blank" rel="noopener noreferrer">EnumConverter</a>  →  <a href="54943335-1067-9956-d948-87b7b16292c8">EnumTextConverter</a>  →  EnumTextConverter(T)</td></tr>
 </table>
