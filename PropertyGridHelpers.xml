@@ -1,0 +1,1199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<doc>
+  <assembly>
+    <name>PropertyGridHelpers</name>
+  </assembly>
+  <members>
+    <member name="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute">
+      <summary>
+            Attribute to point to a different property that contains the path to the resource
+            </summary>
+      <param name="pathPropertyName">Name of the path property.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute.#ctor(System.String)">
+      <summary>
+            Attribute to point to a different property that contains the path to the resource
+            </summary>
+      <param name="pathPropertyName">Name of the path property.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> class.
+            </remarks>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute.PathPropertyName">
+      <summary>
+            Gets the name of the path property.
+            </summary>
+      <value>
+            The name of the path property.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.EnumImageAttribute">
+      <summary>
+            Apply an image to an Enum item for use in a property page
+            </summary>
+      <remarks>
+            Apply this attribute to an Enum item to associate an image with the item and then apply 
+            the ImageTextUIEditor to a property in your class to display the image in a property grid.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor(PropertyGridHelpers.Enums.ImageLocation)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            </summary>
+      <param name="imageLocation">The image location.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor(System.String,PropertyGridHelpers.Enums.ImageLocation)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            </summary>
+      <param name="text">The text.</param>
+      <param name="imageLocation">The image location.</param>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.EnumImageAttribute.EnumImage">
+      <summary>
+            Gets the name of the image associated with the Enum item.
+            </summary>
+      <value>
+            The Enum text.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.Exists(System.Enum)">
+      <summary>
+            Exists the specified value.
+            </summary>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.Exists(System.Enum)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.Get(System.Enum)">
+      <summary>
+            Gets the enum image attribute.
+            </summary>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.Get(System.Enum)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.GetEnumImage(System.Enum)">
+      <summary>
+            Gets the enum image.
+            </summary>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.GetEnumImage(System.Enum)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.EnumImageAttribute.ImageLocation">
+      <summary>
+            Gets the image location.
+            </summary>
+      <value>
+            The image location.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.EnumTextAttribute">
+      <summary>
+            Apply text to an Enum for use in a property page
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.#ctor(System.String)">
+      <summary>
+            Apply text to an Enum for use in a property page
+            </summary>
+      <param name="text">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>param</parameter>
+            <parameter>text</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.#ctor(System.String)</parameter>
+          </include>
+        </markup>
+      </param>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.EnumTextAttribute.EnumText">
+      <summary>
+            Gets the Enum text.
+            </summary>
+      <value>
+            The Enum text.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.Exists(System.Enum)">
+      <summary>
+            Exists the specified value.
+            </summary>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.Exists(System.Enum)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.Get(System.Enum)">
+      <summary>
+            Gets the enum image attribute.
+            </summary>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.Get(System.Enum)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.FileExtensionAttribute">
+      <summary>
+            File Extension Attribute for modifying the way that resources are loaded 
+            into the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+      <param name="propertyName">Name of the property to get the file extension from.</param>
+      <remarks>
+            When this is used on a property to point to an enum that is used to get an image,
+            then this attribute points to a property that contains the file extension. This will 
+            work in conjunction with the <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> or the
+            <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> and the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> to
+            form the overall name of the resource to load.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.FileExtensionAttribute.#ctor(System.String)">
+      <summary>
+            File Extension Attribute for modifying the way that resources are loaded 
+            into the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+      <param name="propertyName">Name of the property to get the file extension from.</param>
+      <remarks>
+            When this is used on a property to point to an enum that is used to get an image,
+            then this attribute points to a property that contains the file extension. This will 
+            work in conjunction with the <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> or the
+            <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> and the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> to
+            form the overall name of the resource to load.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Exists(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            Exists the specified value.
+            </summary>
+      <param name="context">The context.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Exists(System.ComponentModel.ITypeDescriptorContext)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Get(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            Gets the File Extension Attribute from the enum value.
+            </summary>
+      <param name="context">The context.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.FileExtensionAttribute.Get(System.ComponentModel.ITypeDescriptorContext)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.FileExtensionAttribute.PropertyName">
+      <summary>
+            Gets the name of the property.
+            </summary>
+      <value>
+            The name of the property.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute">
+      <summary>
+            Attribute for localized category names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute.#ctor(System.String,System.Type)">
+      <summary>
+            Attribute for localized category names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute">
+      <summary>
+            Attribute for localized descriptions.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute.#ctor(System.String,System.Type)">
+      <summary>
+            Attribute for localized descriptions.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute">
+      <summary>
+            Attribute for localized display names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute.#ctor(System.String,System.Type)">
+      <summary>
+            Attribute for localized display names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute">
+      <summary>
+            Attribute for localized display names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute.#ctor(System.String,System.Type)">
+      <summary>
+            Attribute for localized display names.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.ResourcePathAttribute">
+      <summary>
+            Attribute to give parameters to the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class
+            </summary>
+      <param name="resourcePath">The path to the resources where the images are stored</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.ResourcePathAttribute.#ctor(System.String)">
+      <summary>
+            Attribute to give parameters to the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class
+            </summary>
+      <param name="resourcePath">The path to the resources where the images are stored</param>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.ResourcePathAttribute.ResourcePath">
+      <summary>
+            Gets the resource path.
+            </summary>
+      <value>
+            The resource path.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.Controls.FlagCheckedListBox">
+      <summary>
+            Control Combo box which is used to select multiple elements of a
+            flag Enum.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Controls.FlagCheckedListBox" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(PropertyGridHelpers.Controls.FlagCheckedListBoxItem)">
+      <summary>
+            Adds the specified item.
+            </summary>
+      <param name="item">The item.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(PropertyGridHelpers.Controls.FlagCheckedListBoxItem)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(System.Int32,System.String)">
+      <summary>
+            Adds the specified value.
+            </summary>
+      <param name="v">The value.</param>
+      <param name="c">The caption.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Controls.FlagCheckedListBox.Add(System.Int32,System.String)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.Clear">
+      <summary>
+            Clears this instance.
+            </summary>
+    </member>
+    <member name="P:PropertyGridHelpers.Controls.FlagCheckedListBox.Converter">
+      <summary>
+            Gets or sets the converter.
+            </summary>
+      <value>
+            The converter.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.Dispose(System.Boolean)">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+      <param name="disposing">
+        <c>true</c> to release both managed and unmanaged resources; <c>false</c> to release only unmanaged resources.</param>
+    </member>
+    <member name="P:PropertyGridHelpers.Controls.FlagCheckedListBox.EnumValue">
+      <summary>
+            Gets or sets the enum value.
+            </summary>
+      <value>
+            The enum value.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.GetCurrentValue">
+      <summary>
+            Gets the current value.
+            </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Controls.FlagCheckedListBox.GetCurrentValue</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.OnItemCheck(System.Windows.Forms.ItemCheckEventArgs)">
+      <summary>
+            Raises the <see cref="E:System.Windows.Forms.CheckedListBox.ItemCheck" /> event.
+            </summary>
+      <param name="ice">The <see cref="T:System.Windows.Forms.ItemCheckEventArgs" /> instance containing the event data.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.UpdateCheckedItems(PropertyGridHelpers.Controls.FlagCheckedListBoxItem,System.Windows.Forms.CheckState)">
+      <summary>
+            Updates items in the CheckListBox
+            </summary>
+      <param name="composite">The item that was checked/unchecked</param>
+      <param name="cs">The check state of that item</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBox.UpdateCheckedItems(System.Int32)">
+      <summary>
+            Checks/Unchecks items depending on the give bit value
+            </summary>
+      <param name="value">The value.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Controls.FlagCheckedListBoxItem">
+      <summary>
+            Represents an item in the CheckListBox
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.#ctor(System.Int32,System.String)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Controls.FlagCheckedListBoxItem" /> class.
+            </summary>
+      <param name="v">The value.</param>
+      <param name="c">The caption.</param>
+    </member>
+    <member name="P:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.Caption">
+      <summary>
+            Gets the caption.
+            </summary>
+      <value>
+            The caption.
+            </value>
+    </member>
+    <member name="P:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.IsFlag">
+      <summary>
+            Returns true if the value corresponds to a single bit being set
+            </summary>
+      <value>
+        <c>true</c> if this instance is flag; otherwise, <c>false</c>.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.IsMemberFlag(PropertyGridHelpers.Controls.FlagCheckedListBoxItem)">
+      <summary>
+            Returns true if this value is a member of the composite bit value
+            </summary>
+      <param name="composite">The composite.</param>
+      <returns>
+        <c>true</c> if [is member flag] [the specified composite]; otherwise, <c>false</c>.
+            </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.ToString">
+      <summary>
+            Returns a <see cref="T:System.String" /> that represents this instance.
+            </summary>
+      <returns>
+            A <see cref="T:System.String" /> that represents this instance.
+            </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.Controls.FlagCheckedListBoxItem.Value">
+      <summary>
+            Gets or sets the value.
+            </summary>
+      <value>
+            The value.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.Converters.EnumTextConverter">
+      <summary>
+            Enum Text Converter
+            </summary>
+      <remarks>
+            This converter is used to display specialized text in the PropertyGrid
+            where the text is tied to the elements of an Enum.  Use the
+            <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" /> to attach the text to the Enum
+            elements.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.#ctor(System.Type)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Converters.EnumTextConverter" /> class.
+            </summary>
+      <param name="type">The type.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+      <summary>
+            Determines whether this instance can convert from the specified context.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="sourceType">Type of the source.</param>
+      <returns>
+        <c>true</c> if this instance can convert from the specified context; otherwise, <c>false</c>.
+            </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+      <summary>
+            Determines whether this instance can convert to the specified context.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="destinationType">Type of the destination.</param>
+      <returns>
+        <c>true</c> if this instance can convert to the specified context; otherwise, <c>false</c>.
+            </returns>
+      <exception cref="T:System.ArgumentNullException">
+            context
+            or
+            destinationType
+            </exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object)">
+      <summary>
+            Converts from String or int to Enum.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="culture">The culture.</param>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentException">The value is expected to be a string or an int. - value</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)">
+      <summary>
+            Converts to an int or string from an enum.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="culture">The culture.</param>
+      <param name="value">The value.</param>
+      <param name="destinationType">Type of the destination.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.EnumTextConverter.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentException">value is expected to be of type {_enumType}. - value</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.Dispose">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.Dispose(System.Boolean)">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+      <param name="disposing">
+        <c>true</c> to release both managed and unmanaged resources; <c>false</c> to release only unmanaged resources.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter.GetStandardValues(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            Gets the standard values.
+            </summary>
+      <param name="context">The context.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.EnumTextConverter.GetStandardValues(System.ComponentModel.ITypeDescriptorContext)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="T:PropertyGridHelpers.Converters.EnumTextConverter`1">
+      <summary>
+            Generic version of Enum Text Converter
+            </summary>
+      <typeparam name="T"></typeparam>
+      <remarks>
+            This converter is used to display specialized text in the PropertyGrid
+            where the text is tied to the elements of an Enum.  Use the
+            <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" /> to attach the text to the Enum
+            elements.
+            It uses the specified enum type set as a generic type for the class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.EnumTextConverter`1.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Converters.EnumTextConverter" /> class.
+            </summary>
+    </member>
+    <member name="T:PropertyGridHelpers.Converters.TypeConverter`1">
+      <summary>
+            Convert a type to another type.  Used for expandable objects.
+            </summary>
+      <typeparam name="T">type to convert to or from</typeparam>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.#ctor">
+      <summary>
+        <markup>
+          <include item="SMCAutoDocConstructor">
+            <parameter>PropertyGridHelpers.Converters.TypeConverter`1</parameter>
+          </include>
+        </markup>
+      </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+      <summary>
+            Determines whether this instance can convert from the specified context.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="sourceType">Type of the source.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertFrom(System.ComponentModel.ITypeDescriptorContext,System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+      <summary>
+            Determines whether this instance can convert to the specified context.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="destinationType">Type of the destination.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.TypeConverter`1.CanConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)">
+      <summary>
+            Converts to.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="culture">The culture.</param>
+      <param name="value">The value.</param>
+      <param name="destinationType">Type of the destination.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Converters.TypeConverter`1.ConvertTo(System.ComponentModel.ITypeDescriptorContext,System.Globalization.CultureInfo,System.Object,System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.Dispose">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Converters.TypeConverter`1.Dispose(System.Boolean)">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+      <param name="disposing">
+        <c>true</c> to release both managed and unmanaged resources; <c>false</c> to release only unmanaged resources.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.Enums.ImageLocation">
+      <summary>
+            Select the location to look for the image to display
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.Enums.ImageLocation.Embedded">
+      <summary>
+            The image is an embedded resource
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.Enums.ImageLocation.Resource">
+      <summary>
+            The image is a resource in the project properties
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.Enums.ImageLocation.File">
+      <summary>
+            The image is a file in a relative path to the project
+            </summary>
+    </member>
+    <member name="T:PropertyGridHelpers.Support.Support">
+      <summary>
+            Functions used to Support the processes provided by the PropertyGridHelpers library.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.CheckResourceType(System.Reflection.Assembly)">
+      <summary>
+             Analyzes the resources embedded within a given assembly and prints details 
+             about their type and structure.
+             </summary>
+      <param name="assembly">The assembly to inspect for embedded resources.</param>
+      <remarks>
+             This method examines the specified <paramref name="assembly" /> and identifies:
+             <list type="bullet"><item><description>Embedded resources.</description></item><item><description>Compiled resource files (<c>.resources</c> files).</description></item></list>
+            
+             The results are written to the standard output (console).
+            
+             <para><b>Example Output:</b></para><pre>
+             Checking resources in assembly:
+            
+             Embedded Resources:
+             - MyNamespace.MyResource.txt (Embedded Resource)
+            
+             Resource Files:
+             - MyNamespace.Strings.resources (Resource File)
+               -&gt; WelcomeMessage: System.String
+               -&gt; AppVersion: System.Int32
+             </pre><para>If a compiled resource file (<c>.resources</c>) is found, this method also
+             attempts to deserialize its contents and print the key-value pairs along with
+             their data types.</para><para><b>Note:</b> This method is intended primarily for debugging and inspection purposes.
+             It may not be suitable for use in production applications.</para></remarks>
+      <exception cref="T:System.ArgumentNullException">
+             Thrown if <paramref name="assembly" /> is <c>null</c>.
+             </exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.GetFileExtension(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            Gets the file extension.
+            </summary>
+      <param name="context">The type descriptor context.</param>
+      <returns>the file extension to be used to get a resource.</returns>
+      <remarks>
+            This routine looks for a <see cref="T:PropertyGridHelpers.Attributes.FileExtensionAttribute" /> is on
+            the property.  If it does not find this attribute, it defaults to
+            returning an empty string.
+            
+            If the property is an enum, it will return the value of the enum
+            as a string. If the enum value is <c>None</c>, it will return an
+            empty string.
+            
+            if the enum item has a <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" /> applied to it,
+            it will return the value of the <see cref="P:PropertyGridHelpers.Attributes.EnumTextAttribute.EnumText" />
+            property.  You can use a <see cref="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute" /> to provide
+            a localized version of the text.
+            </remarks>
+      <exception cref="T:System.InvalidOperationException">
+            Thrown if the referenced property is not found or is not public.
+            </exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.GetResourcePath(System.ComponentModel.ITypeDescriptorContext,System.Type)">
+      <summary>
+            Gets the resource path from the property or the related data type.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="type">The type.</param>
+      <returns>
+            A string containing the path to a resource based on the property 
+            and/or type passed to the function</returns>
+      <remarks>
+            This routine looks for a <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> on 
+            the property or a <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> on the property 
+            or enum type.  If it does not find either of these attributes, it 
+            defaults to returning <c>Resource.Properties</c>.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.GetResourcesNames(System.Type)">
+      <summary>
+            Gets the resources names from the assembly where the enum is located.
+            </summary>
+      <param name="enumType">Type of the enum.</param>
+      <returns>
+            Returns a string array containing the names of all resources in 
+            the assembly where the passed in enum type is located.
+            </returns>
+      <exception cref="T:System.ArgumentNullException">Thrown when the parameter <paramref name="enumType" /> is null</exception>
+      <exception cref="T:System.ArgumentException">Throw when the parameter <paramref name="enumType" /> is not an Enum type</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.GetResourceString(System.String,System.Type)">
+      <summary>
+            Gets the resource string from a resource file.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+      <param name="resourceSource">The resource source.</param>
+      <returns>
+            Returns the text for the current culture from the resource source if it exists,
+            otherwise it returns the resource key.
+            </returns>
+    </member>
+    <member name="T:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext">
+      <summary>
+            Custom Type Descriptor Context
+            </summary>
+      <param name="propertyDescriptor">The property descriptor.</param>
+      <param name="instance">The instance.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.#ctor(System.ComponentModel.PropertyDescriptor,System.Object)">
+      <summary>
+            Custom Type Descriptor Context
+            </summary>
+      <param name="propertyDescriptor">The property descriptor.</param>
+      <param name="instance">The instance.</param>
+    </member>
+    <member name="P:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.Container">
+      <summary>
+            Gets the container.
+            </summary>
+      <value>
+            The container.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.GetService(System.Type)">
+      <summary>
+            Gets the service.
+            </summary>
+      <param name="serviceType">Type of the service.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.GetService(System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.Instance">
+      <summary>
+            Gets the instance.
+            </summary>
+      <value>
+            The instance.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.OnComponentChanged">
+      <summary>
+            Called when component changed.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.OnComponentChanging">
+      <summary>
+            Called when component changing.
+            </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.OnComponentChanging</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext.PropertyDescriptor">
+      <summary>
+            Gets the property descriptor.
+            </summary>
+      <value>
+            The property descriptor.
+            </value>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.CollectionUIEditor`1">
+      <summary>
+            Generic class for dealing with a list of items of a specific type
+            </summary>
+      <typeparam name="T">type of item in the list</typeparam>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.CollectionUIEditor`1.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.CollectionUIEditor`1" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.CollectionUIEditor`1.CreateInstance(System.Type)">
+      <summary>
+            Creates the instance.
+            </summary>
+      <param name="itemType">Type of the item.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.CollectionUIEditor`1.CreateInstance(System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.FlagEnumUIEditor">
+      <summary>
+            UITypeEditor for flag Enums
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.FlagEnumUIEditor" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.Dispose">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.Dispose(System.Boolean)">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+      <param name="disposing">
+        <c>true</c> to release both managed and unmanaged resources; <c>false</c> to release only unmanaged resources.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.EditValue(System.ComponentModel.ITypeDescriptorContext,System.IServiceProvider,System.Object)">
+      <summary>
+            Edits the value.
+            </summary>
+      <param name="context">The context.</param>
+      <param name="provider">The provider.</param>
+      <param name="value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.EditValue(System.ComponentModel.ITypeDescriptorContext,System.IServiceProvider,System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.FlagEnumCB">
+      <summary>
+            The flag enum CheckBox
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.GetEditStyle(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            Gets the edit style.
+            </summary>
+      <param name="context">The context.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor.GetEditStyle(System.ComponentModel.ITypeDescriptorContext)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.FlagEnumUIEditor`1">
+      <summary>
+            UITypeEditor for flag Enums
+            </summary>
+      <typeparam name="T">EnumConverter to use to make the text in the drop-down list</typeparam>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.FlagEnumUIEditor`1.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.FlagEnumUIEditor" /> class.
+            </summary>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor">
+      <summary>
+            Provides a <see cref="T:System.Drawing.Design.UITypeEditor" /> for editing enumeration values that have associated images.
+            </summary>
+      <remarks>
+            This editor is designed to display an enumeration in a UI with each value optionally associated with an image.
+            The editor can be customized to include additional functionality or presentation enhancements.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.#ctor(System.Type)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+      <param name="type">Type of enum that is used in the process</param>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.#ctor(System.Type,System.String)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+      <param name="type">Type of enum that is used in the process</param>
+      <param name="ResourcePath">The path to the resources where the images are stored</param>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.Dispose">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.Dispose(System.Boolean)">
+      <summary>
+            Releases unmanaged and - optionally - managed resources.
+            </summary>
+      <param name="disposing">
+        <c>true</c> to release both managed and unmanaged resources; <c>false</c> to release only unmanaged resources.</param>
+    </member>
+    <member name="P:PropertyGridHelpers.UIEditors.ImageTextUIEditor.EnumType">
+      <summary>
+            The enum type
+            </summary>
+    </member>
+    <member name="P:PropertyGridHelpers.UIEditors.ImageTextUIEditor.FileExtension">
+      <summary>
+            Gets the file extension.
+            </summary>
+      <value>
+            The file extension.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromEmbeddedResource(System.Object,System.String,System.String,System.String)">
+      <summary>
+            Gets the image from embedded resource.
+            </summary>
+      <param name="Value">The value.</param>
+      <param name="ResourceItem">The resource entry to retrieve.</param>
+      <param name="ResourcePath">Name of the resource.</param>
+      <param name="fileExtension">The file extension.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromEmbeddedResource(System.Object,System.String,System.String,System.String)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentNullException">Value</exception>
+      <exception cref="T:System.ArgumentException">'{nameof(enumImage)}' cannot be null or empty. - enumImage
+            or
+            '{nameof(ResourceName)}' cannot be null or empty. - ResourceName</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromFile(System.Object,System.String,System.String,System.String)">
+      <summary>
+            Gets the image from file.
+            </summary>
+      <param name="Value">The value.</param>
+      <param name="ResourceItem">The resource entry to retrieve.</param>
+      <param name="ResourcePath">The resource path.</param>
+      <param name="fileExtension">The file extension.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromFile(System.Object,System.String,System.String,System.String)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentNullException">Value</exception>
+      <exception cref="T:System.ArgumentException">
+            '{nameof(ResourceItem)}' cannot be null or empty. - ResourceItem
+            or
+            '{nameof(ResourcePath)}' cannot be null or empty. - ResourcePath
+            </exception>
+      <exception cref="T:System.ArgumentNullException">Value</exception>
+      <exception cref="T:System.ArgumentException">'{nameof(ResourceItem)}' cannot be null or empty. - ResourceItem
+            or
+            '{nameof(ResourcePath)}' cannot be null or empty. - ResourcePath</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromResource(System.Object,System.Type,System.String,System.String,System.Drawing.Rectangle)">
+      <summary>
+            Gets the image from resource.
+            </summary>
+      <param name="Value">The value.</param>
+      <param name="enumType">Type of the enum.</param>
+      <param name="ResourcePath">The resource path.</param>
+      <param name="fileExtension"></param>
+      <param name="bounds">The bounds of the generated image.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromResource(System.Object,System.Type,System.String,System.String,System.Drawing.Rectangle)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.InvalidOperationException">Resource file '{ResourceName}.resources' not found in assembly '{m}'. \n" +
+            $"Available resources: {string.Join(", ", resourceNames)}
+            or
+            Resource {enumImage} is not a valid image or byte array.</exception>
+      <exception cref="T:System.InvalidOperationException">Resource file not found in the assembly.
+            or
+            Resource is not a valid image or byte array.</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromResourceFile(System.Object,System.String,System.String,System.String,System.Boolean)">
+      <summary>
+            Gets the image from resource file.
+            </summary>
+      <param name="Value">The value.</param>
+      <param name="ResourceItem">The resource entry to retrieve.</param>
+      <param name="ResourcePath">Name of the resource.</param>
+      <param name="fileExtension">The file extension.</param>
+      <param name="IsInDesignMode">if set to <c>true</c> is in design mode.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetImageFromResourceFile(System.Object,System.String,System.String,System.String,System.Boolean)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentNullException">Value</exception>
+      <exception cref="T:System.ArgumentException">'{nameof(ResourceItem)}' cannot be null or empty. - ResourceItem
+            or
+            '{nameof(ResourcePath)}' cannot be null or empty. - ResourcePath</exception>
+      <exception cref="T:System.InvalidOperationException">Resource file '{ResourcePath}.resources' not found in assembly '{m}'. \n" +
+            $"Available resources: {string.Join(", ", resourceNames)}
+            or
+            Error retrieving resource '{ResourceItem}{(string.IsNullOrEmpty(fileExtension) ? "" : $".{fileExtension}")}' at '{ResourcePath}' in Assembly '{Value.GetType().Assembly.GetName().Name}': {ex.Message}
+            or
+            Resource '{ResourcePath}.resources.{ResourceItem}' is not a valid image or byte array.</exception>
+      <exception cref="T:System.ArgumentNullException">Value</exception>
+      <exception cref="T:System.ArgumentException">'{nameof(ResourceItem)}' cannot be null or empty. - ResourceItem
+            or
+            '{nameof(ResourcePath)}' cannot be null or empty. - ResourcePath</exception>
+      <exception cref="T:System.InvalidOperationException">Resource file '{ResourcePath}.resources' not found in assembly '{m}'. \n" +
+            $"Available resources: {string.Join(", ", resourceNames)}
+            or
+            Resource '{ResourcePath}.resources.{ResourceItem}' is not a valid image or byte array.</exception>
+      <exception cref="T:System.InvalidOperationException">Resource file '{ResourcePath}.resources' not found in assembly '{m}'. \n" +
+            $"Available resources: {string.Join(", ", resourceNames)}
+            or
+            Resource '{ResourcePath}.resources.{ResourceItem}' is not a valid image or byte array.</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetModuleName(System.Object)">
+      <summary>
+            Gets the name of the module.
+            </summary>
+      <param name="Value">The value.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetModuleName(System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetPaintValueSupported(System.ComponentModel.ITypeDescriptorContext)">
+      <summary>
+            return that the editor will paint the items in the drop-down
+            </summary>
+      <param name="context">The Type Descriptor Context</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetPaintValueSupported(System.ComponentModel.ITypeDescriptorContext)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetTargetSizes(System.Drawing.Bitmap,System.Drawing.Rectangle)">
+      <summary>
+            Gets the target sizes.
+            </summary>
+      <param name="originalImage">The original image.</param>
+      <param name="bounds">The bounds.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.GetTargetSizes(System.Drawing.Bitmap,System.Drawing.Rectangle)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor.PaintValue(System.Drawing.Design.PaintValueEventArgs)">
+      <summary>
+            Paint the value in the drop-down list
+            </summary>
+      <param name="e">Paint Value Event Arguments</param>
+    </member>
+    <member name="P:PropertyGridHelpers.UIEditors.ImageTextUIEditor.ResourcePath">
+      <summary>
+            The path to the resources where the images are stored
+            </summary>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor`1">
+      <summary>
+            UITypeEditor for flag Enums
+            </summary>
+      <typeparam name="T">EnumConverter to use to make the text in the drop-down list</typeparam>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor`1.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.UIEditors.ImageTextUIEditor`1.#ctor(System.String)">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
+            </summary>
+      <param name="ResourcePath">The path to the resources where the images are stored</param>
+    </member>
+    <member name="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor.TargetSizes">
+      <summary>
+            Target sizes for the image 
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.UIEditors.ImageTextUIEditor.TargetSizes.OffsetX">
+      <summary>
+            The offset x
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.UIEditors.ImageTextUIEditor.TargetSizes.OffsetY">
+      <summary>
+            The offset y
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.UIEditors.ImageTextUIEditor.TargetSizes.TargetHeight">
+      <summary>
+            The target height
+            </summary>
+    </member>
+    <member name="F:PropertyGridHelpers.UIEditors.ImageTextUIEditor.TargetSizes.TargetWidth">
+      <summary>
+            The target width
+            </summary>
+    </member>
+  </members>
+</doc>
