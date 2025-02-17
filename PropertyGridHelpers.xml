@@ -715,43 +715,51 @@
     </member>
     <member name="M:PropertyGridHelpers.Support.Support.GetFileExtension(System.ComponentModel.ITypeDescriptorContext)">
       <summary>
-            Gets the file extension.
-            </summary>
-      <param name="context">The type descriptor context.</param>
-      <returns>the file extension to be used to get a resource.</returns>
+             Retrieves the file extension associated with a property, if specified.
+             </summary>
+      <param name="context">
+             The type descriptor context, which provides metadata about the property and its container.
+             </param>
+      <returns>
+             A string containing the file extension for the resource. 
+             If no valid extension is found, returns an empty string.
+             </returns>
       <remarks>
-            This routine looks for a <see cref="T:PropertyGridHelpers.Attributes.FileExtensionAttribute" /> is on
-            the property.  If it does not find this attribute, it defaults to
-            returning an empty string.
-            
-            If the property is an enum, it will return the value of the enum
-            as a string. If the enum value is <c>None</c>, it will return an
-            empty string.
-            
-            if the enum item has a <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" /> applied to it,
-            it will return the value of the <see cref="P:PropertyGridHelpers.Attributes.EnumTextAttribute.EnumText" />
-            property.  You can use a <see cref="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute" /> to provide
-            a localized version of the text.
-            </remarks>
+             This method determines the file extension based on the following order of precedence:
+             <list type="number"><item>Checks if the property has a <see cref="T:PropertyGridHelpers.Attributes.FileExtensionAttribute" /> and retrieves the value 
+                     of the property it references.</item><item>If the referenced property is a string, its value is returned.</item><item>If the referenced property is an enumeration:
+                 <list type="bullet"><item>Returns the enum's string representation, unless it is <c>None</c>, in which case an empty string is returned.</item><item>If the enum field has an <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" />, returns its custom text value.</item><item>If the enum field has a <see cref="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute" />, returns its localized text value.</item></list></item><item>If no matching attributes are found, the method returns an empty string.</item></list>
+             
+             Normally a user would not call this method directly, but it is 
+             used by the UIEditors to load values into the <see cref="T:System.Windows.Forms.PropertyGrid" />.
+             </remarks>
       <exception cref="T:System.InvalidOperationException">
-            Thrown if the referenced property is not found or is not public.
-            </exception>
+             Thrown if the referenced property is not found or is not public.
+             </exception>
     </member>
     <member name="M:PropertyGridHelpers.Support.Support.GetResourcePath(System.ComponentModel.ITypeDescriptorContext,System.Type)">
       <summary>
-            Gets the resource path from the property or the related data type.
-            </summary>
-      <param name="context">The context.</param>
-      <param name="type">The type.</param>
+             Determines the resource path based on the specified property or related data type.
+             </summary>
+      <param name="context">
+             The type descriptor context, which provides metadata about the property and its container.
+             </param>
+      <param name="type">
+             The data type associated with the resource, typically an enum or a property type.
+             </param>
       <returns>
-            A string containing the path to a resource based on the property 
-            and/or type passed to the function</returns>
+             A string containing the resource path based on the provided property or type.
+             If no applicable attributes are found, the method returns the default resource path: 
+             <c>"Properties.Resources"</c>.
+             </returns>
       <remarks>
-            This routine looks for a <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> on 
-            the property or a <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> on the property 
-            or enum type.  If it does not find either of these attributes, it 
-            defaults to returning <c>Resource.Properties</c>.
-            </remarks>
+             This method searches for the resource path using the following order of precedence:
+             <list type="number"><item>If the property has a <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" />, it retrieves the path 
+                     from the referenced property specified in the attribute.</item><item>If the property has a <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" />, it uses the specified path.</item><item>If the type (or its underlying nullable type) is an enumeration and has a 
+                     <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" />, it uses the path defined by the attribute.</item><item>If none of the above conditions are met, it defaults to <c>"Properties.Resources"</c>.</item></list></remarks>
+      <exception cref="T:System.ArgumentNullException">
+             Thrown if <paramref name="type" /> is <c>null</c>.
+             </exception>
     </member>
     <member name="M:PropertyGridHelpers.Support.Support.GetResourcesNames(System.Type)">
       <summary>
@@ -767,14 +775,23 @@
     </member>
     <member name="M:PropertyGridHelpers.Support.Support.GetResourceString(System.String,System.Type)">
       <summary>
-            Gets the resource string from a resource file.
+            Retrieves a localized string from a resource file based on the specified resource key.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the resource string.</param>
+      <param name="resourceSource">The type of the resource class that contains the resource file.</param>
       <returns>
-            Returns the text for the current culture from the resource source if it exists,
-            otherwise it returns the resource key.
+            The localized string corresponding to <paramref name="resourceKey" /> from the specified 
+            <paramref name="resourceSource" /> for the current culture. If the key is not found, 
+            the method returns the resource key itself.
             </returns>
+      <remarks>
+            This method uses a <see cref="T:System.Resources.ResourceManager" /> to retrieve the localized string
+            based on the current culture. If the resource key does not exist in the specified resource file, 
+            the method returns the key itself instead of throwing an exception.
+            </remarks>
+      <exception cref="T:System.ArgumentNullException">
+            Thrown if <paramref name="resourceKey" /> or <paramref name="resourceSource" /> is <c>null</c>.
+            </exception>
     </member>
     <member name="T:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext">
       <summary>
