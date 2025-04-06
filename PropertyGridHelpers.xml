@@ -6,20 +6,28 @@
   <members>
     <member name="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute">
       <summary>
-            Attribute to point to a different property that contains the path to the resource
+            Specifies that another property dynamically provides the path to the resources 
+            used to display this property in the PropertyGrid.
             </summary>
-      <param name="pathPropertyName">Name of the path property.</param>
+      <param name="pathPropertyName">The name of the property containing the resource path.</param>
       <remarks>
-            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> class.
+            Typically used for properties of an Enum type in a PropertyGrid, where the enum values 
+            are shown in a dropdown and mapped to resources that provide user-friendly display text.
+            The referenced property contains the path to these resources, allowing the user of the
+            property to specify which resource set to use for what is displayed.
             </remarks>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute.#ctor(System.String)">
       <summary>
-            Attribute to point to a different property that contains the path to the resource
+            Specifies that another property dynamically provides the path to the resources 
+            used to display this property in the PropertyGrid.
             </summary>
-      <param name="pathPropertyName">Name of the path property.</param>
+      <param name="pathPropertyName">The name of the property containing the resource path.</param>
       <remarks>
-            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute" /> class.
+            Typically used for properties of an Enum type in a PropertyGrid, where the enum values 
+            are shown in a dropdown and mapped to resources that provide user-friendly display text.
+            The referenced property contains the path to these resources, allowing the user of the
+            property to specify which resource set to use for what is displayed.
             </remarks>
     </member>
     <member name="P:PropertyGridHelpers.Attributes.DynamicPathSourceAttribute.PathPropertyName">
@@ -32,143 +40,127 @@
     </member>
     <member name="T:PropertyGridHelpers.Attributes.EnumImageAttribute">
       <summary>
-            Apply an image to an Enum item for use in a property page
-            </summary>
+             Associates an image with an Enum field for display in a property grid.
+             </summary>
       <remarks>
-            Apply this attribute to an Enum item to associate an image with the item and then apply 
-            the ImageTextUIEditor to a property in your class to display the image in a property grid.
-            </remarks>
+             This attribute allows an Enum field to have an associated image, which can be used
+             in UI components such as property grids. The image is identified by a text-based key 
+             and can be stored as an embedded resource or in an external location.
+             
+             To display the image in a property grid, apply this attribute to the Enum items and 
+             use <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> as the UI editor for the corresponding property.
+             </remarks>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor">
       <summary>
-            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class
+            with default values (null image, embedded location).
             </summary>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor(PropertyGridHelpers.Enums.ImageLocation)">
       <summary>
-            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class
+            with the specified image location.
             </summary>
-      <param name="imageLocation">The image location.</param>
+      <param name="imageLocation">The storage location of the image (embedded or external).</param>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.#ctor(System.String,PropertyGridHelpers.Enums.ImageLocation)">
       <summary>
-            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class.
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> class
+            with a specified image identifier and location.
             </summary>
-      <param name="text">The text.</param>
-      <param name="imageLocation">The image location.</param>
+      <param name="text">The name or resource key of the image.</param>
+      <param name="imageLocation">The storage location of the image (default: embedded).</param>
     </member>
     <member name="P:PropertyGridHelpers.Attributes.EnumImageAttribute.EnumImage">
       <summary>
-            Gets the name of the image associated with the Enum item.
+            Gets the name or resource key of the image associated with the Enum item.
             </summary>
       <value>
-            The Enum text.
+            The name or resource key of the image associated with the Enum item.
             </value>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.Exists(System.Enum)">
       <summary>
-            Exists the specified value.
+            Determines whether an <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> exists for the given Enum value.
             </summary>
-      <param name="value">The value.</param>
+      <param name="value">The Enum value.</param>
       <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.Exists(System.Enum)</parameter>
-          </include>
-        </markup>
-      </returns>
+        <c>true</c> if an image attribute is associated with the value; otherwise, <c>false</c>.</returns>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.Get(System.Enum)">
       <summary>
-            Gets the enum image attribute.
+            Retrieves the <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> associated with a given Enum value.
             </summary>
-      <param name="value">The value.</param>
-      <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.Get(System.Enum)</parameter>
-          </include>
-        </markup>
-      </returns>
+      <param name="value">The Enum value.</param>
+      <returns>The corresponding <see cref="T:PropertyGridHelpers.Attributes.EnumImageAttribute" /> instance, or <c>null</c> if none is found.</returns>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumImageAttribute.GetEnumImage(System.Enum)">
       <summary>
-            Gets the enum image.
+            Retrieves the name of the image associated with a given Enum value.
             </summary>
-      <param name="value">The value.</param>
-      <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumImageAttribute.GetEnumImage(System.Enum)</parameter>
-          </include>
-        </markup>
-      </returns>
+      <param name="value">The Enum value.</param>
+      <returns>The image name if found, otherwise the Enum name.</returns>
     </member>
     <member name="P:PropertyGridHelpers.Attributes.EnumImageAttribute.ImageLocation">
       <summary>
-            Gets the image location.
+            Gets the storage location of the associated image.
             </summary>
       <value>
-            The image location.
+            The storage location of the associated image.
             </value>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.EnumTextAttribute">
       <summary>
-            Apply text to an Enum for use in a property page
+            Specifies a user-friendly text representation for an Enum field,
+            primarily for display in a property grid or UI elements.
             </summary>
+      <param name="text">The display text for the Enum field.</param>
+      <remarks>
+            This attribute can be applied to individual Enum fields to provide a
+            custom display text. This is useful when showing Enum values in a
+            PropertyGrid, dropdowns, or UI components where a more descriptive
+            label is needed instead of the raw Enum name.
+            </remarks>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.#ctor(System.String)">
       <summary>
-            Apply text to an Enum for use in a property page
+            Specifies a user-friendly text representation for an Enum field,
+            primarily for display in a property grid or UI elements.
             </summary>
-      <param name="text">
-        <markup>
-          <include item="SMCMissingParamTag">
-            <parameter>param</parameter>
-            <parameter>text</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.#ctor(System.String)</parameter>
-          </include>
-        </markup>
-      </param>
+      <param name="text">The display text for the Enum field.</param>
+      <remarks>
+            This attribute can be applied to individual Enum fields to provide a
+            custom display text. This is useful when showing Enum values in a
+            PropertyGrid, dropdowns, or UI components where a more descriptive
+            label is needed instead of the raw Enum name.
+            </remarks>
     </member>
     <member name="P:PropertyGridHelpers.Attributes.EnumTextAttribute.EnumText">
       <summary>
-            Gets the Enum text.
+            Gets the custom text associated with the Enum field.
             </summary>
       <value>
-            The Enum text.
+            The custom text associated with the Enum field.
             </value>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.Exists(System.Enum)">
       <summary>
-            Exists the specified value.
+            Determines whether the specified Enum value has an associated <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" />.
             </summary>
-      <param name="value">The value.</param>
+      <param name="value">The Enum value to check.</param>
       <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.Exists(System.Enum)</parameter>
-          </include>
-        </markup>
-      </returns>
+        <c>true</c> if the attribute is applied to the Enum field; otherwise, <c>false</c>.
+            </returns>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.EnumTextAttribute.Get(System.Enum)">
       <summary>
-            Gets the enum image attribute.
+            Retrieves the <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" /> applied to the specified Enum field.
             </summary>
-      <param name="value">The value.</param>
+      <param name="value">The Enum value to retrieve the attribute for.</param>
       <returns>
-        <markup>
-          <include item="SMCMissingTag">
-            <parameter>returns</parameter>
-            <parameter>M:PropertyGridHelpers.Attributes.EnumTextAttribute.Get(System.Enum)</parameter>
-          </include>
-        </markup>
-      </returns>
+            The associated <see cref="T:PropertyGridHelpers.Attributes.EnumTextAttribute" />, or <c>null</c> if not found.
+            </returns>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.FileExtensionAttribute">
       <summary>
@@ -236,78 +228,175 @@
     </member>
     <member name="T:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute">
       <summary>
-            Attribute for localized category names.
+            Attribute for specifying a localized category name for a property or event.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key used to retrieve the localized category name from the resource file.</param>
+      <remarks>
+            This attribute allows category names displayed in property grids to be localized
+            by retrieving the category name from a resource file.
+            </remarks>
     </member>
-    <member name="M:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute.#ctor(System.String,System.Type)">
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute.#ctor(System.String)">
       <summary>
-            Attribute for localized category names.
+            Attribute for specifying a localized category name for a property or event.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key used to retrieve the localized category name from the resource file.</param>
+      <remarks>
+            This attribute allows category names displayed in property grids to be localized
+            by retrieving the category name from a resource file.
+            </remarks>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute">
       <summary>
-            Attribute for localized descriptions.
+            Specifies a localized description for a property, event, or other member in a class.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the localized string in the resource file.</param>
+      <remarks>
+            This attribute holds the key to the resource entry to get the description text from a resource file, allowing 
+            descriptions to be localized. Apply this attribute to a member, providing the resource key.  It is expected
+            to work together with the <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> to figure out where to get the resource string
+            from
+            </remarks>
     </member>
-    <member name="M:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute.#ctor(System.String,System.Type)">
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute.#ctor(System.String)">
       <summary>
-            Attribute for localized descriptions.
+            Specifies a localized description for a property, event, or other member in a class.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the localized string in the resource file.</param>
+      <remarks>
+            This attribute holds the key to the resource entry to get the description text from a resource file, allowing 
+            descriptions to be localized. Apply this attribute to a member, providing the resource key.  It is expected
+            to work together with the <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" /> to figure out where to get the resource string
+            from
+            </remarks>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute">
       <summary>
-            Attribute for localized display names.
+            Specifies a localized display name for a property, event, or other
+            member in a class.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the localized string in the resource file.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute" /> class.
+            </remarks>
     </member>
-    <member name="M:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute.#ctor(System.String,System.Type)">
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute.#ctor(System.String)">
       <summary>
-            Attribute for localized display names.
+            Specifies a localized display name for a property, event, or other
+            member in a class.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the localized string in the resource file.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.LocalizedDisplayNameAttribute" /> class.
+            </remarks>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute">
       <summary>
-            Attribute for localized display names.
+            Specifies a localized text representation for an Enum field,
+            retrieving the display text from a resource file.
             </summary>
-      <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+      <param name="resourceKey">The key identifying the localized text in the resource file.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute" /> class.
+            </remarks>
     </member>
-    <member name="M:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute.#ctor(System.String,System.Type)">
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute.#ctor(System.String)">
       <summary>
-            Attribute for localized display names.
+            Specifies a localized text representation for an Enum field,
+            retrieving the display text from a resource file.
+            </summary>
+      <param name="resourceKey">The key identifying the localized text in the resource file.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.Attributes.LocalizedEnumTextAttribute" /> class.
+            </remarks>
+    </member>
+    <member name="T:PropertyGridHelpers.Attributes.LocalizedTextAttribute">
+      <summary>
+            Base class for localized text attributes.
             </summary>
       <param name="resourceKey">The resource key.</param>
-      <param name="resourceSource">The resource source.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedTextAttribute.#ctor(System.String)">
+      <summary>
+            Base class for localized text attributes.
+            </summary>
+      <param name="resourceKey">The resource key.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.LocalizedTextAttribute.GetLocalizedText(System.Type)">
+      <summary>
+            Gets the localized text.
+            </summary>
+      <param name="targetType">Type of the target.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.LocalizedTextAttribute.GetLocalizedText(System.Type)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.LocalizedTextAttribute.ResourceKey">
+      <summary>
+            Gets the resource key.
+            </summary>
+      <value>
+            The resource key.
+            </value>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.ResourcePathAttribute">
       <summary>
-            Attribute to give parameters to the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class
+            Specifies a resource path for use with the 
+            <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
             </summary>
-      <param name="resourcePath">The path to the resources where the images are stored</param>
+      <param name="resourcePath">The path to the resource.</param>
+      <param name="resourceAssembly">The resource assembly.</param>
+      <remarks>
+            This attribute is applied to properties or enum values to specify 
+            the resource path that the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> 
+            should use when displaying images.
+            </remarks>
     </member>
-    <member name="M:PropertyGridHelpers.Attributes.ResourcePathAttribute.#ctor(System.String)">
+    <member name="M:PropertyGridHelpers.Attributes.ResourcePathAttribute.#ctor(System.String,System.String)">
       <summary>
-            Attribute to give parameters to the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class
+            Specifies a resource path for use with the 
+            <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> class.
             </summary>
-      <param name="resourcePath">The path to the resources where the images are stored</param>
+      <param name="resourcePath">The path to the resource.</param>
+      <param name="resourceAssembly">The resource assembly.</param>
+      <remarks>
+            This attribute is applied to properties or enum values to specify 
+            the resource path that the <see cref="T:PropertyGridHelpers.UIEditors.ImageTextUIEditor" /> 
+            should use when displaying images.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.Attributes.ResourcePathAttribute.GetAssembly">
+      <summary>
+            Resolves the assembly object from the stored assembly name.
+            </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.Attributes.ResourcePathAttribute.GetAssembly</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.Attributes.ResourcePathAttribute.ResourceAssembly">
+      <summary>
+            Gets the resource assembly.
+            </summary>
+      <value>
+            The resource assembly.
+            </value>
     </member>
     <member name="P:PropertyGridHelpers.Attributes.ResourcePathAttribute.ResourcePath">
       <summary>
-            Gets the resource path.
+            Gets the resource path associated with the property or enum value.
             </summary>
       <value>
-            The resource path.
+            A string representing the resource path.
             </value>
     </member>
     <member name="T:PropertyGridHelpers.Controls.FlagCheckedListBox">
@@ -678,6 +767,153 @@
             The image is a file in a relative path to the project
             </summary>
     </member>
+    <member name="T:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor">
+      <summary>
+            Localized Property Descriptor
+            </summary>
+      <param name="baseProperty">The base property.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.#ctor(System.ComponentModel.PropertyDescriptor)">
+      <summary>
+            Localized Property Descriptor
+            </summary>
+      <param name="baseProperty">The base property.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.CanResetValue(System.Object)">
+      <summary>
+            Determines whether the specified component can reset its value.
+            </summary>
+      <param name="component">The component.</param>
+      <returns>
+        <c>true</c> if the specified component can reset its value; otherwise, <c>false</c>.
+            </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.Category">
+      <summary>
+            Gets the category.
+            </summary>
+      <value>
+            The category.
+            </value>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.ComponentType">
+      <summary>
+            Gets the type of the component.
+            </summary>
+      <value>
+            The type of the component.
+            </value>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.Description">
+      <summary>
+            Gets the description.
+            </summary>
+      <value>
+            The description.
+            </value>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.DisplayName">
+      <summary>
+            Gets the display name.
+            </summary>
+      <value>
+            The display name.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetLocalizedString``1(System.String)">
+      <summary>
+            Gets the localized string.
+            </summary>
+      <param name="defaultValue">The default value.</param>
+      <typeparam name="T">
+        <markup>
+          <include item="SMCMissingParamTag">
+            <parameter>typeparam</parameter>
+            <parameter>T</parameter>
+            <parameter>M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetLocalizedString``1(System.String)</parameter>
+          </include>
+        </markup>
+      </typeparam>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetLocalizedString``1(System.String)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetResourceTypeFromProperty(System.String@)">
+      <summary>
+            Gets the resource type from property.
+            </summary>
+      <param name="resourcePath">The resource path.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetResourceTypeFromProperty(System.String@)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetValue(System.Object)">
+      <summary>
+            Gets the value.
+            </summary>
+      <param name="component">The component.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.GetValue(System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.IsReadOnly">
+      <summary>
+            Gets a value indicating whether this instance is read only.
+            </summary>
+      <value>
+        <c>true</c> if this instance is read only; otherwise, <c>false</c>.
+            </value>
+    </member>
+    <member name="P:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.PropertyType">
+      <summary>
+            Gets the type of the property.
+            </summary>
+      <value>
+            The type of the property.
+            </value>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.ResetValue(System.Object)">
+      <summary>
+            Resets the value.
+            </summary>
+      <param name="component">The component.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.SetValue(System.Object,System.Object)">
+      <summary>
+            Sets the value.
+            </summary>
+      <param name="component">The component.</param>
+      <param name="value">The value.</param>
+    </member>
+    <member name="M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.ShouldSerializeValue(System.Object)">
+      <summary>
+            Determines whether the value of the specified component should be serialized.
+            </summary>
+      <param name="component">The component.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.PropertyDescriptors.LocalizedPropertyDescriptor.ShouldSerializeValue(System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
     <member name="T:PropertyGridHelpers.Support.Support">
       <summary>
             Functions used to Support the processes provided by the PropertyGridHelpers library.
@@ -780,18 +1016,61 @@
       <param name="resourceKey">The key identifying the resource string.</param>
       <param name="resourceSource">The type of the resource class that contains the resource file.</param>
       <returns>
-            The localized string corresponding to <paramref name="resourceKey" /> from the specified 
-            <paramref name="resourceSource" /> for the current culture. If the key is not found, 
+            The localized string corresponding to <paramref name="resourceKey" /> from the specified
+            <paramref name="resourceSource" /> for the current culture. If the key is not found,
             the method returns the resource key itself.
             </returns>
       <remarks>
             This method uses a <see cref="T:System.Resources.ResourceManager" /> to retrieve the localized string
-            based on the current culture. If the resource key does not exist in the specified resource file, 
+            based on the current culture. If the resource key does not exist in the specified resource file,
             the method returns the key itself instead of throwing an exception.
             </remarks>
-      <exception cref="T:System.ArgumentNullException">
-            Thrown if <paramref name="resourceKey" /> or <paramref name="resourceSource" /> is <c>null</c>.
-            </exception>
+      <exception cref="T:System.ArgumentNullException">Thrown if <paramref name="resourceKey" /> or <paramref name="resourceSource" /> is <c>null</c>.</exception>
+    </member>
+    <member name="M:PropertyGridHelpers.Support.Support.SetLanguage(System.String)">
+      <summary>
+            Sets the language.
+            </summary>
+      <param name="language">The language.</param>
+    </member>
+    <member name="T:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider">
+      <summary>
+            Localized Type Description Provider
+            </summary>
+      <param name="type">The type.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider" /> class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider.#ctor">
+      <summary>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider" /> class.
+            </summary>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider.#ctor(System.Type)">
+      <summary>
+            Localized Type Description Provider
+            </summary>
+      <param name="type">The type.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider" /> class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider.GetTypeDescriptor(System.Type,System.Object)">
+      <summary>
+            Gets the type descriptor.
+            </summary>
+      <param name="objectType">Type of the object.</param>
+      <param name="instance">The instance.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.TypeDescriptionProviders.LocalizedTypeDescriptionProvider.GetTypeDescriptor(System.Type,System.Object)</parameter>
+          </include>
+        </markup>
+      </returns>
+      <exception cref="T:System.ArgumentNullException">objectType</exception>
     </member>
     <member name="T:PropertyGridHelpers.TypeDescriptors.CustomTypeDescriptorContext">
       <summary>
@@ -862,6 +1141,51 @@
       <value>
             The property descriptor.
             </value>
+    </member>
+    <member name="T:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor">
+      <summary>
+            Localized Type Descriptor
+            </summary>
+      <param name="parent">The parent.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor" /> class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor.#ctor(System.ComponentModel.ICustomTypeDescriptor)">
+      <summary>
+            Localized Type Descriptor
+            </summary>
+      <param name="parent">The parent.</param>
+      <remarks>
+            Initializes a new instance of the <see cref="T:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor" /> class.
+            </remarks>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor.GetProperties">
+      <summary>
+            Gets the properties.
+            </summary>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor.GetProperties</parameter>
+          </include>
+        </markup>
+      </returns>
+    </member>
+    <member name="M:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor.GetProperties(System.Attribute[])">
+      <summary>
+            Gets the properties.
+            </summary>
+      <param name="attributes">The attributes.</param>
+      <returns>
+        <markup>
+          <include item="SMCMissingTag">
+            <parameter>returns</parameter>
+            <parameter>M:PropertyGridHelpers.TypeDescriptors.LocalizedTypeDescriptor.GetProperties(System.Attribute[])</parameter>
+          </include>
+        </markup>
+      </returns>
     </member>
     <member name="T:PropertyGridHelpers.UIEditors.CollectionUIEditor`1">
       <summary>
