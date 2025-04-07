@@ -233,7 +233,8 @@
       <param name="resourceKey">The key used to retrieve the localized category name from the resource file.</param>
       <remarks>
             This attribute allows category names displayed in property grids to be localized
-            by retrieving the category name from a resource file.
+            by retrieving the category name from a resource file.  If your class has a <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" />
+            applied to it, the resource key will be looked up in the resource file specified by that attribute.
             </remarks>
     </member>
     <member name="M:PropertyGridHelpers.Attributes.LocalizedCategoryAttribute.#ctor(System.String)">
@@ -243,7 +244,8 @@
       <param name="resourceKey">The key used to retrieve the localized category name from the resource file.</param>
       <remarks>
             This attribute allows category names displayed in property grids to be localized
-            by retrieving the category name from a resource file.
+            by retrieving the category name from a resource file.  If your class has a <see cref="T:PropertyGridHelpers.Attributes.ResourcePathAttribute" />
+            applied to it, the resource key will be looked up in the resource file specified by that attribute.
             </remarks>
     </member>
     <member name="T:PropertyGridHelpers.Attributes.LocalizedDescriptionAttribute">
