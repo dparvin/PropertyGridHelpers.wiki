@@ -14,9 +14,9 @@ public class LocalizedTypeDescriptor : CustomTypeDescriptor
 
 | name | description |
 | --- | --- |
-| [LocalizedTypeDescriptor](LocalizedTypeDescriptor/LocalizedTypeDescriptor.md)(…) | Type Descriptor used to localize property names, categories and descriptions. |
-| override [GetProperties](LocalizedTypeDescriptor/GetProperties.md)() | Gets the properties of the referenced class. |
-| override [GetProperties](LocalizedTypeDescriptor/GetProperties.md)(…) | Gets the properties. |
+| [LocalizedTypeDescriptor](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_LocalizedTypeDescriptor)(…) | Type Descriptor used to localize property names, categories and descriptions. |
+| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)() | Gets the properties of the referenced class. |
+| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)(…) | Gets the properties. |
 
 ## Remarks
 

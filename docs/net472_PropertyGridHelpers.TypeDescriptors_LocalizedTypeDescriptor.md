@@ -10,9 +10,9 @@ public class LocalizedTypeDescriptor : CustomTypeDescriptor
 
 | name | description |
 | --- | --- |
-| [LocalizedTypeDescriptor](LocalizedTypeDescriptor/LocalizedTypeDescriptor.md)(…) | Initializes a new instance of the [`LocalizedTypeDescriptor`](./LocalizedTypeDescriptor.md) class. |
-| override [GetProperties](LocalizedTypeDescriptor/GetProperties.md)() | Gets the properties of the referenced class. |
-| override [GetProperties](LocalizedTypeDescriptor/GetProperties.md)(…) | Gets the properties. |
+| [LocalizedTypeDescriptor](net472_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_LocalizedTypeDescriptor)(…) | Initializes a new instance of the [`LocalizedTypeDescriptor`](./LocalizedTypeDescriptor.md) class. |
+| override [GetProperties](net472_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)() | Gets the properties of the referenced class. |
+| override [GetProperties](net472_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)(…) | Gets the properties. |
 
 ## See Also
 

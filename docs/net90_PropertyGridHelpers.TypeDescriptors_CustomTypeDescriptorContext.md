@@ -15,13 +15,13 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
 
 | name | description |
 | --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
+| [CustomTypeDescriptorContext](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_CustomTypeDescriptorContext)(…) | Custom Type Descriptor Context |
+| [Container](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Container) { get; } | Gets the container. |
+| [Instance](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Instance) { get; } | Gets the instance. |
+| [PropertyDescriptor](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) { get; } | Gets the property descriptor. |
+| [GetService](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_GetService)(…) | Gets the service. |
+| [OnComponentChanged](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanged)() | Called when component changed. |
+| [OnComponentChanging](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanging)() | Called when component changing. |
 
 ## See Also
 

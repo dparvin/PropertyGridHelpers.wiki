@@ -10,10 +10,10 @@ public struct TargetSizes
 
 | name | description |
 | --- | --- |
-| [OffsetX](ImageTextUIEditor.TargetSizes/OffsetX.md) | The offset x |
-| [OffsetY](ImageTextUIEditor.TargetSizes/OffsetY.md) | The offset y |
-| [TargetHeight](ImageTextUIEditor.TargetSizes/TargetHeight.md) | The target height |
-| [TargetWidth](ImageTextUIEditor.TargetSizes/TargetWidth.md) | The target width |
+| [OffsetX](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor.TargetSizes_OffsetX) | The offset x |
+| [OffsetY](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor.TargetSizes_OffsetY) | The offset y |
+| [TargetHeight](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor.TargetSizes_TargetHeight) | The target height |
+| [TargetWidth](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor.TargetSizes_TargetWidth) | The target width |
 
 ## See Also
 

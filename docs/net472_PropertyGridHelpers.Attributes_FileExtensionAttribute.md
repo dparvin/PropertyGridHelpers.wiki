@@ -11,10 +11,10 @@ public class FileExtensionAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [FileExtensionAttribute](FileExtensionAttribute/FileExtensionAttribute.md)(…) | Initializes a new instance of the [`FileExtensionAttribute`](./FileExtensionAttribute.md) class. |
-| static [Get](FileExtensionAttribute/Get.md)(…) | Gets the File Extension Attribute from the enum value. |
-| [PropertyName](FileExtensionAttribute/PropertyName.md) { get; } | Gets the name of the property. |
-| static [Exists](FileExtensionAttribute/Exists.md)(…) | Exists the specified value. |
+| [FileExtensionAttribute](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute_FileExtensionAttribute)(…) | Initializes a new instance of the [`FileExtensionAttribute`](./FileExtensionAttribute.md) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Gets the File Extension Attribute from the enum value. |
+| [PropertyName](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute_PropertyName) { get; } | Gets the name of the property. |
+| static [Exists](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute_Exists)(…) | Exists the specified value. |
 
 ## Remarks
 

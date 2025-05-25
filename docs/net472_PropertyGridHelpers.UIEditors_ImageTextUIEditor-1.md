@@ -15,8 +15,8 @@ public class ImageTextUIEditor<T> : ImageTextUIEditor
 
 | name | description |
 | --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor-1/ImageTextUIEditor.md)() | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
-| [ImageTextUIEditor](ImageTextUIEditor-1/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
+| [ImageTextUIEditor](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1_ImageTextUIEditor)() | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
+| [ImageTextUIEditor](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1_ImageTextUIEditor)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
 
 ## Remarks
 

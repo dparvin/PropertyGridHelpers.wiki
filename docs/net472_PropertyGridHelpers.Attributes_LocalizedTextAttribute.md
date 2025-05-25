@@ -11,8 +11,8 @@ public abstract class LocalizedTextAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [ResourceKey](LocalizedTextAttribute/ResourceKey.md) { get; } | Gets the resource key. |
-| [GetLocalizedText](LocalizedTextAttribute/GetLocalizedText.md)(…) | Gets the localized text. |
+| [ResourceKey](net472_PropertyGridHelpers.Attributes_LocalizedTextAttribute_ResourceKey) { get; } | Gets the resource key. |
+| [GetLocalizedText](net472_PropertyGridHelpers.Attributes_LocalizedTextAttribute_GetLocalizedText)(…) | Gets the localized text. |
 
 ## See Also
 

@@ -10,13 +10,13 @@ public class EnumTextConverter : EnumConverter, IDisposable
 
 | name | description |
 | --- | --- |
-| [EnumTextConverter](EnumTextConverter/EnumTextConverter.md)(…) | Initializes a new instance of the [`EnumTextConverter`](./EnumTextConverter.md) class. |
-| override [CanConvertFrom](EnumTextConverter/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](EnumTextConverter/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertFrom](EnumTextConverter/ConvertFrom.md)(…) | Converts from String or int to Enum. |
-| override [ConvertTo](EnumTextConverter/ConvertTo.md)(…) | Converts to an int or string from an enum. |
-| [Dispose](EnumTextConverter/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetStandardValues](EnumTextConverter/GetStandardValues.md)(…) | Gets the standard values. |
+| [EnumTextConverter](net90_PropertyGridHelpers.Converters_EnumTextConverter_EnumTextConverter)(…) | Initializes a new instance of the [`EnumTextConverter`](./EnumTextConverter.md) class. |
+| override [CanConvertFrom](net90_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertFrom)(…) | Determines whether this instance can convert from the specified context. |
+| override [CanConvertTo](net90_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertTo)(…) | Determines whether this instance can convert to the specified context. |
+| override [ConvertFrom](net90_PropertyGridHelpers.Converters_EnumTextConverter_ConvertFrom)(…) | Converts from String or int to Enum. |
+| override [ConvertTo](net90_PropertyGridHelpers.Converters_EnumTextConverter_ConvertTo)(…) | Converts to an int or string from an enum. |
+| [Dispose](net90_PropertyGridHelpers.Converters_EnumTextConverter_Dispose)() | Releases unmanaged and - optionally - managed resources. |
+| override [GetStandardValues](net90_PropertyGridHelpers.Converters_EnumTextConverter_GetStandardValues)(…) | Gets the standard values. |
 
 ## Remarks
 

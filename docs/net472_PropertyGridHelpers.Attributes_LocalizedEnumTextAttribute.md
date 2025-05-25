@@ -11,7 +11,7 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedEnumTextAttribute](LocalizedEnumTextAttribute/LocalizedEnumTextAttribute.md)(…) | Initializes a new instance of the [`LocalizedEnumTextAttribute`](./LocalizedEnumTextAttribute.md) class. |
+| [LocalizedEnumTextAttribute](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Initializes a new instance of the [`LocalizedEnumTextAttribute`](./LocalizedEnumTextAttribute.md) class. |
 
 ## Examples
 

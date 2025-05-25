@@ -10,13 +10,13 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
 
 | name | description |
 | --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Initializes a new instance of the [`CustomTypeDescriptorContext`](./CustomTypeDescriptorContext.md) class. |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
+| [CustomTypeDescriptorContext](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_CustomTypeDescriptorContext)(…) | Initializes a new instance of the [`CustomTypeDescriptorContext`](./CustomTypeDescriptorContext.md) class. |
+| [Container](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Container) { get; } | Gets the container. |
+| [Instance](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Instance) { get; } | Gets the instance. |
+| [PropertyDescriptor](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) { get; } | Gets the property descriptor. |
+| [GetService](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_GetService)(…) | Gets the service. |
+| [OnComponentChanged](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanged)() | Called when component changed. |
+| [OnComponentChanging](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanging)() | Called when component changing. |
 
 ## See Also
 

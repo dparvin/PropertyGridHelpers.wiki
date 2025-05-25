@@ -15,10 +15,10 @@ public class EnumTextAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [EnumTextAttribute](EnumTextAttribute/EnumTextAttribute.md)(…) | Specifies a user-friendly text representation for an Enum field, primarily for display in a property grid or UI elements. |
-| static [Get](EnumTextAttribute/Get.md)(…) | Retrieves the [`EnumTextAttribute`](./EnumTextAttribute.md) applied to the specified Enum field. |
-| [EnumText](EnumTextAttribute/EnumText.md) { get; } | Gets the custom text associated with the Enum field. |
-| static [Exists](EnumTextAttribute/Exists.md)(…) | Determines whether the specified Enum value has an associated [`EnumTextAttribute`](./EnumTextAttribute.md). |
+| [EnumTextAttribute](net90_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumTextAttribute)(…) | Specifies a user-friendly text representation for an Enum field, primarily for display in a property grid or UI elements. |
+| static [Get](net90_PropertyGridHelpers.Attributes_EnumTextAttribute_Get)(…) | Retrieves the [`EnumTextAttribute`](./EnumTextAttribute.md) applied to the specified Enum field. |
+| [EnumText](net90_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumText) { get; } | Gets the custom text associated with the Enum field. |
+| static [Exists](net90_PropertyGridHelpers.Attributes_EnumTextAttribute_Exists)(…) | Determines whether the specified Enum value has an associated [`EnumTextAttribute`](./EnumTextAttribute.md). |
 
 ## Remarks
 

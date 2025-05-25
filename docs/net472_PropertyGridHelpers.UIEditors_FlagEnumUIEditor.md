@@ -10,7 +10,7 @@ public class FlagEnumUIEditor : DropDownVisualizer<FlagCheckedListBox>
 
 | name | description |
 | --- | --- |
-| [FlagEnumUIEditor](FlagEnumUIEditor/FlagEnumUIEditor.md)() | Initializes a new instance of the [`FlagEnumUIEditor`](./FlagEnumUIEditor.md) class, configuring the drop-down checklist style. |
+| [FlagEnumUIEditor](net472_PropertyGridHelpers.UIEditors_FlagEnumUIEditor_FlagEnumUIEditor)() | Initializes a new instance of the [`FlagEnumUIEditor`](./FlagEnumUIEditor.md) class, configuring the drop-down checklist style. |
 
 ## Remarks
 

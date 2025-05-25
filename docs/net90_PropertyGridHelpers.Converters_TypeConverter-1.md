@@ -14,11 +14,11 @@ public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
 
 | name | description |
 | --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
+| [TypeConverter](net90_PropertyGridHelpers.Converters_TypeConverter-1_TypeConverter)() | The default constructor. |
+| override [CanConvertFrom](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertFrom)(…) | Determines whether this instance can convert from the specified context. |
+| override [CanConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertTo)(…) | Determines whether this instance can convert to the specified context. |
+| override [ConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_ConvertTo)(…) | Converts to. |
+| [Dispose](net90_PropertyGridHelpers.Converters_TypeConverter-1_Dispose)() | Releases unmanaged and - optionally - managed resources. |
 
 ## See Also
 

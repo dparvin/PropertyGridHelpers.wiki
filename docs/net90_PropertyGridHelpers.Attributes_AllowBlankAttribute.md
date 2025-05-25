@@ -17,14 +17,14 @@ public class AllowBlankAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
+| [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_AllowBlankAttribute)(…) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
+| static [GetAllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_GetAllowBlankAttribute)(…) | Gets the allow blank attribute. |
+| [Allow](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_Allow) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
+| [IncludeItem](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_IncludeItem) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
+| [ResourceItem](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_ResourceItem) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
+| override [ToString](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_ToString)() | Converts to string. |
+| static [GetBlankLabel](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_GetBlankLabel)(…) | Gets the blank label. |
+| static [IsBlankAllowed](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_IsBlankAllowed)(…) | Determines whether blank is allowed in the specified context. |
 
 ## Remarks
 

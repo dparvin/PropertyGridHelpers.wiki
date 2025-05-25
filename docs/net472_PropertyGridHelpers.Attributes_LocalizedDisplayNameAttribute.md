@@ -11,7 +11,7 @@ public class LocalizedDisplayNameAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedDisplayNameAttribute](LocalizedDisplayNameAttribute/LocalizedDisplayNameAttribute.md)(…) | Initializes a new instance of the [`LocalizedDisplayNameAttribute`](./LocalizedDisplayNameAttribute.md) class. |
+| [LocalizedDisplayNameAttribute](net472_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute_LocalizedDisplayNameAttribute)(…) | Initializes a new instance of the [`LocalizedDisplayNameAttribute`](./LocalizedDisplayNameAttribute.md) class. |
 
 ## Remarks
 

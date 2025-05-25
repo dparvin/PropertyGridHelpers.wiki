@@ -10,9 +10,9 @@ public class CustomServiceProvider : IServiceProvider
 
 | name | description |
 | --- | --- |
-| [CustomServiceProvider](CustomServiceProvider/CustomServiceProvider.md)() | The default constructor. |
-| [AddService](CustomServiceProvider/AddService.md)(…) | Adds the service. |
-| [GetService](CustomServiceProvider/GetService.md)(…) | Gets the service. |
+| [CustomServiceProvider](net472_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_CustomServiceProvider)() | The default constructor. |
+| [AddService](net472_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_AddService)(…) | Adds the service. |
+| [GetService](net472_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_GetService)(…) | Gets the service. |
 
 ## See Also
 

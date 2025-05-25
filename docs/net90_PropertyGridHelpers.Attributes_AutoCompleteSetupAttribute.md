@@ -11,12 +11,12 @@ public class AutoCompleteSetupAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [AutoCompleteSetupAttribute](AutoCompleteSetupAttribute/AutoCompleteSetupAttribute.md)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](./AutoCompleteSetupAttribute.md) class. (11 constructors) |
-| [AutoCompleteMode](AutoCompleteSetupAttribute/AutoCompleteMode.md) { get; } | Gets the mode that controls how suggestions are shown in the UI. |
-| [AutoCompleteSource](AutoCompleteSetupAttribute/AutoCompleteSource.md) { get; } | Gets the source of auto-complete suggestions. |
-| [DropDownStyle](AutoCompleteSetupAttribute/DropDownStyle.md) { get; } | Gets the style of the drop-down editor. |
-| [Values](AutoCompleteSetupAttribute/Values.md) { get; } | Gets the set of custom string values used for auto-complete suggestions. |
-| override [ToString](AutoCompleteSetupAttribute/ToString.md)() | Converts to string. |
+| [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSetupAttribute)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](./AutoCompleteSetupAttribute.md) class. (11 constructors) |
+| [AutoCompleteMode](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode) { get; } | Gets the mode that controls how suggestions are shown in the UI. |
+| [AutoCompleteSource](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) { get; } | Gets the source of auto-complete suggestions. |
+| [DropDownStyle](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle) { get; } | Gets the style of the drop-down editor. |
+| [Values](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values) { get; } | Gets the set of custom string values used for auto-complete suggestions. |
+| override [ToString](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ToString)() | Converts to string. |
 
 ## Remarks
 

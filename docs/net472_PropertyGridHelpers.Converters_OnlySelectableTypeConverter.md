@@ -10,11 +10,11 @@ public class OnlySelectableTypeConverter : StringConverter
 
 | name | description |
 | --- | --- |
-| [OnlySelectableTypeConverter](OnlySelectableTypeConverter/OnlySelectableTypeConverter.md)() | The default constructor. |
-| override [ConvertFrom](OnlySelectableTypeConverter/ConvertFrom.md)(…) | Converts from. |
-| override [GetStandardValues](OnlySelectableTypeConverter/GetStandardValues.md)(…) | Gets a list of resource paths. |
-| override [GetStandardValuesExclusive](OnlySelectableTypeConverter/GetStandardValuesExclusive.md)(…) | Gets the standard values exclusive. |
-| override [GetStandardValuesSupported](OnlySelectableTypeConverter/GetStandardValuesSupported.md)(…) | Gets the standard values supported. |
+| [OnlySelectableTypeConverter](net472_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_OnlySelectableTypeConverter)() | The default constructor. |
+| override [ConvertFrom](net472_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_ConvertFrom)(…) | Converts from. |
+| override [GetStandardValues](net472_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValues)(…) | Gets a list of resource paths. |
+| override [GetStandardValuesExclusive](net472_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesExclusive)(…) | Gets the standard values exclusive. |
+| override [GetStandardValuesSupported](net472_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesSupported)(…) | Gets the standard values supported. |
 
 ## Remarks
 

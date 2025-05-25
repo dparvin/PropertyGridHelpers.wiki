@@ -14,18 +14,18 @@ public class LocalizedPropertyDescriptor : PropertyDescriptor
 
 | name | description |
 | --- | --- |
-| [LocalizedPropertyDescriptor](LocalizedPropertyDescriptor/LocalizedPropertyDescriptor.md)(…) | Localized Property Descriptor |
-| override [Category](LocalizedPropertyDescriptor/Category.md) { get; } | Gets the category. |
-| override [ComponentType](LocalizedPropertyDescriptor/ComponentType.md) { get; } | Gets the type of the component. |
-| override [Description](LocalizedPropertyDescriptor/Description.md) { get; } | Gets the description. |
-| override [DisplayName](LocalizedPropertyDescriptor/DisplayName.md) { get; } | Gets the display name. |
-| override [IsReadOnly](LocalizedPropertyDescriptor/IsReadOnly.md) { get; } | Gets a value indicating whether this instance is read only. |
-| override [PropertyType](LocalizedPropertyDescriptor/PropertyType.md) { get; } | Gets the type of the property. |
-| override [CanResetValue](LocalizedPropertyDescriptor/CanResetValue.md)(…) | Determines whether the specified component can reset its value. |
-| override [GetValue](LocalizedPropertyDescriptor/GetValue.md)(…) | Gets the value. |
-| override [ResetValue](LocalizedPropertyDescriptor/ResetValue.md)(…) | Resets the value. |
-| override [SetValue](LocalizedPropertyDescriptor/SetValue.md)(…) | Sets the value. |
-| override [ShouldSerializeValue](LocalizedPropertyDescriptor/ShouldSerializeValue.md)(…) | Determines whether the value of the specified component should be serialized. |
+| [LocalizedPropertyDescriptor](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_LocalizedPropertyDescriptor)(…) | Localized Property Descriptor |
+| override [Category](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Category) { get; } | Gets the category. |
+| override [ComponentType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ComponentType) { get; } | Gets the type of the component. |
+| override [Description](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Description) { get; } | Gets the description. |
+| override [DisplayName](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_DisplayName) { get; } | Gets the display name. |
+| override [IsReadOnly](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_IsReadOnly) { get; } | Gets a value indicating whether this instance is read only. |
+| override [PropertyType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_PropertyType) { get; } | Gets the type of the property. |
+| override [CanResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_CanResetValue)(…) | Determines whether the specified component can reset its value. |
+| override [GetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_GetValue)(…) | Gets the value. |
+| override [ResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ResetValue)(…) | Resets the value. |
+| override [SetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_SetValue)(…) | Sets the value. |
+| override [ShouldSerializeValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ShouldSerializeValue)(…) | Determines whether the value of the specified component should be serialized. |
 
 ## See Also
 

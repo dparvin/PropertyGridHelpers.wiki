@@ -15,8 +15,8 @@ public class DynamicPathSourceAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [DynamicPathSourceAttribute](DynamicPathSourceAttribute/DynamicPathSourceAttribute.md)(…) | Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid. |
-| [PathPropertyName](DynamicPathSourceAttribute/PathPropertyName.md) { get; } | Gets the name of the path property. |
+| [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_DynamicPathSourceAttribute)(…) | Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid. |
+| [PathPropertyName](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_PathPropertyName) { get; } | Gets the name of the path property. |
 
 ## Remarks
 

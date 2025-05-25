@@ -14,7 +14,7 @@ public class CollectionUIEditor<T> : CollectionEditor
 
 | name | description |
 | --- | --- |
-| [CollectionUIEditor](CollectionUIEditor-1/CollectionUIEditor.md)() | Initializes a new instance of the [`CollectionUIEditor`](./CollectionUIEditor-1.md) class. |
+| [CollectionUIEditor](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1_CollectionUIEditor)() | Initializes a new instance of the [`CollectionUIEditor`](./CollectionUIEditor-1.md) class. |
 
 ## See Also
 

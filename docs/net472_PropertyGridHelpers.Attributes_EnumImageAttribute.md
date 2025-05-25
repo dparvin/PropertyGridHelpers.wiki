@@ -11,13 +11,13 @@ public class EnumImageAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [EnumImageAttribute](EnumImageAttribute/EnumImageAttribute.md)() | Initializes a new instance of the [`EnumImageAttribute`](./EnumImageAttribute.md) class with default values (null image, embedded location). |
-| [EnumImageAttribute](EnumImageAttribute/EnumImageAttribute.md)(…) | Initializes a new instance of the [`EnumImageAttribute`](./EnumImageAttribute.md) class with the specified image location. (2 constructors) |
-| static [Get](EnumImageAttribute/Get.md)(…) | Retrieves the [`EnumImageAttribute`](./EnumImageAttribute.md) associated with a given Enum value. |
-| [EnumImage](EnumImageAttribute/EnumImage.md) { get; } | Gets the name or resource key of the image associated with the Enum item. |
-| [ImageLocation](EnumImageAttribute/ImageLocation.md) { get; } | Gets the storage location of the associated image. |
-| static [Exists](EnumImageAttribute/Exists.md)(…) | Determines whether an [`EnumImageAttribute`](./EnumImageAttribute.md) exists for the given Enum value. |
-| static [GetEnumImage](EnumImageAttribute/GetEnumImage.md)(…) | Retrieves the name of the image associated with a given Enum value. |
+| [EnumImageAttribute](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImageAttribute)() | Initializes a new instance of the [`EnumImageAttribute`](./EnumImageAttribute.md) class with default values (null image, embedded location). |
+| [EnumImageAttribute](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImageAttribute)(…) | Initializes a new instance of the [`EnumImageAttribute`](./EnumImageAttribute.md) class with the specified image location. (2 constructors) |
+| static [Get](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_Get)(…) | Retrieves the [`EnumImageAttribute`](./EnumImageAttribute.md) associated with a given Enum value. |
+| [EnumImage](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImage) { get; } | Gets the name or resource key of the image associated with the Enum item. |
+| [ImageLocation](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_ImageLocation) { get; } | Gets the storage location of the associated image. |
+| static [Exists](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_Exists)(…) | Determines whether an [`EnumImageAttribute`](./EnumImageAttribute.md) exists for the given Enum value. |
+| static [GetEnumImage](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_GetEnumImage)(…) | Retrieves the name of the image associated with a given Enum value. |
 
 ## Remarks
 

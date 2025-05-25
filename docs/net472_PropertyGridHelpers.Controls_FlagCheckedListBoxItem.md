@@ -10,12 +10,12 @@ public class FlagCheckedListBoxItem
 
 | name | description |
 | --- | --- |
-| [FlagCheckedListBoxItem](FlagCheckedListBoxItem/FlagCheckedListBoxItem.md)(…) | Initializes a new instance of the [`FlagCheckedListBoxItem`](./FlagCheckedListBoxItem.md) class. |
-| [Caption](FlagCheckedListBoxItem/Caption.md) { get; } | Gets the caption. |
-| [IsFlag](FlagCheckedListBoxItem/IsFlag.md) { get; } | Returns true if the value corresponds to a single bit being set |
-| [Value](FlagCheckedListBoxItem/Value.md) { get; } | Gets or sets the value. |
-| [IsMemberFlag](FlagCheckedListBoxItem/IsMemberFlag.md)(…) | Returns true if this value is a member of the composite bit value |
-| override [ToString](FlagCheckedListBoxItem/ToString.md)() | Returns a String that represents this instance. |
+| [FlagCheckedListBoxItem](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_FlagCheckedListBoxItem)(…) | Initializes a new instance of the [`FlagCheckedListBoxItem`](./FlagCheckedListBoxItem.md) class. |
+| [Caption](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_Caption) { get; } | Gets the caption. |
+| [IsFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsFlag) { get; } | Returns true if the value corresponds to a single bit being set |
+| [Value](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_Value) { get; } | Gets or sets the value. |
+| [IsMemberFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsMemberFlag)(…) | Returns true if this value is a member of the composite bit value |
+| override [ToString](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_ToString)() | Returns a String that represents this instance. |
 
 ## See Also
 

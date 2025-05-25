@@ -10,9 +10,9 @@ public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
 
 | name | description |
 | --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
+| [LocalizedTypeDescriptionProvider](net472_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_LocalizedTypeDescriptionProvider)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
+| [LocalizedTypeDescriptionProvider](net472_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_LocalizedTypeDescriptionProvider)(…) | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
+| override [GetTypeDescriptor](net472_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_GetTypeDescriptor)(…) | Gets the type descriptor. |
 
 ## Examples
 

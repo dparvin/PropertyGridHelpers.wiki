@@ -10,8 +10,8 @@ public interface IDropDownEditorControl : IDisposable
 
 | name | description |
 | --- | --- |
-| [Value](IDropDownEditorControl/Value.md) { get; set; } | Gets or sets the value to be edited. |
-| event [ValueCommitted](IDropDownEditorControl/ValueCommitted.md) | Event raised when the user indicates they are done editing. |
+| [Value](net90_PropertyGridHelpers.Support_IDropDownEditorControl_Value) { get; set; } | Gets or sets the value to be edited. |
+| event [ValueCommitted](net90_PropertyGridHelpers.Support_IDropDownEditorControl_ValueCommitted) | Event raised when the user indicates they are done editing. |
 
 ## See Also
 

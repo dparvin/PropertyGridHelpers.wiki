@@ -11,10 +11,10 @@ public class EnumTextAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [EnumTextAttribute](EnumTextAttribute/EnumTextAttribute.md)(…) | Initializes a new instance of the [`EnumTextAttribute`](./EnumTextAttribute.md) class. |
-| static [Get](EnumTextAttribute/Get.md)(…) | Retrieves the [`EnumTextAttribute`](./EnumTextAttribute.md) applied to the specified Enum field. |
-| [EnumText](EnumTextAttribute/EnumText.md) { get; } | Gets the custom text associated with the Enum field. |
-| static [Exists](EnumTextAttribute/Exists.md)(…) | Determines whether the specified Enum value has an associated [`EnumTextAttribute`](./EnumTextAttribute.md). |
+| [EnumTextAttribute](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumTextAttribute)(…) | Initializes a new instance of the [`EnumTextAttribute`](./EnumTextAttribute.md) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_Get)(…) | Retrieves the [`EnumTextAttribute`](./EnumTextAttribute.md) applied to the specified Enum field. |
+| [EnumText](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumText) { get; } | Gets the custom text associated with the Enum field. |
+| static [Exists](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_Exists)(…) | Determines whether the specified Enum value has an associated [`EnumTextAttribute`](./EnumTextAttribute.md). |
 
 ## Remarks
 

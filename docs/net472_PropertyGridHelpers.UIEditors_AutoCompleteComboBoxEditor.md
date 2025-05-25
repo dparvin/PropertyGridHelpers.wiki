@@ -10,8 +10,8 @@ public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBo
 
 | name | description |
 | --- | --- |
-| [AutoCompleteComboBoxEditor](AutoCompleteComboBoxEditor/AutoCompleteComboBoxEditor.md)() | The default constructor. |
-| override [EditValue](AutoCompleteComboBoxEditor/EditValue.md)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
+| [AutoCompleteComboBoxEditor](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_AutoCompleteComboBoxEditor)() | The default constructor. |
+| override [EditValue](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_EditValue)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
 
 ## Remarks
 

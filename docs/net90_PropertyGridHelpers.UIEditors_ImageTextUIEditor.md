@@ -10,17 +10,17 @@ public class ImageTextUIEditor : UITypeEditor, IDisposable
 
 | name | description |
 | --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
+| [ImageTextUIEditor](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_ImageTextUIEditor)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
+| [Dispose](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_Dispose)() | Releases unmanaged and - optionally - managed resources. |
+| override [GetPaintValueSupported](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetPaintValueSupported)(…) | return that the editor will paint the items in the drop-down |
+| override [PaintValue](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_PaintValue)(…) | Paint the value in the drop-down list |
+| static [GetImageFromEmbeddedResource](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetImageFromEmbeddedResource)(…) | Gets the image from embedded resource. |
+| static [GetImageFromFile](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetImageFromFile)(…) | Gets the image from file. |
+| static [GetImageFromResource](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetImageFromResource)(…) | Gets the image from resource. |
+| static [GetImageFromResourceFile](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetImageFromResourceFile)(…) | Gets the image from resource file. |
+| static [GetModuleName](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetModuleName)(…) | Gets the name of the module. |
+| static [GetTargetSizes](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor_GetTargetSizes)(…) | Gets the target sizes. |
+| struct [TargetSizes](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor.TargetSizes) | Target sizes for the image |
 
 ## Remarks
 

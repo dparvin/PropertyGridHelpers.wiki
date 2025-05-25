@@ -11,7 +11,7 @@ public class LocalizedDescriptionAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Initializes a new instance of the [`LocalizedDescriptionAttribute`](./LocalizedDescriptionAttribute.md) class. |
+| [LocalizedDescriptionAttribute](net472_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute_LocalizedDescriptionAttribute)(…) | Initializes a new instance of the [`LocalizedDescriptionAttribute`](./LocalizedDescriptionAttribute.md) class. |
 
 ## Remarks
 

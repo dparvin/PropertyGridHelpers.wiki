@@ -10,9 +10,9 @@ public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
 
 | name | description |
 | --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
+| [AutoCompleteComboBox](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox_AutoCompleteComboBox)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
+| [Value](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox_Value) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
+| event [ValueCommitted](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox_ValueCommitted) | Occurs when the user finishes editing and the value should be committed. |
 
 ## Remarks
 

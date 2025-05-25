@@ -15,7 +15,7 @@ public class EnumTextConverter<T> : EnumTextConverter
 
 | name | description |
 | --- | --- |
-| [EnumTextConverter](EnumTextConverter-1/EnumTextConverter.md)() | Initializes a new instance of the [`EnumTextConverter`](./EnumTextConverter.md) class. |
+| [EnumTextConverter](net90_PropertyGridHelpers.Converters_EnumTextConverter-1_EnumTextConverter)() | Initializes a new instance of the [`EnumTextConverter`](./EnumTextConverter.md) class. |
 
 ## Remarks
 

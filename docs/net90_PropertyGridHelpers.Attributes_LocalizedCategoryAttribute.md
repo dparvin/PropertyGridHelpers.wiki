@@ -15,7 +15,7 @@ public class LocalizedCategoryAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
+| [LocalizedCategoryAttribute](net90_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute_LocalizedCategoryAttribute)(…) | Attribute for specifying a localized category name for a property or event. |
 
 ## Remarks
 

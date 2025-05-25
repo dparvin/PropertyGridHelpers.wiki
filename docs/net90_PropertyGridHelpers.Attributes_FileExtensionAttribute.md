@@ -15,10 +15,10 @@ public class FileExtensionAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [FileExtensionAttribute](FileExtensionAttribute/FileExtensionAttribute.md)(…) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](../PropertyGridHelpers.UIEditors/ImageTextUIEditor.md) class. |
-| static [Get](FileExtensionAttribute/Get.md)(…) | Gets the File Extension Attribute from the enum value. |
-| [PropertyName](FileExtensionAttribute/PropertyName.md) { get; } | Gets the name of the property. |
-| static [Exists](FileExtensionAttribute/Exists.md)(…) | Exists the specified value. |
+| [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_FileExtensionAttribute)(…) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](../PropertyGridHelpers.UIEditors/ImageTextUIEditor.md) class. |
+| static [Get](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Gets the File Extension Attribute from the enum value. |
+| [PropertyName](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_PropertyName) { get; } | Gets the name of the property. |
+| static [Exists](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Exists)(…) | Exists the specified value. |
 
 ## Remarks
 

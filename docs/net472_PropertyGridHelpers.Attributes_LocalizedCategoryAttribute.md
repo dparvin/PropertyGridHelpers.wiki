@@ -11,7 +11,7 @@ public class LocalizedCategoryAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Initializes a new instance of the [`LocalizedCategoryAttribute`](./LocalizedCategoryAttribute.md) class. |
+| [LocalizedCategoryAttribute](net472_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute_LocalizedCategoryAttribute)(…) | Initializes a new instance of the [`LocalizedCategoryAttribute`](./LocalizedCategoryAttribute.md) class. |
 
 ## Remarks
 

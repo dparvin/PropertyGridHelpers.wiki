@@ -15,7 +15,7 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedEnumTextAttribute](LocalizedEnumTextAttribute/LocalizedEnumTextAttribute.md)(…) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
+| [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
 
 ## Remarks
 

@@ -10,11 +10,11 @@ public class ResourcePathEditor : UITypeEditor
 
 | name | description |
 | --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
+| [ResourcePathEditor](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_ResourcePathEditor)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
+| override [IsDropDownResizable](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_IsDropDownResizable) { get; } | Gets a value indicating whether this instance is drop down resizable. |
+| override [EditValue](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_EditValue)(…) | Edits the value. |
+| override [GetEditStyle](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetEditStyle)(…) | Gets the edit style. |
+| override [GetPaintValueSupported](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetPaintValueSupported)(…) | Gets the paint value supported. |
 
 ## Remarks
 

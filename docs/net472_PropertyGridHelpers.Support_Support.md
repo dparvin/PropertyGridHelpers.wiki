@@ -10,12 +10,12 @@ public static class Support
 
 | name | description |
 | --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
+| static [CheckResourceType](net472_PropertyGridHelpers.Support_Support_CheckResourceType)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
+| static [GetFileExtension](net472_PropertyGridHelpers.Support_Support_GetFileExtension)(…) | Retrieves the file extension associated with a property, if specified. |
+| static [GetResourcePath](net472_PropertyGridHelpers.Support_Support_GetResourcePath)(…) | Determines the resource path based on the specified property or related data type. |
+| static [GetResourcesNames](net472_PropertyGridHelpers.Support_Support_GetResourcesNames)(…) | Gets the resources names from the assembly where the enum is located. |
+| static [GetResourceString](net472_PropertyGridHelpers.Support_Support_GetResourceString)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
+| static [SetLanguage](net472_PropertyGridHelpers.Support_Support_SetLanguage)(…) | Sets the language. |
 
 ## See Also
 
