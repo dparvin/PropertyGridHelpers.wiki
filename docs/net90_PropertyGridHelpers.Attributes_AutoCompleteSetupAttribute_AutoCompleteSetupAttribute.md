@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute constructor (1 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource = AutoCompleteSource.None)
@@ -12,15 +12,15 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource = AutoCo
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (2 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(params string[] values)
@@ -32,15 +32,15 @@ public AutoCompleteSetupAttribute(params string[] values)
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (3 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(Type providerType)
@@ -52,15 +52,15 @@ public AutoCompleteSetupAttribute(Type providerType)
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (4 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, params string[] values)
@@ -73,15 +73,15 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, params stri
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (5 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, Type providerType)
@@ -94,15 +94,15 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, Type provid
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (6 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource, 
@@ -116,15 +116,15 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource,
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (7 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, params string[] values)
@@ -137,15 +137,15 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, params string[] v
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
 # AutoCompleteSetupAttribute constructor (8 of 11)
 
-Initializes a new instance of the [`AutoCompleteSetupAttribute`](../AutoCompleteSetupAttribute.md) class.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, Type providerType)
@@ -158,9 +158,9 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, Type providerType
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
@@ -183,9 +183,9 @@ public AutoCompleteSetupAttribute(
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
@@ -212,9 +212,9 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 ---
 
@@ -244,9 +244,9 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 ## See Also
 
-* class [AutoCompleteSetupAttribute](../AutoCompleteSetupAttribute.md)
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
 * namespace [PropertyGridHelpers.Attributes](../AutoCompleteSetupAttribute.md.md)
-* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 
