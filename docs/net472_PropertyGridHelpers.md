@@ -4,7 +4,7 @@
 
 | public type | description |
 | --- | --- |
-| class [AllowBlankAttribute](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute.md) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
+| class [AllowBlankAttribute](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
 | class [AutoCompleteSetupAttribute](./PropertyGridHelpers.Attributes/AutoCompleteSetupAttribute.md) | Specifies auto-complete behavior for a string property in a PropertyGrid, providing suggestions based on built-in sources, a custom string list, an enum, or a static provider. |
 | class [DynamicPathSourceAttribute](./PropertyGridHelpers.Attributes/DynamicPathSourceAttribute.md) | Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid. |
 | class [EnumImageAttribute](./PropertyGridHelpers.Attributes/EnumImageAttribute.md) | Associates an image with an Enum field for display in a property grid. |
