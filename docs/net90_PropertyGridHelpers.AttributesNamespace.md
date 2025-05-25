@@ -2,18 +2,19 @@
 
 | public type | description |
 | --- | --- |
-| classÂ [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
-| classÂ [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) | Specifies auto-complete behavior for a string property in a PropertyGrid, providing suggestions based on built-in sources, a custom string list, an enum, or a static provider. |
-| classÂ [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) | Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid. |
-| classÂ [EnumImageAttribute](net90_PropertyGridHelpers.Attributes_EnumImageAttribute) | Associates an image with an Enum field for display in a property grid. |
-| classÂ [EnumTextAttribute](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) | Specifies a user-friendly text representation for an Enum field, primarily for display in a property grid or UI elements. |
-| classÂ [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
-| classÂ [LocalizedCategoryAttribute](net90_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute) | Attribute for specifying a localized category name for a property or event. |
-| classÂ [LocalizedDescriptionAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute) | Specifies a localized description for a property, event, or other member in a class. |
-| classÂ [LocalizedDisplayNameAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute) | Specifies a localized display name for a property, event, or other member in a class. |
-| classÂ [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
-| abstractÂ classÂ [LocalizedTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) | Base class for localized text attributes. |
-| classÂ [ResourcePathAttribute](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) | Specifies a resource path for use with the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
+| classÂ [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
+| classÂ [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) | Specifies auto-complete behavior for a string property in a PropertyGrid, providing suggestions based on built-in sources, a custom string list, an enum, or a static provider. |
+| classÂ [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) | Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid. |
+| classÂ [EnumImageAttribute](net90_PropertyGridHelpers.Attributes_EnumImageAttribute) | Associates an image with an Enum field for display in a property grid. |
+| classÂ [EnumTextAttribute](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) | Specifies a user-friendly text representation for an Enum field, primarily for display in a property grid or UI elements. |
+| classÂ [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
+| classÂ [LocalizedCategoryAttribute](net90_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute) | Attribute for specifying a localized category name for a property or event. |
+| classÂ [LocalizedDescriptionAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute) | Specifies a localized description for a property, event, or other member in a class. |
+| classÂ [LocalizedDisplayNameAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute) | Specifies a localized display name for a property, event, or other member in a class. |
+| classÂ [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
+| abstractÂ classÂ [LocalizedTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) | Base class for localized text attributes. |
+| classÂ [ResourcePathAttribute](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) | Specifies a resource path for use with the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
+
 
