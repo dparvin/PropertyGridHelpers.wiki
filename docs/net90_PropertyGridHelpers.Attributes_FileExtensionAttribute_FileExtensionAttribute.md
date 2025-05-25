@@ -1,21 +1,6 @@
 # FileExtensionAttribute constructor
 
-File Extension Attribute for modifying the way that resources are loaded into the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class.
+File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](../../PropertyGridHelpers.UIEditors/ImageTextUIEditor.md) class.
 
 ```csharp
 public FileExtensionAttribute(string propertyName)
@@ -27,103 +12,13 @@ public FileExtensionAttribute(string propertyName)
 
 ## Remarks
 
-When this is used on a property to point to an enum that is used to get an image, then this attribute points to a property that contains the file extension. This will work in conjunction with the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     or the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     and the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     to form the overall name of the resource to load.
+When this is used on a property to point to an enum that is used to get an image, then this attribute points to a property that contains the file extension. This will work in conjunction with the [`ResourcePathAttribute`](../ResourcePathAttribute.md) or the [`DynamicPathSourceAttribute`](../DynamicPathSourceAttribute.md) and the [`EnumImageAttribute`](../EnumImageAttribute.md) to form the overall name of the resource to load.
 
 ## See Also
 
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* namespace 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* assembly 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
+* class [FileExtensionAttribute](../FileExtensionAttribute.md)
+* namespace [PropertyGridHelpers.Attributes](../FileExtensionAttribute.md.md)
+* assembly [PropertyGridHelpers](../../PropertyGridHelpers.md)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 

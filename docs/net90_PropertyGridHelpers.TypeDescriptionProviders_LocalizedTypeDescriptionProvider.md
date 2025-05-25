@@ -14,88 +14,13 @@ public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
 
 | name | description |
 | --- | --- |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    () | Initializes a new instance of the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class. |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    (…) | Localized Type Description Provider |
-| override 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    (…) | Gets the type descriptor. |
+| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
+| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
+| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
 
 ## Remarks
 
-Initializes a new instance of the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class.
+Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
 
 ## Examples
 
@@ -123,38 +48,8 @@ public partial class TestControl : UserControl
 
 ## See Also
 
-* namespace 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* assembly 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
+* namespace [PropertyGridHelpers.TypeDescriptionProviders](../PropertyGridHelpers.TypeDescriptionProvidersNamespace.md.md)
+* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 

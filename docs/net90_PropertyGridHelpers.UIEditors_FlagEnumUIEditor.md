@@ -10,145 +10,25 @@ public class FlagEnumUIEditor : DropDownVisualizer<FlagCheckedListBox>
 
 | name | description |
 | --- | --- |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    () | Initializes a new instance of the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class, configuring the drop-down checklist style. |
+| [FlagEnumUIEditor](FlagEnumUIEditor/FlagEnumUIEditor.md)() | Initializes a new instance of the [`FlagEnumUIEditor`](./FlagEnumUIEditor.md) class, configuring the drop-down checklist style. |
 
 ## Remarks
 
-This editor hosts a 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     inside a drop-down and is intended for use with enumerations marked with the FlagsAttribute. The drop-down allows users to select multiple values by checking corresponding options. The control handles bitwise logic internally, updating the composite enum value based on the user's selection. Example usage:
+This editor hosts a [`FlagCheckedListBox`](../PropertyGridHelpers.Controls/FlagCheckedListBox.md) inside a drop-down and is intended for use with enumerations marked with the FlagsAttribute. The drop-down allows users to select multiple values by checking corresponding options. The control handles bitwise logic internally, updating the composite enum value based on the user's selection. Example usage:
 
 ```csharp
 [Editor(typeof(FlagEnumUIEditor), typeof(UITypeEditor))]
 public MyFlagsEnum Options { get; set; }
 ```
 
-To customize the display text for enum values, consider using 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     with an EnumConverter.
+To customize the display text for enum values, consider using [`FlagEnumUIEditor`](./FlagEnumUIEditor-1.md) with an EnumConverter.
 
 ## See Also
 
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* namespace 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* assembly 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
+* class [DropDownVisualizer&lt;TControl&gt;](./DropDownVisualizer-1.md)
+* class [FlagCheckedListBox](../PropertyGridHelpers.Controls/FlagCheckedListBox.md)
+* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
+* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 

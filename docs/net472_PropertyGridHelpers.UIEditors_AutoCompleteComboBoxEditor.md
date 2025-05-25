@@ -1,21 +1,6 @@
 # AutoCompleteComboBoxEditor class
 
-Provides a UITypeEditor that displays an 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     in a drop-down editor within the PropertyGrid.
+Provides a UITypeEditor that displays an [`AutoCompleteComboBox`](../PropertyGridHelpers.Controls/AutoCompleteComboBox.md) in a drop-down editor within the PropertyGrid.
 
 ```csharp
 public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBox>
@@ -25,57 +10,12 @@ public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBo
 
 | name | description |
 | --- | --- |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    () | The default constructor. |
-| override 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    (…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
+| [AutoCompleteComboBoxEditor](AutoCompleteComboBoxEditor/AutoCompleteComboBoxEditor.md)() | The default constructor. |
+| override [EditValue](AutoCompleteComboBoxEditor/EditValue.md)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
 
 ## Remarks
 
-This editor supports auto-complete behavior based on a configurable AutoCompleteSource and AutoCompleteMode as defined by the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    . For CustomSource, the list of suggestions can be provided:
+This editor supports auto-complete behavior based on a configurable AutoCompleteSource and AutoCompleteMode as defined by the [`AutoCompleteSetupAttribute`](../PropertyGridHelpers.Attributes/AutoCompleteSetupAttribute.md). For CustomSource, the list of suggestions can be provided:
 
 * Directly via string array
 * From an enum's names
@@ -101,86 +41,11 @@ public string CustomColor { get; set; }
 
 ## See Also
 
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* namespace 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* assembly 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
+* class [DropDownVisualizer&lt;TControl&gt;](./DropDownVisualizer-1.md)
+* class [AutoCompleteComboBox](../PropertyGridHelpers.Controls/AutoCompleteComboBox.md)
+* class [AutoCompleteSetupAttribute](../PropertyGridHelpers.Attributes/AutoCompleteSetupAttribute.md)
+* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
+* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 

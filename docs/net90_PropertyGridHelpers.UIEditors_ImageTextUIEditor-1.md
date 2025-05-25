@@ -15,117 +15,12 @@ public class ImageTextUIEditor<T> : ImageTextUIEditor
 
 | name | description |
 | --- | --- |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    () | Initializes a new instance of the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class. |
-| 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    (…) | Initializes a new instance of the 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     class. |
+| [ImageTextUIEditor](ImageTextUIEditor-1/ImageTextUIEditor.md)() | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
+| [ImageTextUIEditor](ImageTextUIEditor-1/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. |
 
 ## Remarks
 
-This class extends 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     and uses the specified generic enum type *T* to simplify application and enforce type safety. It supports localized display names via 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-     and image rendering via 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    .
+This class extends [`ImageTextUIEditor`](./ImageTextUIEditor.md) and uses the specified generic enum type *T* to simplify application and enforce type safety. It supports localized display names via [`LocalizedEnumTextAttribute`](../PropertyGridHelpers.Attributes/LocalizedEnumTextAttribute.md) and image rendering via [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md).
 
 This editor is useful for properties where both textual meaning and visual context help the user choose the correct value.
 
@@ -154,102 +49,12 @@ public ButtonStyle Style { get; set; }
 
 ## See Also
 
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* class 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* namespace 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
-* assembly 
-        param($match)
-
-        $text = $match.Groups[1].Value
-        $originalLink = $match.Groups[2].Value -replace '\\', '/'
-        $normalizedPath = $originalLink.TrimStart('./')
-
-        if ($pathMap.ContainsKey($normalizedPath)) {
-            $flattenedName = $pathMap[$normalizedPath]
-            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
-            return "[$text]($flattenedNameNoExt)"
-        } else {
-            Write-Warning "Unresolved link: $originalLink in $file"
-            return $match.Value
-        }
-    
+* class [ImageTextUIEditor](./ImageTextUIEditor.md)
+* class [EnumImageAttribute](../PropertyGridHelpers.Attributes/EnumImageAttribute.md)
+* class [LocalizedEnumTextAttribute](../PropertyGridHelpers.Attributes/LocalizedEnumTextAttribute.md)
+* class [EnumTextConverter](../PropertyGridHelpers.Converters/EnumTextConverter.md)
+* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
+* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
 
 <!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
 
