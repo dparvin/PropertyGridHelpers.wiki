@@ -10,11 +10,101 @@ public class ResourcePathEditor : UITypeEditor
 
 | name | description |
 | --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets a value indicating whether this instance is drop down resizable. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Edits the value. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the edit style. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the paint value supported. |
 
 ## Remarks
 
@@ -22,102 +112,15 @@ This editor dynamically retrieves available resource paths from the owning assem
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
      to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
@@ -140,102 +143,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -243,102 +159,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -346,102 +175,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -449,102 +191,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ResourcePathEditor class
-
-Provides a UITypeEditor that enables selection of embedded resource paths from a dropdown list in the PropertyGrid.
-
-```csharp
-public class ResourcePathEditor : UITypeEditor
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ResourcePathEditor](ResourcePathEditor/ResourcePathEditor.md)() | Initializes a new instance of the [`ResourcePathEditor`](./ResourcePathEditor.md) class. |
-| override [IsDropDownResizable](ResourcePathEditor/IsDropDownResizable.md) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](ResourcePathEditor/EditValue.md)(…) | Edits the value. |
-| override [GetEditStyle](ResourcePathEditor/GetEditStyle.md)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](ResourcePathEditor/GetPaintValueSupported.md)(…) | Gets the paint value supported. |
-
-## Remarks
-
-This editor dynamically retrieves available resource paths from the owning assembly and presents them as selectable values. It is commonly used in conjunction with the [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to restrict editing to valid, predefined options and to prevent users from manually typing arbitrary values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_ResourcePath")]
-[LocalizedCategory("Category_TestItems")]
-[LocalizedDescription("Description_ResourcePath")]
-[LocalizedDisplayName("DisplayName_ResourcePath")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* class [AllowBlankAttribute](../PropertyGridHelpers.Attributes/AllowBlankAttribute.md)
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

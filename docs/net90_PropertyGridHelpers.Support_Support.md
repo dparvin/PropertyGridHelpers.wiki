@@ -10,12 +10,102 @@ public static class Support
 
 | name | description |
 | --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Retrieves the file extension associated with a property, if specified. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Determines the resource path based on the specified property or related data type. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the resources names from the assembly where the enum is located. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Retrieves a localized string from a resource file based on the specified resource key. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Sets the language. |
 
 ## See Also
 
@@ -23,68 +113,15 @@ public static class Support
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # Support class
-
-Functions used to Support the processes provided by the PropertyGridHelpers library.
-
-```csharp
-public static class Support
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Support](../PropertyGridHelpers.SupportNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# Support class
-
-Functions used to Support the processes provided by the PropertyGridHelpers library.
-
-```csharp
-public static class Support
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Support](../PropertyGridHelpers.SupportNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -92,68 +129,15 @@ public static class Support
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # Support class
-
-Functions used to Support the processes provided by the PropertyGridHelpers library.
-
-```csharp
-public static class Support
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Support](../PropertyGridHelpers.SupportNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# Support class
-
-Functions used to Support the processes provided by the PropertyGridHelpers library.
-
-```csharp
-public static class Support
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| static [CheckResourceType](Support/CheckResourceType.md)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
-| static [GetFileExtension](Support/GetFileExtension.md)(…) | Retrieves the file extension associated with a property, if specified. |
-| static [GetResourcePath](Support/GetResourcePath.md)(…) | Determines the resource path based on the specified property or related data type. |
-| static [GetResourcesNames](Support/GetResourcesNames.md)(…) | Gets the resources names from the assembly where the enum is located. |
-| static [GetResourceString](Support/GetResourceString.md)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](Support/SetLanguage.md)(…) | Sets the language. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Support](../PropertyGridHelpers.SupportNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

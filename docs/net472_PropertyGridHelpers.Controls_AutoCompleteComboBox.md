@@ -10,9 +10,69 @@ public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
 
 | name | description |
 | --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; set; } | Gets or sets the value displayed and edited in the combo box. |
+| event 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     | Occurs when the user finishes editing and the value should be committed. |
 
 ## Remarks
 
@@ -20,144 +80,30 @@ This control is intended for use in property editors where a user-friendly auto-
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     , allowing it to be hosted by a UITypeEditor like 
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     .
@@ -168,72 +114,15 @@ This control is intended for use in property editors where a user-friendly auto-
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -241,72 +130,15 @@ This control is intended for use in property editors where a user-friendly auto-
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -314,72 +146,15 @@ This control is intended for use in property editors where a user-friendly auto-
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AutoCompleteComboBox class
-
-A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling.
-
-```csharp
-public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AutoCompleteComboBox](AutoCompleteComboBox/AutoCompleteComboBox.md)() | Initializes a new instance of the [`AutoCompleteComboBox`](./AutoCompleteComboBox.md) class. |
-| [Value](AutoCompleteComboBox/Value.md) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
-| event [ValueCommitted](AutoCompleteComboBox/ValueCommitted.md) | Occurs when the user finishes editing and the value should be committed. |
-
-## Remarks
-
-This control is intended for use in property editors where a user-friendly auto-complete experience is desired, such as file paths, URLs, or custom lists. The control implements [`IDropDownEditorControl`](../PropertyGridHelpers.Support/IDropDownEditorControl.md), allowing it to be hosted by a UITypeEditor like [`DropDownVisualizer`](../PropertyGridHelpers.UIEditors/DropDownVisualizer-1.md).
-
-## See Also
-
-* interface [IDropDownEditorControl](../PropertyGridHelpers.Support/IDropDownEditorControl.md)
-* namespace [PropertyGridHelpers.Controls](../PropertyGridHelpers.ControlsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

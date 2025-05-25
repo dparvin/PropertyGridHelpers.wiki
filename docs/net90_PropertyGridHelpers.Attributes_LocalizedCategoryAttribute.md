@@ -15,11 +15,41 @@ public class LocalizedCategoryAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Attribute for specifying a localized category name for a property or event. |
 
 ## Remarks
 
-This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a [`ResourcePathAttribute`](./ResourcePathAttribute.md) applied to it, the resource key will be looked up in the resource file specified by that attribute.
+This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     applied to it, the resource key will be looked up in the resource file specified by that attribute.
 
 ## Examples
 
@@ -47,131 +77,35 @@ public partial class TestControl : UserControl
 
 ## See Also
 
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
+* class 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    
 * namespace 
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedCategoryAttribute class
-
-Attribute for specifying a localized category name for a property or event.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedCategoryAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key used to retrieve the localized category name from the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
-
-## Remarks
-
-This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a [`ResourcePathAttribute`](./ResourcePathAttribute.md) applied to it, the resource key will be looked up in the resource file specified by that attribute.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedCategoryAttribute class
-
-Attribute for specifying a localized category name for a property or event.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedCategoryAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key used to retrieve the localized category name from the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
-
-## Remarks
-
-This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a [`ResourcePathAttribute`](./ResourcePathAttribute.md) applied to it, the resource key will be looked up in the resource file specified by that attribute.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -179,126 +113,15 @@ public partial class TestControl : UserControl
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedCategoryAttribute class
-
-Attribute for specifying a localized category name for a property or event.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedCategoryAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key used to retrieve the localized category name from the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
-
-## Remarks
-
-This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a [`ResourcePathAttribute`](./ResourcePathAttribute.md) applied to it, the resource key will be looked up in the resource file specified by that attribute.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedCategoryAttribute class
-
-Attribute for specifying a localized category name for a property or event.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedCategoryAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key used to retrieve the localized category name from the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedCategoryAttribute](LocalizedCategoryAttribute/LocalizedCategoryAttribute.md)(…) | Attribute for specifying a localized category name for a property or event. |
-
-## Remarks
-
-This attribute allows category names displayed in property grids to be localized by retrieving the category name from a resource file. If your class has a [`ResourcePathAttribute`](./ResourcePathAttribute.md) applied to it, the resource key will be looked up in the resource file specified by that attribute.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

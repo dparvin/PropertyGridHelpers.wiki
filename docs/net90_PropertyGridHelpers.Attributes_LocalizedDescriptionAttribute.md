@@ -15,11 +15,41 @@ public class LocalizedDescriptionAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Specifies a localized description for a property, event, or other member in a class. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Specifies a localized description for a property, event, or other member in a class. |
 
 ## Remarks
 
-This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the [`ResourcePathAttribute`](./ResourcePathAttribute.md) to figure out where to get the resource string from
+This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     to figure out where to get the resource string from
 
 ## Examples
 
@@ -47,131 +77,35 @@ public partial class TestControl : UserControl
 
 ## See Also
 
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
+* class 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    
 * namespace 
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedDescriptionAttribute class
-
-Specifies a localized description for a property, event, or other member in a class.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedDescriptionAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key identifying the localized string in the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Specifies a localized description for a property, event, or other member in a class. |
-
-## Remarks
-
-This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the [`ResourcePathAttribute`](./ResourcePathAttribute.md) to figure out where to get the resource string from
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedDescriptionAttribute class
-
-Specifies a localized description for a property, event, or other member in a class.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedDescriptionAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key identifying the localized string in the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Specifies a localized description for a property, event, or other member in a class. |
-
-## Remarks
-
-This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the [`ResourcePathAttribute`](./ResourcePathAttribute.md) to figure out where to get the resource string from
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -179,126 +113,15 @@ public partial class TestControl : UserControl
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedDescriptionAttribute class
-
-Specifies a localized description for a property, event, or other member in a class.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedDescriptionAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key identifying the localized string in the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Specifies a localized description for a property, event, or other member in a class. |
-
-## Remarks
-
-This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the [`ResourcePathAttribute`](./ResourcePathAttribute.md) to figure out where to get the resource string from
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedDescriptionAttribute class
-
-Specifies a localized description for a property, event, or other member in a class.
-
-```csharp
-[AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Event)]
-public class LocalizedDescriptionAttribute : LocalizedTextAttribute
-```
-
-| parameter | description |
-| --- | --- |
-| resourceKey | The key identifying the localized string in the resource file. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedDescriptionAttribute](LocalizedDescriptionAttribute/LocalizedDescriptionAttribute.md)(…) | Specifies a localized description for a property, event, or other member in a class. |
-
-## Remarks
-
-This attribute holds the key to the resource entry to get the description text from a resource file, allowing descriptions to be localized. Apply this attribute to a member, providing the resource key. It is expected to work together with the [`ResourcePathAttribute`](./ResourcePathAttribute.md) to figure out where to get the resource string from
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* class [LocalizedTextAttribute](./LocalizedTextAttribute.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

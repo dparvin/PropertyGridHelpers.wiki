@@ -15,13 +15,118 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
 
 | name | description |
 | --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Custom Type Descriptor Context |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets the container. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets the instance. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets the property descriptor. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the service. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Called when component changed. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Called when component changing. |
 
 ## See Also
 
@@ -29,80 +134,15 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # CustomTypeDescriptorContext class
-
-Custom Type Descriptor Context
-
-```csharp
-public class CustomTypeDescriptorContext : ITypeDescriptorContext
-```
-
-| parameter | description |
-| --- | --- |
-| propertyDescriptor | The property descriptor. |
-| instance | The instance. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptors](../PropertyGridHelpers.TypeDescriptorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# CustomTypeDescriptorContext class
-
-Custom Type Descriptor Context
-
-```csharp
-public class CustomTypeDescriptorContext : ITypeDescriptorContext
-```
-
-| parameter | description |
-| --- | --- |
-| propertyDescriptor | The property descriptor. |
-| instance | The instance. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptors](../PropertyGridHelpers.TypeDescriptorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -110,80 +150,15 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # CustomTypeDescriptorContext class
-
-Custom Type Descriptor Context
-
-```csharp
-public class CustomTypeDescriptorContext : ITypeDescriptorContext
-```
-
-| parameter | description |
-| --- | --- |
-| propertyDescriptor | The property descriptor. |
-| instance | The instance. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptors](../PropertyGridHelpers.TypeDescriptorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# CustomTypeDescriptorContext class
-
-Custom Type Descriptor Context
-
-```csharp
-public class CustomTypeDescriptorContext : ITypeDescriptorContext
-```
-
-| parameter | description |
-| --- | --- |
-| propertyDescriptor | The property descriptor. |
-| instance | The instance. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [CustomTypeDescriptorContext](CustomTypeDescriptorContext/CustomTypeDescriptorContext.md)(…) | Custom Type Descriptor Context |
-| [Container](CustomTypeDescriptorContext/Container.md) { get; } | Gets the container. |
-| [Instance](CustomTypeDescriptorContext/Instance.md) { get; } | Gets the instance. |
-| [PropertyDescriptor](CustomTypeDescriptorContext/PropertyDescriptor.md) { get; } | Gets the property descriptor. |
-| [GetService](CustomTypeDescriptorContext/GetService.md)(…) | Gets the service. |
-| [OnComponentChanged](CustomTypeDescriptorContext/OnComponentChanged.md)() | Called when component changed. |
-| [OnComponentChanging](CustomTypeDescriptorContext/OnComponentChanging.md)() | Called when component changing. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptors](../PropertyGridHelpers.TypeDescriptorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

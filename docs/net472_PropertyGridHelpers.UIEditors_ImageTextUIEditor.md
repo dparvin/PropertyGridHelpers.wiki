@@ -10,17 +10,197 @@ public class ImageTextUIEditor : UITypeEditor, IDisposable
 
 | name | description |
 | --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class. (2 constructors) |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Releases unmanaged and - optionally - managed resources. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | return that the editor will paint the items in the drop-down |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Paint the value in the drop-down list |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the image from embedded resource. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the image from file. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the image from resource. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the image from resource file. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the name of the module. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the target sizes. |
+| struct 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     | Target sizes for the image |
 
 ## Remarks
 
@@ -28,7 +208,22 @@ This editor is designed to display an enumeration in a UI with each value option
 
 ## Examples
 
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
+To use this editor, apply the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     to an enum property:
 
 ```csharp
 [Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
@@ -39,108 +234,15 @@ Ensure that the enum has descriptions or resources set up using the
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
      to provide the images.
@@ -151,108 +253,15 @@ Ensure that the enum has descriptions or resources set up using the [`EnumImageA
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -260,108 +269,15 @@ Ensure that the enum has descriptions or resources set up using the [`EnumImageA
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# ImageTextUIEditor class
-
-Provides a UITypeEditor for editing enumeration values that have associated images.
-
-```csharp
-public class ImageTextUIEditor : UITypeEditor, IDisposable
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [ImageTextUIEditor](ImageTextUIEditor/ImageTextUIEditor.md)(…) | Initializes a new instance of the [`ImageTextUIEditor`](./ImageTextUIEditor.md) class. (2 constructors) |
-| [Dispose](ImageTextUIEditor/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetPaintValueSupported](ImageTextUIEditor/GetPaintValueSupported.md)(…) | return that the editor will paint the items in the drop-down |
-| override [PaintValue](ImageTextUIEditor/PaintValue.md)(…) | Paint the value in the drop-down list |
-| static [GetImageFromEmbeddedResource](ImageTextUIEditor/GetImageFromEmbeddedResource.md)(…) | Gets the image from embedded resource. |
-| static [GetImageFromFile](ImageTextUIEditor/GetImageFromFile.md)(…) | Gets the image from file. |
-| static [GetImageFromResource](ImageTextUIEditor/GetImageFromResource.md)(…) | Gets the image from resource. |
-| static [GetImageFromResourceFile](ImageTextUIEditor/GetImageFromResourceFile.md)(…) | Gets the image from resource file. |
-| static [GetModuleName](ImageTextUIEditor/GetModuleName.md)(…) | Gets the name of the module. |
-| static [GetTargetSizes](ImageTextUIEditor/GetTargetSizes.md)(…) | Gets the target sizes. |
-| struct [TargetSizes](ImageTextUIEditor.TargetSizes.md) | Target sizes for the image |
-
-## Remarks
-
-This editor is designed to display an enumeration in a UI with each value optionally associated with an image. The editor can be customized to include additional functionality or presentation enhancements.
-
-## Examples
-
-To use this editor, apply the [`ImageTextUIEditor`](./ImageTextUIEditor.md) to an enum property:
-
-```csharp
-[Editor(typeof(ImageTextUIEditor), typeof(UITypeEditor))]
-public TestEnum EnumWithImages { get; set; }
-```
-
-Ensure that the enum has descriptions or resources set up using the [`EnumImageAttribute`](../PropertyGridHelpers.Attributes/EnumImageAttribute.md) to provide the images.
-
-## See Also
-
-* namespace [PropertyGridHelpers.UIEditors](../PropertyGridHelpers.UIEditorsNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

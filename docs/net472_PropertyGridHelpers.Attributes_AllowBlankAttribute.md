@@ -11,14 +11,164 @@ public class AllowBlankAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the allow blank attribute. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets a value indicating whether this 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     is allowing blank values. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Converts to string. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the blank label. |
+| static 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Determines whether blank is allowed in the specified context. |
 
 ## Remarks
 
@@ -26,208 +176,30 @@ This attribute is used in conjunction with editors like
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
      and converters like 
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
      to optionally include a blank entry in the list of selectable values.
@@ -247,104 +219,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -352,104 +235,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -457,104 +251,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -562,104 +267,15 @@ public string ResourcePath { get; set; }
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# AllowBlankAttribute class
-
-Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors.
-
-```csharp
-[AttributeUsage(AttributeTargets.Property)]
-public class AllowBlankAttribute : Attribute
-```
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [AllowBlankAttribute](AllowBlankAttribute/AllowBlankAttribute.md)(…) | Initializes a new instance of the [`AllowBlankAttribute`](./AllowBlankAttribute.md) class. |
-| static [GetAllowBlankAttribute](AllowBlankAttribute/GetAllowBlankAttribute.md)(…) | Gets the allow blank attribute. |
-| [Allow](AllowBlankAttribute/Allow.md) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](./AllowBlankAttribute.md) is allowing blank values. |
-| [IncludeItem](AllowBlankAttribute/IncludeItem.md) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
-| [ResourceItem](AllowBlankAttribute/ResourceItem.md) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |
-| override [ToString](AllowBlankAttribute/ToString.md)() | Converts to string. |
-| static [GetBlankLabel](AllowBlankAttribute/GetBlankLabel.md)(…) | Gets the blank label. |
-| static [IsBlankAllowed](AllowBlankAttribute/IsBlankAllowed.md)(…) | Determines whether blank is allowed in the specified context. |
-
-## Remarks
-
-This attribute is used in conjunction with editors like [`ResourcePathEditor`](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md) and converters like [`OnlySelectableTypeConverter`](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md) to optionally include a blank entry in the list of selectable values.
-
-## Examples
-
-```csharp
-[AllowBlank(includeItem: true, resourceItem: "Blank_DisplayText")]
-[Editor(typeof(ResourcePathEditor), typeof(UITypeEditor))]
-[TypeConverter(typeof(OnlySelectableTypeConverter))]
-public string ResourcePath { get; set; }
-```
-
-## See Also
-
-* class [ResourcePathEditor](../PropertyGridHelpers.UIEditors/ResourcePathEditor.md)
-* class [OnlySelectableTypeConverter](../PropertyGridHelpers.Converters/OnlySelectableTypeConverter.md)
-* namespace [PropertyGridHelpers.Attributes](../PropertyGridHelpers.AttributesNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

@@ -14,11 +14,86 @@ public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
 
 | name | description |
 | --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | The default constructor. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Determines whether this instance can convert from the specified context. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Determines whether this instance can convert to the specified context. |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Converts to. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Releases unmanaged and - optionally - managed resources. |
 
 ## See Also
 
@@ -26,74 +101,15 @@ public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # TypeConverter&lt;T&gt; class
-
-Convert a type to another type. Used for expandable objects.
-
-```csharp
-public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
-```
-
-| parameter | description |
-| --- | --- |
-| T | type to convert to or from |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Converters](../PropertyGridHelpers.ConvertersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# TypeConverter&lt;T&gt; class
-
-Convert a type to another type. Used for expandable objects.
-
-```csharp
-public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
-```
-
-| parameter | description |
-| --- | --- |
-| T | type to convert to or from |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Converters](../PropertyGridHelpers.ConvertersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -101,74 +117,15 @@ public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # TypeConverter&lt;T&gt; class
-
-Convert a type to another type. Used for expandable objects.
-
-```csharp
-public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
-```
-
-| parameter | description |
-| --- | --- |
-| T | type to convert to or from |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Converters](../PropertyGridHelpers.ConvertersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# TypeConverter&lt;T&gt; class
-
-Convert a type to another type. Used for expandable objects.
-
-```csharp
-public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
-```
-
-| parameter | description |
-| --- | --- |
-| T | type to convert to or from |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [TypeConverter](TypeConverter-1/TypeConverter.md)() | The default constructor. |
-| override [CanConvertFrom](TypeConverter-1/CanConvertFrom.md)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](TypeConverter-1/CanConvertTo.md)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](TypeConverter-1/ConvertTo.md)(…) | Converts to. |
-| [Dispose](TypeConverter-1/Dispose.md)() | Releases unmanaged and - optionally - managed resources. |
-
-## See Also
-
-* namespace [PropertyGridHelpers.Converters](../PropertyGridHelpers.ConvertersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     

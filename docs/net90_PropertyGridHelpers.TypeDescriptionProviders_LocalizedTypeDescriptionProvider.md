@@ -14,13 +14,88 @@ public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
 
 | name | description |
 | --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    () | Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class. |
+| 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Localized Type Description Provider |
+| override 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+    (…) | Gets the type descriptor. |
 
 ## Remarks
 
-Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
+Initializes a new instance of the 
+        param($match)
+
+        $text = $match.Groups[1].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
+
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
+        } else {
+            Write-Warning "Unresolved link: $originalLink in $file"
+            return $match.Value
+        }
+     class.
 
 ## Examples
 
@@ -52,126 +127,15 @@ public partial class TestControl : UserControl
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedTypeDescriptionProvider class
-
-Localized Type Description Provider
-
-```csharp
-public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
-```
-
-| parameter | description |
-| --- | --- |
-| type | The type. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptionProviders](../PropertyGridHelpers.TypeDescriptionProvidersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedTypeDescriptionProvider class
-
-Localized Type Description Provider
-
-```csharp
-public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
-```
-
-| parameter | description |
-| --- | --- |
-| type | The type. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptionProviders](../PropertyGridHelpers.TypeDescriptionProvidersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
@@ -179,126 +143,15 @@ public partial class TestControl : UserControl
         param($match)
 
         $text = $match.Groups[1].Value
-        $up = $match.Groups[2].Value
-        $targetFile = $match.Groups[3].Value
+        $originalLink = $match.Groups[2].Value -replace '\\', '/'
+        $normalizedPath = $originalLink.TrimStart('./')
 
-        $flattenedSelf = # LocalizedTypeDescriptionProvider class
-
-Localized Type Description Provider
-
-```csharp
-public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
-```
-
-| parameter | description |
-| --- | --- |
-| type | The type. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptionProviders](../PropertyGridHelpers.TypeDescriptionProvidersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name
-        $depth = ($up -split '\.\./').Length - 1
-        $basePath = ($flattenedSelf -replace '_', '/') -split '/' | Select-Object -First ($flattenedSelf.Length - $depth - 1)
-        $newRel = "$($basePath -join '/')/$targetFile" -replace '^/', ''
-
-        if ($pathMap.ContainsKey($newRel)) {
-            return "[$text]($($pathMap[$newRel]))"
+        if ($pathMap.ContainsKey($normalizedPath)) {
+            $flattenedName = $pathMap[$normalizedPath]
+            $flattenedNameNoExt = [System.IO.Path]::GetFileNameWithoutExtension($flattenedName)
+            return "[$text]($flattenedNameNoExt)"
         } else {
-            Write-Warning "Unresolved link: $match.Value in $(# LocalizedTypeDescriptionProvider class
-
-Localized Type Description Provider
-
-```csharp
-public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
-```
-
-| parameter | description |
-| --- | --- |
-| type | The type. |
-
-## Public Members
-
-| name | description |
-| --- | --- |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class. |
-| [LocalizedTypeDescriptionProvider](LocalizedTypeDescriptionProvider/LocalizedTypeDescriptionProvider.md)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](LocalizedTypeDescriptionProvider/GetTypeDescriptor.md)(…) | Gets the type descriptor. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](./LocalizedTypeDescriptionProvider.md) class.
-
-## Examples
-
-```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
-{
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
-}
-```
-
-## See Also
-
-* namespace [PropertyGridHelpers.TypeDescriptionProviders](../PropertyGridHelpers.TypeDescriptionProvidersNamespace.md.md)
-* assembly [PropertyGridHelpers](../PropertyGridHelpers.md)
-
-<!-- DO NOT EDIT: generated by xmldocmd for PropertyGridHelpers.dll -->
-.Name)"
+            Write-Warning "Unresolved link: $originalLink in $file"
             return $match.Value
         }
     
