@@ -1,8 +1,7 @@
 ## PropertyGridHelpers.Support namespace
 
 ## Summary
-The PropertyGridHelpers.Support namespace contains classes that 
-            support processes provided by PropertyGridHelpers.
+The PropertyGridHelpers.Support namespace contains classes that support processes provided by PropertyGridHelpers.
 
 
 | public type | description |

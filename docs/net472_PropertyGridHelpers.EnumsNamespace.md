@@ -1,9 +1,7 @@
 ## PropertyGridHelpers.Enums namespace
 
 ## Summary
-The PropertyGridHelpers.Enums namespace contains enumerations 
-            used in converters, Attributes and UIEditors in the 
-            PropertyGridHelpers component.
+The PropertyGridHelpers.Enums namespace contains enumerations used in converters, Attributes and UIEditors in the PropertyGridHelpers component.
 
 
 | public type | description |

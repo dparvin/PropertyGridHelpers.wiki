@@ -1,5 +1,11 @@
 ## PropertyGridHelpers.ServiceProviders namespace
 
+## Summary
+The PropertyGridHelpers.ServiceProviders namespace provides infrastructure for working with  in scenarios where lightweight or ad-hoc service resolution is needed. It includes the CustomServiceProvider, a simple implementation of  that can be used to manually register and resolve services without relying on a full dependency injection framework.
+
+This is useful for unit testing or for using core functionality from the PropertyGridHelpers library without relying on attributes or requiring integration with a visual property grid control.
+
+
 | public type | description |
 | --- | --- |
 | class [CustomServiceProvider](net472_PropertyGridHelpers.ServiceProviders_CustomServiceProvider) | Custom Service Provider |

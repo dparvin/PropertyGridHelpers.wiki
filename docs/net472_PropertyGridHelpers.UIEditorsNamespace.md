@@ -1,8 +1,7 @@
 ## PropertyGridHelpers.UIEditors namespace
 
 ## Summary
-The PropertyGridHelpers.UIEditors namespace contains UI editors that
-            provide a lot of helpful functionality for the property grid.
+The PropertyGridHelpers.UIEditors namespace contains UI editors that provide a lot of helpful functionality for the property grid.
 
 
 | public type | description |

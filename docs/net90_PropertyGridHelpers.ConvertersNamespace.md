@@ -1,8 +1,7 @@
 ## PropertyGridHelpers.Converters namespace
 
 ## Summary
-The PropertyGridHelpers.Converters namespace contains type converters 
-            used in displaying data in the property grid.
+The PropertyGridHelpers.Converters namespace contains type converters used in displaying data in the property grid.
 
 
 | public type | description |
