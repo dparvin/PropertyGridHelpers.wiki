@@ -1,5 +1,11 @@
 ## PropertyGridHelpers.Enums namespace
 
+## Summary
+The PropertyGridHelpers.Enums namespace contains enumerations 
+            used in converters, Attributes and UIEditors in the 
+            PropertyGridHelpers component.
+
+
 | public type | description |
 | --- | --- |
 | enum [ImageLocation](net90_PropertyGridHelpers.Enums_ImageLocation) | Select the location to look for the image to display |

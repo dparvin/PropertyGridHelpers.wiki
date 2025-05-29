@@ -1,5 +1,11 @@
 ## PropertyGridHelpers.TypeDescriptors namespace
 
+## Summary
+The PropertyGridHelpers.TypeDescriptors namespace contains type 
+            descriptors that can be used to help call routines in the Support 
+            namespace
+
+
 | public type | description |
 | --- | --- |
 | class [CustomTypeDescriptorContext](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext) | Custom Type Descriptor Context |

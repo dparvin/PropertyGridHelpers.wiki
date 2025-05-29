@@ -1,5 +1,17 @@
 ## PropertyGridHelpers.Attributes namespace
 
+## Summary
+Provides attributes that extend the functionality of property grids 
+            in the user's project.
+
+## Remarks
+The PropertyGridHelpers.Attributes namespace contains custom 
+            attributes designed to enhance the usage of property grids. These 
+            attributes support localization, image integration, and improved 
+            metadata handling, allowing for more flexible and user-friendly 
+            property grid displays.
+
+
 | public type | description |
 | --- | --- |
 | class [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |

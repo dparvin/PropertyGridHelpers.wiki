@@ -1,5 +1,9 @@
 ## PropertyGridHelpers.Controls namespace
 
+## Summary
+The PropertyGridHelpers.Controls namespace contains controls used in the property grid.
+
+
 | public type | description |
 | --- | --- |
 | class [AutoCompleteComboBox](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox) | A specialized ComboBox designed for use in a PropertyGrid drop-down editor, supporting auto-completion and value commitment handling. |

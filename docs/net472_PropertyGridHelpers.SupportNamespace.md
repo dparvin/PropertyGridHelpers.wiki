@@ -1,5 +1,10 @@
 ## PropertyGridHelpers.Support namespace
 
+## Summary
+The PropertyGridHelpers.Support namespace contains classes that 
+            support processes provided by PropertyGridHelpers.
+
+
 | public type | description |
 | --- | --- |
 | interface [IDropDownEditorControl](net472_PropertyGridHelpers.Support_IDropDownEditorControl) | Interface for a control that can be used to edit a value in a drop-down editor. |

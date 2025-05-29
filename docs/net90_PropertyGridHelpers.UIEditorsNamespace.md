@@ -1,5 +1,10 @@
 ## PropertyGridHelpers.UIEditors namespace
 
+## Summary
+The PropertyGridHelpers.UIEditors namespace contains UI editors that
+            provide a lot of helpful functionality for the property grid.
+
+
 | public type | description |
 | --- | --- |
 | class [AutoCompleteComboBoxEditor](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) | Provides a UITypeEditor that displays an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox) in a drop-down editor within the PropertyGrid. |
