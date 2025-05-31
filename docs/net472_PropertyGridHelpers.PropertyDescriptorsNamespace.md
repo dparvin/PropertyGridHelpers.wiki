@@ -6,6 +6,7 @@ Provides objects to describe the meta data for a property
 ## Remarks
 These classes are used to provide additional information about properties in the classes that they are applied to.  They are usually applied automatically by a TypeDescriptorProvider.
 
+## Public Types
 
 | public type | description |
 | --- | --- |

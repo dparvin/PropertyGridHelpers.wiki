@@ -6,6 +6,7 @@ Provides objects to describe the meta data for all the properties in the class w
 ## Remarks
 This namespace contains type description providers and related classes that extend or customize how types and their properties are represented within property grids. It is primarily used to support enhanced design-time and runtime experiences by providing metadata such as property visibility, display names, categories, and descriptions.
 
+## Public Types
 
 | public type | description |
 | --- | --- |

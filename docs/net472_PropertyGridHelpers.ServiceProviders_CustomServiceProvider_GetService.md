@@ -1,6 +1,6 @@
 # CustomServiceProvider.GetService method
 
-Gets the service.
+Retrieves a service object of the specified type.
 
 ```csharp
 public object GetService(Type serviceType)
@@ -8,7 +8,11 @@ public object GetService(Type serviceType)
 
 | parameter | description |
 | --- | --- |
-| serviceType | Type of the service. |
+| serviceType | An object that specifies the type of service object to retrieve. |
+
+## Return Value
+
+A service object of type *serviceType*, or `null` if no service of that type is registered.
 
 ## See Also
 

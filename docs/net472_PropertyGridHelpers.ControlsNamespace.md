@@ -3,6 +3,7 @@
 ## Summary
 The PropertyGridHelpers.Controls namespace contains controls used in the property grid.
 
+## Public Types
 
 | public type | description |
 | --- | --- |

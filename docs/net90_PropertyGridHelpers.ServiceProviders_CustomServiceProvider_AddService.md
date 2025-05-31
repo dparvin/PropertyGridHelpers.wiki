@@ -1,6 +1,6 @@
 # CustomServiceProvider.AddService method
 
-Adds the service.
+Registers a service instance with the specified service type.
 
 ```csharp
 public void AddService(Type serviceType, object serviceInstance)
@@ -8,8 +8,14 @@ public void AddService(Type serviceType, object serviceInstance)
 
 | parameter | description |
 | --- | --- |
-| serviceType | Type of the service. |
-| serviceInstance | The service instance. |
+| serviceType | The type that identifies the service. |
+| serviceInstance | The instance of the service to associate with the type. |
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | Thrown if *serviceType* or *serviceInstance* is `null`. |
 
 ## See Also
 

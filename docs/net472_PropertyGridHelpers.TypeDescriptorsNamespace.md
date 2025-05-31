@@ -3,6 +3,7 @@
 ## Summary
 The PropertyGridHelpers.TypeDescriptors namespace contains type descriptors that can be used to help call routines in the Support namespace
 
+## Public Types
 
 | public type | description |
 | --- | --- |

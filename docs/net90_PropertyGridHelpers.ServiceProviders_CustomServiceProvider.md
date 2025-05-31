@@ -1,6 +1,6 @@
 # CustomServiceProvider class
 
-Custom Service Provider
+A lightweight implementation of IServiceProvider that allows manual registration and retrieval of service instances by type.
 
 ```csharp
 public class CustomServiceProvider : IServiceProvider
@@ -11,8 +11,20 @@ public class CustomServiceProvider : IServiceProvider
 | name | description |
 | --- | --- |
 | [CustomServiceProvider](net90_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_CustomServiceProvider)() | The default constructor. |
-| [AddService](net90_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_AddService)(…) | Adds the service. |
-| [GetService](net90_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_GetService)(…) | Gets the service. |
+| [AddService](net90_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_AddService)(…) | Registers a service instance with the specified service type. |
+| [GetService](net90_PropertyGridHelpers.ServiceProviders_CustomServiceProvider_GetService)(…) | Retrieves a service object of the specified type. |
+
+## Remarks
+
+This class is useful in testing scenarios or situations where full-fledged dependency injection is unnecessary. It is also used internally by the `PropertyGridHelpers` library to support dynamic or programmatic access to services that would otherwise be resolved via attributes.
+
+## Examples
+
+```csharp
+var provider = new CustomServiceProvider();
+provider.AddService(typeof(IMyService), new MyService());
+var service = provider.GetService(typeof(IMyService)) as IMyService;
+```
 
 ## See Also
 
