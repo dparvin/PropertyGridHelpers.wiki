@@ -11,10 +11,12 @@ public class AutoCompleteSetupAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSetupAttribute)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class. (11 constructors) |
+| [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSetupAttribute)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class. (13 constructors) |
 | [AutoCompleteMode](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode) { get; } | Gets the mode that controls how suggestions are shown in the UI. |
 | [AutoCompleteSource](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) { get; } | Gets the source of auto-complete suggestions. |
 | [DropDownStyle](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle) { get; } | Gets the style of the drop-down editor. |
+| [InitializationException](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_InitializationException) { get; } | Gets the initialization exception. |
+| [IsValid](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_IsValid) { get; } | Returns true if ... is valid. |
 | [Values](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values) { get; } | Gets the set of custom string values used for auto-complete suggestions. |
 | override [ToString](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ToString)() | Converts to string. |
 

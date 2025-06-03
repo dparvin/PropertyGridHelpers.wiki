@@ -1,4 +1,4 @@
-# AutoCompleteSetupAttribute constructor (1 of 11)
+# AutoCompleteSetupAttribute constructor (1 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -18,7 +18,7 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource = AutoCo
 
 ---
 
-# AutoCompleteSetupAttribute constructor (2 of 11)
+# AutoCompleteSetupAttribute constructor (2 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -38,7 +38,7 @@ public AutoCompleteSetupAttribute(params string[] values)
 
 ---
 
-# AutoCompleteSetupAttribute constructor (3 of 11)
+# AutoCompleteSetupAttribute constructor (3 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -58,7 +58,7 @@ public AutoCompleteSetupAttribute(Type providerType)
 
 ---
 
-# AutoCompleteSetupAttribute constructor (4 of 11)
+# AutoCompleteSetupAttribute constructor (4 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -79,7 +79,7 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, params stri
 
 ---
 
-# AutoCompleteSetupAttribute constructor (5 of 11)
+# AutoCompleteSetupAttribute constructor (5 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -100,7 +100,7 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, Type provid
 
 ---
 
-# AutoCompleteSetupAttribute constructor (6 of 11)
+# AutoCompleteSetupAttribute constructor (6 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -122,7 +122,7 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource,
 
 ---
 
-# AutoCompleteSetupAttribute constructor (7 of 11)
+# AutoCompleteSetupAttribute constructor (7 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -143,7 +143,7 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, params string[] v
 
 ---
 
-# AutoCompleteSetupAttribute constructor (8 of 11)
+# AutoCompleteSetupAttribute constructor (8 of 13)
 
 Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
@@ -164,15 +164,13 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, Type providerType
 
 ---
 
-# AutoCompleteSetupAttribute constructor (9 of 11)
+# AutoCompleteSetupAttribute constructor (9 of 13)
 
 Initializes a new instance using a predefined source and mode.
 
 ```csharp
-public AutoCompleteSetupAttribute(
-    AutoCompleteMode autoCompleteMode = AutoCompleteMode.SuggestAppend, 
-    AutoCompleteSource autoCompleteSource = AutoCompleteSource.None, 
-    ComboBoxStyle dropDownStyle = ComboBoxStyle.DropDown)
+public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, 
+    AutoCompleteSource autoCompleteSource, ComboBoxStyle dropDownStyle)
 ```
 
 | parameter | description |
@@ -189,7 +187,7 @@ public AutoCompleteSetupAttribute(
 
 ---
 
-# AutoCompleteSetupAttribute constructor (10 of 11)
+# AutoCompleteSetupAttribute constructor (10 of 13)
 
 Initializes a new instance using a list of values and an optional mode.
 
@@ -204,12 +202,6 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 | dropDownStyle | The drop down style. |
 | values | The values. |
 
-## Exceptions
-
-| exception | condition |
-| --- | --- |
-| ArgumentException | At least one auto-complete value must be provided. |
-
 ## See Also
 
 * class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
@@ -218,7 +210,7 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 ---
 
-# AutoCompleteSetupAttribute constructor (11 of 11)
+# AutoCompleteSetupAttribute constructor (11 of 13)
 
 Initializes a new instance using a type provider.
 
@@ -241,6 +233,59 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 | ArgumentException | The type '{providerType.FullName}' must define a public static property named '{requiredPropertyName}'. or The '{requiredPropertyName}' property on '{providerType.FullName}' must be of type string[]. |
 | ArgumentNullException | providerType |
 | ArgumentException | The type '{providerType.FullName}' must define a public static property named 'Values'. or The 'Values' property on '{providerType.FullName}' must be of type string[]. |
+
+## See Also
+
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
+* namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
+
+---
+
+# AutoCompleteSetupAttribute constructor (12 of 13)
+
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
+
+```csharp
+public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource, 
+    AutoCompleteMode autoCompleteMode, params string[] values)
+```
+
+| parameter | description |
+| --- | --- |
+| autoCompleteSource | The automatic complete source. |
+| autoCompleteMode | The automatic complete mode. |
+| values | The values. |
+
+## See Also
+
+* class [AutoCompleteSetupAttribute](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute)
+* namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
+* assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
+
+---
+
+# AutoCompleteSetupAttribute constructor (13 of 13)
+
+Initializes a new instance using a list of values and an optional mode.
+
+```csharp
+public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, 
+    AutoCompleteSource autoCompleteSource, ComboBoxStyle dropDownStyle, params string[] values)
+```
+
+| parameter | description |
+| --- | --- |
+| autoCompleteMode | The automatic complete mode. |
+| autoCompleteSource | The automatic complete source. |
+| dropDownStyle | The drop down style. |
+| values | The values. |
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | At least one auto-complete value must be provided. |
 
 ## See Also
 
