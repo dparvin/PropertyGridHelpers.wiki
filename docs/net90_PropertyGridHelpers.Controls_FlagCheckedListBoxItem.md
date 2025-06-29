@@ -3,7 +3,7 @@
 Represents an item in the CheckListBox
 
 ```csharp
-public class FlagCheckedListBoxItem
+public class FlagCheckedListBoxItem : ItemWrapper<int>
 ```
 
 ## Public Members
@@ -11,14 +11,12 @@ public class FlagCheckedListBoxItem
 | name | description |
 | --- | --- |
 | [FlagCheckedListBoxItem](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_FlagCheckedListBoxItem)(…) | Initializes a new instance of the [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) class. |
-| [Caption](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_Caption) { get; } | Gets the caption. |
 | [IsFlag](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsFlag) { get; } | Returns true if the value corresponds to a single bit being set |
-| [Value](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_Value) { get; } | Gets or sets the value. |
 | [IsMemberFlag](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsMemberFlag)(…) | Returns true if this value is a member of the composite bit value |
-| override [ToString](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_ToString)() | Returns a String that represents this instance. |
 
 ## See Also
 
+* class [ItemWrapper&lt;T&gt;](net90_PropertyGridHelpers.Controls_ItemWrapper-1)
 * namespace [PropertyGridHelpers.Controls](net90_PropertyGridHelpers.ControlsNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 * [FlagCheckedListBoxItem.cs](https://github.com/dparvin/PropertyGridHelpers/tree/master/Code/PropertyGridHelpers/Controls/FlagCheckedListBoxItem.cs)

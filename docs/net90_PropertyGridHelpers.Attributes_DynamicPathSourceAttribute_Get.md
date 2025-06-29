@@ -1,9 +1,9 @@
-# AllowBlankAttribute.GetAllowBlankAttribute method
+# DynamicPathSourceAttribute.Get method
 
-Gets the allow blank attribute.
+Gets the specified context.
 
 ```csharp
-public static AllowBlankAttribute GetAllowBlankAttribute(ITypeDescriptorContext context)
+public static DynamicPathSourceAttribute Get(ITypeDescriptorContext context)
 ```
 
 | parameter | description |
@@ -12,7 +12,7 @@ public static AllowBlankAttribute GetAllowBlankAttribute(ITypeDescriptorContext 
 
 ## See Also
 
-* class [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute)
+* class [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute)
 * namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 

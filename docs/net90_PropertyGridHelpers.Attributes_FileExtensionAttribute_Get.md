@@ -1,6 +1,6 @@
 # FileExtensionAttribute.Get method
 
-Gets the File Extension Attribute from the enum value.
+Gets the [`FileExtensionAttribute`](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) from the passed context.
 
 ```csharp
 public static FileExtensionAttribute Get(ITypeDescriptorContext context)

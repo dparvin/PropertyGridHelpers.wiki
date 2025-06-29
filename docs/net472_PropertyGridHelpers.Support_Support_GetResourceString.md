@@ -30,8 +30,8 @@ This method uses a ResourceManager to retrieve the localized string based on the
 Example usage:
 
 ```csharp
-string message = GetResourceString("WelcomeMessage", typeof(Resources.Messages));
-Console.WriteLine(message); // Outputs localized message or "WelcomeMessage" if not found
+ string message = GetResourceString("WelcomeMessage", typeof(Resources.Messages));
+            Console.WriteLine(message); // Outputs localized message or "WelcomeMessage" if not found
 ```
 
 ## See Also

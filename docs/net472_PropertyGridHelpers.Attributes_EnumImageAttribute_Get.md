@@ -1,4 +1,4 @@
-# EnumImageAttribute.Get method
+# EnumImageAttribute.Get method (1 of 2)
 
 Retrieves the [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) associated with a given Enum value.
 
@@ -13,6 +13,26 @@ public static EnumImageAttribute Get(Enum value)
 ## Return Value
 
 The corresponding [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) instance, or `null` if none is found.
+
+## See Also
+
+* class [EnumImageAttribute](net472_PropertyGridHelpers.Attributes_EnumImageAttribute)
+* namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
+* assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
+
+---
+
+# EnumImageAttribute.Get method (2 of 2)
+
+Gets the specified context.
+
+```csharp
+public static EnumImageAttribute Get(ITypeDescriptorContext context)
+```
+
+| parameter | description |
+| --- | --- |
+| context | The context. |
 
 ## See Also
 

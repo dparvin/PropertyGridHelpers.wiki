@@ -16,7 +16,7 @@ public class FileExtensionAttribute : Attribute
 | name | description |
 | --- | --- |
 | [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_FileExtensionAttribute)(…) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
-| static [Get](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Gets the File Extension Attribute from the enum value. |
+| static [Get](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Gets the [`FileExtensionAttribute`](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) from the passed context. |
 | [PropertyName](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_PropertyName) { get; } | Gets the name of the property. |
 | static [Exists](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Exists)(…) | Exists the specified value. |
 

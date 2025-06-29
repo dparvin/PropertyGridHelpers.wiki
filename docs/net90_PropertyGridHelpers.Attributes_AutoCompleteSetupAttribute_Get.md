@@ -1,14 +1,14 @@
-# AutoCompleteSetupAttribute.InitializationException property
+# AutoCompleteSetupAttribute.Get method
 
-Gets the initialization exception.
+Get the [`AutoCompleteSetupAttribute`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) for the specified context.
 
 ```csharp
-public Exception InitializationException { get; }
+public static AutoCompleteSetupAttribute Get(ITypeDescriptorContext context)
 ```
 
-## Property Value
-
-The initialization exception.
+| parameter | description |
+| --- | --- |
+| context | The context. |
 
 ## See Also
 

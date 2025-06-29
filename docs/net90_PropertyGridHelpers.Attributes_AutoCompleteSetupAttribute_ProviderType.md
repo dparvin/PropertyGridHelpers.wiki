@@ -1,14 +1,14 @@
-# AutoCompleteSetupAttribute.IsValid property
+# AutoCompleteSetupAttribute.ProviderType property
 
-Returns true if ... is valid.
+Gets the type of the provider.
 
 ```csharp
-public bool IsValid { get; }
+public Type ProviderType { get; }
 ```
 
 ## Property Value
 
-`true` if this instance is valid; otherwise, `false`.
+The type of the provider.
 
 ## See Also
 

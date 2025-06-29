@@ -12,7 +12,7 @@ public bool IsMemberFlag(FlagCheckedListBoxItem composite)
 
 ## Return Value
 
-`true` if [is member flag] [the specified composite]; otherwise, `false`.
+`true` if flag is member flag the specified composite; otherwise, `false`.
 
 ## See Also
 

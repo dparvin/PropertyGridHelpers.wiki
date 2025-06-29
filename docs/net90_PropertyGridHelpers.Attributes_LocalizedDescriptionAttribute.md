@@ -16,6 +16,7 @@ public class LocalizedDescriptionAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedDescriptionAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute_LocalizedDescriptionAttribute)(…) | Specifies a localized description for a property, event, or other member in a class. |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute_Get)(…) | Gets the [`LocalizedDescriptionAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute) from the specified context. |
 
 ## Remarks
 

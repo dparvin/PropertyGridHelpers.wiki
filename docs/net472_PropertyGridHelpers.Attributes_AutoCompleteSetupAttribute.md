@@ -12,13 +12,15 @@ public class AutoCompleteSetupAttribute : Attribute
 | name | description |
 | --- | --- |
 | [AutoCompleteSetupAttribute](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSetupAttribute)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class. (13 constructors) |
+| static [Get](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Get)(…) | Get the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) for the specified context. |
 | [AutoCompleteMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode) { get; } | Gets the mode that controls how suggestions are shown in the UI. |
 | [AutoCompleteSource](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) { get; } | Gets the source of auto-complete suggestions. |
 | [DropDownStyle](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle) { get; } | Gets the style of the drop-down editor. |
-| [InitializationException](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_InitializationException) { get; } | Gets the initialization exception. |
-| [IsValid](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_IsValid) { get; } | Returns true if ... is valid. |
+| [Mode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Mode) { get; } | Gets the mode that the attribute was created in. |
+| [ProviderType](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType) { get; } | Gets the type of the provider. |
 | [Values](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values) { get; } | Gets the set of custom string values used for auto-complete suggestions. |
 | override [ToString](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ToString)() | Converts to string. |
+| enum [SourceMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute.SourceMode) | Defines the mode for auto-complete suggestions. |
 
 ## Remarks
 

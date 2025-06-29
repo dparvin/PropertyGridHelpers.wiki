@@ -18,7 +18,7 @@ public class AllowBlankAttribute : Attribute
 | name | description |
 | --- | --- |
 | [AllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_AllowBlankAttribute)(…) | Specifies whether a blank (empty) value is allowed for a property, typically used in dropdown editors. |
-| static [GetAllowBlankAttribute](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_GetAllowBlankAttribute)(…) | Gets the allow blank attribute. |
+| static [Get](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_Get)(…) | Gets the specified context. |
 | [Allow](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_Allow) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute) is allowing blank values. |
 | [IncludeItem](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_IncludeItem) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
 | [ResourceItem](net90_PropertyGridHelpers.Attributes_AllowBlankAttribute_ResourceItem) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |

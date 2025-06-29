@@ -12,6 +12,7 @@ public class LocalizedCategoryAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedCategoryAttribute](net472_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute_LocalizedCategoryAttribute)(…) | Initializes a new instance of the [`LocalizedCategoryAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute_Get)(…) | Gets the [`LocalizedCategoryAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedCategoryAttribute) from the specified context. |
 
 ## Remarks
 

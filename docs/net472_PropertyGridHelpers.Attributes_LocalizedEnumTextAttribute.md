@@ -12,6 +12,7 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedEnumTextAttribute](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Initializes a new instance of the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Gets the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) for the specified Enum value. (2 methods) |
 
 ## Examples
 

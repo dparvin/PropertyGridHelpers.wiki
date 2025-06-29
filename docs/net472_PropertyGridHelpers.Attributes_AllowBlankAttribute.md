@@ -12,7 +12,7 @@ public class AllowBlankAttribute : Attribute
 | name | description |
 | --- | --- |
 | [AllowBlankAttribute](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_AllowBlankAttribute)(…) | Initializes a new instance of the [`AllowBlankAttribute`](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute) class. |
-| static [GetAllowBlankAttribute](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_GetAllowBlankAttribute)(…) | Gets the allow blank attribute. |
+| static [Get](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_Get)(…) | Gets the specified context. |
 | [Allow](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_Allow) { get; } | Gets a value indicating whether this [`AllowBlankAttribute`](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute) is allowing blank values. |
 | [IncludeItem](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_IncludeItem) { get; } | Gets a value indicating whether to include item an item in the dropdown to indicate blank. |
 | [ResourceItem](net472_PropertyGridHelpers.Attributes_AllowBlankAttribute_ResourceItem) { get; } | Gets the resource item to use for displaying the blank item (Leaves it empty when this is not provided). |

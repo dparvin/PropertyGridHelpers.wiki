@@ -11,6 +11,7 @@ public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBo
 | name | description |
 | --- | --- |
 | [AutoCompleteComboBoxEditor](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_AutoCompleteComboBoxEditor)() | The default constructor. |
+| [Converter](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_Converter) { get; set; } | Gets or sets the converter. |
 | override [EditValue](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_EditValue)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
 
 ## Remarks

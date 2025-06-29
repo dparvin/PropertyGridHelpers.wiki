@@ -17,6 +17,7 @@ public class ResourcePathAttribute : Attribute
 | name | description |
 | --- | --- |
 | [ResourcePathAttribute](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePathAttribute)(…) | Specifies a resource path for use with the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
+| static [Get](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_Get)(…) | Gets the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the specified Enum value. |
 | [ResourceAssembly](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceAssembly) { get; } | Gets the resource assembly. |
 | [ResourcePath](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePath) { get; } | Gets the resource path associated with the property or enum value. |
 | [GetAssembly](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_GetAssembly)() | Resolves the assembly object from the stored assembly name. |

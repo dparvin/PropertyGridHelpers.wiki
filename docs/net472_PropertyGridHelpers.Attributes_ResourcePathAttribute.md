@@ -12,6 +12,7 @@ public class ResourcePathAttribute : Attribute
 | name | description |
 | --- | --- |
 | [ResourcePathAttribute](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePathAttribute)(…) | Initializes a new instance of the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) class with the specified resource path. |
+| static [Get](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_Get)(…) | Gets the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the specified Enum value. |
 | [ResourceAssembly](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceAssembly) { get; } | Gets the resource assembly. |
 | [ResourcePath](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePath) { get; } | Gets the resource path associated with the property or enum value. |
 | [GetAssembly](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_GetAssembly)() | Resolves the assembly object from the stored assembly name. |

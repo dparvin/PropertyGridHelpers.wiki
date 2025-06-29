@@ -1,9 +1,9 @@
-# AllowBlankAttribute.GetAllowBlankAttribute method
+# AllowBlankAttribute.Get method
 
-Gets the allow blank attribute.
+Gets the specified context.
 
 ```csharp
-public static AllowBlankAttribute GetAllowBlankAttribute(ITypeDescriptorContext context)
+public static AllowBlankAttribute Get(ITypeDescriptorContext context)
 ```
 
 | parameter | description |

@@ -15,6 +15,7 @@ public abstract class LocalizedTextAttribute : Attribute
 
 | name | description |
 | --- | --- |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_Get)(…) | Gets the [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) from the specified context. |
 | [ResourceKey](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_ResourceKey) { get; } | Gets the resource key. |
 | [GetLocalizedText](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_GetLocalizedText)(…) | Gets the localized text. |
 

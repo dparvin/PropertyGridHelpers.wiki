@@ -41,16 +41,11 @@ Normally a user would not call this method directly, but it is used by the UIEdi
 Example usage:
 
 ```csharp
-[FileExtension(nameof(FileType))]
-public string FileName { get; set; } = "example";
-
-public string FileType { get; set; } = "xml";
-
-var PropertyDescriptor = TypeDescriptor.GetProperties(this)[nameof(FileName)];
-var context = new CustomTypeDescriptorContext(PropertyDescriptor, this);
-
-string extension = GetFileExtension(context);
-Console.WriteLine(extension); // Outputs: "xml"
+ [FileExtension(nameof(FileType))] public string FileName { get; set; } = "example"; 
+            public string FileType { get; set; } = "xml";  var PropertyDescriptor =
+            TypeDescriptor.GetProperties(this)[nameof(FileName)]; var context = new
+            CustomTypeDescriptorContext(PropertyDescriptor, this);  string extension = GetFileExtension(context);
+            Console.WriteLine(extension); // Outputs: "xml"
 ```
 
 ## See Also

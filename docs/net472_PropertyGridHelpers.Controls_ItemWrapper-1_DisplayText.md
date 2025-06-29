@@ -1,18 +1,18 @@
-# FlagCheckedListBoxItem.Value property
+# ItemWrapper&lt;T&gt;.DisplayText property
 
-Gets or sets the value.
+Gets the display text.
 
 ```csharp
-public int Value { get; }
+public string DisplayText { get; }
 ```
 
 ## Property Value
 
-The value.
+The display text.
 
 ## See Also
 
-* class [FlagCheckedListBoxItem](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem)
+* class [ItemWrapper&lt;T&gt;](net472_PropertyGridHelpers.Controls_ItemWrapper-1)
 * namespace [PropertyGridHelpers.Controls](net472_PropertyGridHelpers.ControlsNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
 

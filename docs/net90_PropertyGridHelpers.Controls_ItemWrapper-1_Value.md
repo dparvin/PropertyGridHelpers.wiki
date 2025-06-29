@@ -1,18 +1,18 @@
-# FlagCheckedListBoxItem.Caption property
+# ItemWrapper&lt;T&gt;.Value property
 
-Gets the caption.
+Gets the value.
 
 ```csharp
-public string Caption { get; }
+public T Value { get; }
 ```
 
 ## Property Value
 
-The caption.
+The value.
 
 ## See Also
 
-* class [FlagCheckedListBoxItem](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem)
+* class [ItemWrapper&lt;T&gt;](net90_PropertyGridHelpers.Controls_ItemWrapper-1)
 * namespace [PropertyGridHelpers.Controls](net90_PropertyGridHelpers.ControlsNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)
 

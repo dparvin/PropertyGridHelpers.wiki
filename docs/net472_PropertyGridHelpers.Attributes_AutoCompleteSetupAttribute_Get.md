@@ -1,14 +1,14 @@
-# AutoCompleteSetupAttribute.IsValid property
+# AutoCompleteSetupAttribute.Get method
 
-Returns true if ... is valid.
+Get the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) for the specified context.
 
 ```csharp
-public bool IsValid { get; }
+public static AutoCompleteSetupAttribute Get(ITypeDescriptorContext context)
 ```
 
-## Property Value
-
-`true` if this instance is valid; otherwise, `false`.
+| parameter | description |
+| --- | --- |
+| context | The context. |
 
 ## See Also
 

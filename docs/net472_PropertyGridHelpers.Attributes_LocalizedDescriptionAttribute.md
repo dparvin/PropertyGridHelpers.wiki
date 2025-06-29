@@ -12,6 +12,7 @@ public class LocalizedDescriptionAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedDescriptionAttribute](net472_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute_LocalizedDescriptionAttribute)(…) | Initializes a new instance of the [`LocalizedDescriptionAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute_Get)(…) | Gets the [`LocalizedDescriptionAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedDescriptionAttribute) from the specified context. |
 
 ## Remarks
 

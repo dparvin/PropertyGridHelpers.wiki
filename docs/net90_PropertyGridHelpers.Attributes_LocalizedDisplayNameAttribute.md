@@ -16,6 +16,7 @@ public class LocalizedDisplayNameAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedDisplayNameAttribute](net90_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute_LocalizedDisplayNameAttribute)(…) | Specifies a localized display name for a property, event, or other member in a class. |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute_Get)(…) | Gets the [`LocalizedDisplayNameAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedDisplayNameAttribute) from the specified context. |
 
 ## Remarks
 

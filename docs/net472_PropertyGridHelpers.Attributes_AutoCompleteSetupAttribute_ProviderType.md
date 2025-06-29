@@ -1,14 +1,14 @@
-# AutoCompleteSetupAttribute.InitializationException property
+# AutoCompleteSetupAttribute.ProviderType property
 
-Gets the initialization exception.
+Gets the type of the provider.
 
 ```csharp
-public Exception InitializationException { get; }
+public Type ProviderType { get; }
 ```
 
 ## Property Value
 
-The initialization exception.
+The type of the provider.
 
 ## See Also
 

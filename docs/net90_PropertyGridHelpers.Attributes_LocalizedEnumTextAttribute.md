@@ -16,6 +16,7 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Gets the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) for the specified Enum value. (2 methods) |
 
 ## Remarks
 

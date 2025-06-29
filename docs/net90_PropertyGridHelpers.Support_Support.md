@@ -11,7 +11,10 @@ public static class Support
 | name | description |
 | --- | --- |
 | static [CheckResourceType](net90_PropertyGridHelpers.Support_Support_CheckResourceType)(…) | Analyzes the resources embedded within a given assembly and prints details about their type and structure. |
+| static [GetEnumField](net90_PropertyGridHelpers.Support_Support_GetEnumField)(…) | Retrieves the FieldInfo for a specific enum value. |
 | static [GetFileExtension](net90_PropertyGridHelpers.Support_Support_GetFileExtension)(…) | Retrieves the file extension associated with a property, if specified. |
+| static [GetFirstCustomAttribute&lt;T&gt;](net90_PropertyGridHelpers.Support_Support_GetFirstCustomAttribute)(…) | Retrieves the first custom attribute of the specified type applied to the given MemberInfo. |
+| static [GetPropertyInfo](net90_PropertyGridHelpers.Support_Support_GetPropertyInfo)(…) | Retrieves the PropertyInfo for the property described by the specified ITypeDescriptorContext. |
 | static [GetResourcePath](net90_PropertyGridHelpers.Support_Support_GetResourcePath)(…) | Determines the resource path based on the specified property or related data type. |
 | static [GetResourcesNames](net90_PropertyGridHelpers.Support_Support_GetResourcesNames)(…) | Gets the resources names from the assembly where the enum is located. |
 | static [GetResourceString](net90_PropertyGridHelpers.Support_Support_GetResourceString)(…) | Retrieves a localized string from a resource file based on the specified resource key. |

@@ -1,6 +1,6 @@
-# FlagCheckedListBoxItem.ToString method
+# ItemWrapper&lt;T&gt;.ToString method
 
-Returns a String that represents this instance.
+Converts to string.
 
 ```csharp
 public override string ToString()
@@ -12,7 +12,7 @@ A String that represents this instance.
 
 ## See Also
 
-* class [FlagCheckedListBoxItem](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem)
+* class [ItemWrapper&lt;T&gt;](net472_PropertyGridHelpers.Controls_ItemWrapper-1)
 * namespace [PropertyGridHelpers.Controls](net472_PropertyGridHelpers.ControlsNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
 

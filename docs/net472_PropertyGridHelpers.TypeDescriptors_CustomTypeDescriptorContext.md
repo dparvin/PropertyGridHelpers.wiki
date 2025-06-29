@@ -17,6 +17,7 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
 | [GetService](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_GetService)(…) | Gets the service. |
 | [OnComponentChanged](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanged)() | Called when component changed. |
 | [OnComponentChanging](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanging)() | Called when component changing. |
+| static [Create](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Create)(…) | Creates the context. |
 
 ## See Also
 

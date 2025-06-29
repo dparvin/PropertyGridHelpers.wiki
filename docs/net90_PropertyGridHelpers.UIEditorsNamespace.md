@@ -7,6 +7,7 @@ The PropertyGridHelpers.UIEditors namespace contains UI editors that provide a l
 
 | public type | description |
 | --- | --- |
+| class [AutoCompleteComboBoxEditor&lt;T&gt;](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor-1) | A generic [`AutoCompleteComboBoxEditor`](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) for editing enum values in a PropertyGrid. |
 | class [AutoCompleteComboBoxEditor](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) | Provides a UITypeEditor that displays an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox) in a drop-down editor within the PropertyGrid. |
 | class [CollectionUIEditor&lt;T&gt;](net90_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) | Generic class for dealing with a list of items of a specific type |
 | class [DropDownVisualizer&lt;TControl&gt;](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1) | A reusable drop-down UITypeEditor that hosts a custom Windows Forms control to edit a property value. |

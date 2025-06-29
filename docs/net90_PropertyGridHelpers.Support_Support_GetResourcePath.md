@@ -35,11 +35,8 @@ This method searches for the resource path using the following order of preceden
 Example usage:
 
 ```csharp
-[ResourcePath("Custom.Resources")]
-public enum MyEnum { Value1, Value2 }
-
-string path = GetResourcePath(null, typeof(MyEnum));
-Console.WriteLine(path); // Outputs: "Custom.Resources"
+ [ResourcePath("Custom.Resources")] public enum MyEnum { Value1, Value2 }  string path
+            = GetResourcePath(null, typeof(MyEnum)); Console.WriteLine(path); // Outputs: "Custom.Resources"
 ```
 
 ## See Also

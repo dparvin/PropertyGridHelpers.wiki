@@ -13,7 +13,7 @@ public class EnumImageAttribute : Attribute
 | --- | --- |
 | [EnumImageAttribute](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImageAttribute)() | Initializes a new instance of the [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) class with default values (null image, embedded location). |
 | [EnumImageAttribute](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImageAttribute)(…) | Initializes a new instance of the [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) class with the specified image location. (2 constructors) |
-| static [Get](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_Get)(…) | Retrieves the [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) associated with a given Enum value. |
+| static [Get](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_Get)(…) | Retrieves the [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) associated with a given Enum value. (2 methods) |
 | [EnumImage](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_EnumImage) { get; } | Gets the name or resource key of the image associated with the Enum item. |
 | [ImageLocation](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_ImageLocation) { get; } | Gets the storage location of the associated image. |
 | static [Exists](net472_PropertyGridHelpers.Attributes_EnumImageAttribute_Exists)(…) | Determines whether an [`EnumImageAttribute`](net472_PropertyGridHelpers.Attributes_EnumImageAttribute) exists for the given Enum value. |

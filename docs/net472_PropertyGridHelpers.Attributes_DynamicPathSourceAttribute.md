@@ -12,6 +12,7 @@ public class DynamicPathSourceAttribute : Attribute
 | name | description |
 | --- | --- |
 | [DynamicPathSourceAttribute](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_DynamicPathSourceAttribute)(…) | Initializes a new instance of the [`DynamicPathSourceAttribute`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) class. |
+| static [Get](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_Get)(…) | Gets the specified context. |
 | [PathPropertyName](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_PathPropertyName) { get; } | Gets the name of the path property. |
 
 ## Remarks
