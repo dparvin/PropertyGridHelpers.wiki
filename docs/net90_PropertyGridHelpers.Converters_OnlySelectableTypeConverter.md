@@ -11,10 +11,10 @@ public class OnlySelectableTypeConverter : StringConverter
 | name | description |
 | --- | --- |
 | [OnlySelectableTypeConverter](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_OnlySelectableTypeConverter)() | The default constructor. |
-| override [ConvertFrom](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_ConvertFrom)(…) | Converts from. |
-| override [GetStandardValues](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValues)(…) | Gets a list of resource paths. |
-| override [GetStandardValuesExclusive](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesExclusive)(…) | Gets the standard values exclusive. |
-| override [GetStandardValuesSupported](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesSupported)(…) | Gets the standard values supported. |
+| override [ConvertFrom](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_ConvertFrom)(…) | Converts from a string to a element in an Enum. |
+| override [GetStandardValues](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValues)(…) | Returns a list of resource paths found in the current instance’s assembly, suitable for selection in a property grid editor or a dropdown. |
+| override [GetStandardValuesExclusive](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesExclusive)(…) |  |
+| override [GetStandardValuesSupported](net90_PropertyGridHelpers.Converters_OnlySelectableTypeConverter_GetStandardValuesSupported)(…) |  |
 
 ## Remarks
 

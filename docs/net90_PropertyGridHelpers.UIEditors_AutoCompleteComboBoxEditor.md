@@ -1,6 +1,6 @@
 # AutoCompleteComboBoxEditor class
 
-Provides a UITypeEditor that displays an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox) in a drop-down editor within the PropertyGrid.
+Provides a UITypeEditor that shows an auto-complete-enabled drop-down list using an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox), allowing quick selection of string values within a PropertyGrid.
 
 ```csharp
 public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBox>
@@ -11,8 +11,8 @@ public class AutoCompleteComboBoxEditor : DropDownVisualizer<AutoCompleteComboBo
 | name | description |
 | --- | --- |
 | [AutoCompleteComboBoxEditor](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_AutoCompleteComboBoxEditor)() | The default constructor. |
-| [Converter](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_Converter) { get; set; } | Gets or sets the converter. |
-| override [EditValue](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_EditValue)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
+| [Converter](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_Converter) { get; set; } | Gets or sets the EnumConverter used to convert between the displayed text in the combo box and the corresponding enum value. |
+| override [EditValue](net90_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_EditValue)(…) | Displays an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox) editor in a dropdown and returns the updated value after editing completes. Supports dynamic item lists and enum mapping when configured. |
 
 ## Remarks
 
@@ -21,6 +21,8 @@ This editor supports auto-complete behavior based on a configurable AutoComplete
 * Directly via string array
 * From an enum's names
 * From a public static `string[] Values` property on a class
+
+When configured with an enum type, the editor displays the enum's names, and returns the selected enum value rather than a string. Otherwise, the selected string is returned.
 
 ## Examples
 

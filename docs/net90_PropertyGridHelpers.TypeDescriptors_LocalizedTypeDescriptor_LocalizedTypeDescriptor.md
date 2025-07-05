@@ -1,6 +1,6 @@
 # LocalizedTypeDescriptor constructor
 
-Type Descriptor used to localize property names, categories and descriptions.
+A type descriptor that provides localization for property names, categories, and descriptions.
 
 ```csharp
 public LocalizedTypeDescriptor(ICustomTypeDescriptor parent)
@@ -8,11 +8,7 @@ public LocalizedTypeDescriptor(ICustomTypeDescriptor parent)
 
 | parameter | description |
 | --- | --- |
-| parent | The parent. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptor`](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor) class.
+| parent | The parent ICustomTypeDescriptor to wrap. |
 
 ## See Also
 

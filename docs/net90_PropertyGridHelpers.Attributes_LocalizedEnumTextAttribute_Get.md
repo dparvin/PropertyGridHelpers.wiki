@@ -1,6 +1,6 @@
 # LocalizedEnumTextAttribute.Get method (1 of 2)
 
-Gets the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) for the specified Enum value.
+Retrieves the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) applied to the given *value*, if present.
 
 ```csharp
 public static LocalizedEnumTextAttribute Get(Enum value)
@@ -8,7 +8,11 @@ public static LocalizedEnumTextAttribute Get(Enum value)
 
 | parameter | description |
 | --- | --- |
-| value | The value. |
+| value | The enum value to look up. |
+
+## Return Value
+
+The associated [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute), or `null` if no attribute is applied.
 
 ## See Also
 
@@ -20,7 +24,7 @@ public static LocalizedEnumTextAttribute Get(Enum value)
 
 # LocalizedEnumTextAttribute.Get method (2 of 2)
 
-Gets the specified context.
+Retrieves the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) from the given ITypeDescriptorContext, if present.
 
 ```csharp
 public static LocalizedEnumTextAttribute Get(ITypeDescriptorContext context)
@@ -28,7 +32,11 @@ public static LocalizedEnumTextAttribute Get(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The type descriptor context. |
+
+## Return Value
+
+The [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute), or `null` if not found.
 
 ## See Also
 

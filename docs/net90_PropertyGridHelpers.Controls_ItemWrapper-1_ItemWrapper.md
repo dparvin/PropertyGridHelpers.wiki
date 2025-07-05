@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt; constructor
 
-Represents a wrapper for items in a ComboBox that allows for custom display text and value.
+Represents a strongly-typed wrapper for a ComboBox item, associating custom display text with an underlying value.
 
 ```csharp
 public ItemWrapper(string displayText, T value)
@@ -8,9 +8,9 @@ public ItemWrapper(string displayText, T value)
 
 | parameter | description |
 | --- | --- |
-| T | The type of the value associated with the ComboBox item. |
-| displayText | The display text. |
-| value | The value. |
+| T | The type of the value associated with this ComboBox item. |
+| displayText | The text shown to the user. |
+| value | The backing value represented by this item. |
 
 ## See Also
 

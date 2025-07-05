@@ -1,6 +1,6 @@
 # LocalizedEnumTextAttribute constructor
 
-Specifies a localized text representation for an Enum field, retrieving the display text from a resource file.
+Specifies a localized text representation for an enum field or property, retrieving its display text from a resource file at runtime.
 
 ```csharp
 public LocalizedEnumTextAttribute(string resourceKey)
@@ -12,7 +12,7 @@ public LocalizedEnumTextAttribute(string resourceKey)
 
 ## Remarks
 
-Initializes a new instance of the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) class.
+Use this attribute to replace raw enum field names with user-friendly, localized display text based on a resource key.
 
 ## Examples
 
@@ -21,18 +21,13 @@ public enum Status
 {
     [LocalizedEnumText("PendingApproval")]
     Pending,
-    
+
     [LocalizedEnumText("Approved")]
     Approved,
-    
+
     [LocalizedEnumText("Rejected")]
     Rejected
 }
-```
-
-```csharp
-[LocalizedEnumText("PropertyName_EnumText")]
-public int PropertyName { get; set; }
 ```
 
 ## See Also

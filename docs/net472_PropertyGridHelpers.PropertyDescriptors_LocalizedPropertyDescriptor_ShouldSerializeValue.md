@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.ShouldSerializeValue method
 
-Determines whether the value of the specified component should be serialized.
-
 ```csharp
 public override bool ShouldSerializeValue(object component)
 ```
-
-| parameter | description |
-| --- | --- |
-| component | The component. |
 
 ## See Also
 

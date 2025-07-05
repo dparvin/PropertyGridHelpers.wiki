@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.ComponentType property
 
-Gets the type of the component.
-
 ```csharp
 public override Type ComponentType { get; }
 ```
-
-## Property Value
-
-The type of the component.
 
 ## See Also
 

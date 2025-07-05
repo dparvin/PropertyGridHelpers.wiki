@@ -1,6 +1,6 @@
 # ResourcePathEditor.GetPaintValueSupported method
 
-Gets the paint value supported.
+Indicates whether this editor supports painting a visual representation of a value.
 
 ```csharp
 public override bool GetPaintValueSupported(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public override bool GetPaintValueSupported(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The editing context. |
+
+## Return Value
+
+Always `false`, since this editor does not support paint previews.
 
 ## See Also
 

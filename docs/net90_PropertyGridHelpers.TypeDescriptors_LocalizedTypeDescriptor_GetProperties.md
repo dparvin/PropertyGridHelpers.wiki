@@ -1,6 +1,6 @@
 # LocalizedTypeDescriptor.GetProperties method (1 of 2)
 
-Gets the properties of the referenced class.
+Returns the collection of properties for the current object, using the default attributes.
 
 ```csharp
 public override PropertyDescriptorCollection GetProperties()
@@ -8,7 +8,7 @@ public override PropertyDescriptorCollection GetProperties()
 
 ## Return Value
 
-a PropertyDescriptorCollection with the properties of the object.
+A PropertyDescriptorCollection containing the localized properties.
 
 ## See Also
 
@@ -20,7 +20,7 @@ a PropertyDescriptorCollection with the properties of the object.
 
 # LocalizedTypeDescriptor.GetProperties method (2 of 2)
 
-Gets the properties.
+Returns the collection of properties for the current object that match the specified attributes, with each property descriptor decorated to support localization.
 
 ```csharp
 public override PropertyDescriptorCollection GetProperties(Attribute[] attributes)
@@ -28,11 +28,11 @@ public override PropertyDescriptorCollection GetProperties(Attribute[] attribute
 
 | parameter | description |
 | --- | --- |
-| attributes | The array of attributes used to find the properties that use one or more of them. |
+| attributes | An array of attributes to use as a filter. Only properties marked with one or more of these attributes will be included in the result. |
 
 ## Return Value
 
-a PropertyDescriptorCollection with the properties of the object.
+A PropertyDescriptorCollection containing the filtered and localized properties.
 
 ## See Also
 

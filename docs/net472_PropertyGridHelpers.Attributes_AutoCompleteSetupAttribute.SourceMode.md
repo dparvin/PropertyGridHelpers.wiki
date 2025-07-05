@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.SourceMode enumeration
 
-Defines the mode for auto-complete suggestions.
+Defines the mode that determines how auto-complete suggestions are provided.
 
 ```csharp
 public enum SourceMode
@@ -10,8 +10,8 @@ public enum SourceMode
 
 | name | value | description |
 | --- | --- | --- |
-| Values | `0` | The values |
-| Provider | `1` | The provider |
+| Values | `0` | Indicates that the auto-complete suggestions are supplied directly via a values array. |
+| Provider | `1` | Indicates that the auto-complete suggestions are retrieved from a provider type, such as an enum or a class with a static string array property. |
 
 ## See Also
 

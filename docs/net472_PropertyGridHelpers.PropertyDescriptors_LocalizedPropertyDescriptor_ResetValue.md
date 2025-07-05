@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.ResetValue method
 
-Resets the value.
-
 ```csharp
 public override void ResetValue(object component)
 ```
-
-| parameter | description |
-| --- | --- |
-| component | The component. |
 
 ## See Also
 

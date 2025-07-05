@@ -1,6 +1,6 @@
 # CustomTypeDescriptorContext.OnComponentChanged method
 
-Called when component changed.
+Called when a component has changed. This implementation does nothing.
 
 ```csharp
 public void OnComponentChanged()

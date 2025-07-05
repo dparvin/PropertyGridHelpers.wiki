@@ -1,6 +1,6 @@
 # LocalizedTextAttribute.ResourceKey property
 
-Gets the resource key.
+Gets the resource key associated with this attribute.
 
 ```csharp
 public string ResourceKey { get; }
@@ -8,7 +8,7 @@ public string ResourceKey { get; }
 
 ## Property Value
 
-The resource key.
+The resource key to look up in a resource file.
 
 ## See Also
 

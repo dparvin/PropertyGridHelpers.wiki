@@ -1,6 +1,6 @@
 # LocalizedTypeDescriptionProvider.GetTypeDescriptor method
 
-Gets the type descriptor.
+Returns a custom type descriptor for the specified type and instance, enabling localization or other metadata customization.
 
 ```csharp
 public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object instance)
@@ -8,14 +8,22 @@ public override ICustomTypeDescriptor GetTypeDescriptor(Type objectType, object 
 
 | parameter | description |
 | --- | --- |
-| objectType | Type of the object. |
-| instance | The instance. |
+| objectType | The Type of the object for which to retrieve the type descriptor. Cannot be `null`. |
+| instance | An optional instance of the object whose type descriptor is being requested. May be `null`. |
+
+## Return Value
+
+A custom ICustomTypeDescriptor for the specified type, wrapping the base descriptor to provide additional metadata support.
 
 ## Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | objectType |
+| ArgumentNullException | Thrown if *objectType* is `null`. |
+
+## Remarks
+
+This override decorates the standard type descriptor returned by the base provider with a [`LocalizedTypeDescriptor`](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor) to enable localization of property and event metadata.
 
 ## See Also
 

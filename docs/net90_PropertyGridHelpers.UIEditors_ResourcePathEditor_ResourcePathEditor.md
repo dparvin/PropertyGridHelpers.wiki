@@ -1,6 +1,6 @@
 # ResourcePathEditor constructor
 
-Initializes a new instance of the [`ResourcePathEditor`](net90_PropertyGridHelpers.UIEditors_ResourcePathEditor) class.
+Initializes a new instance of the [`ResourcePathEditor`](net90_PropertyGridHelpers.UIEditors_ResourcePathEditor) class, using the appropriate resource base name extractor for the current target framework.
 
 ```csharp
 public ResourcePathEditor()

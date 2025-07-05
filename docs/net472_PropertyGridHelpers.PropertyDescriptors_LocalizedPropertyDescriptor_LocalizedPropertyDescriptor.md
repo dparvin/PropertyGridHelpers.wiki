@@ -8,7 +8,7 @@ public LocalizedPropertyDescriptor(PropertyDescriptor baseProperty)
 
 | parameter | description |
 | --- | --- |
-| baseProperty | The base property. |
+| baseProperty | The wrapped base property descriptor to decorate. |
 
 ## See Also
 

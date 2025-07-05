@@ -1,6 +1,6 @@
 # LocalizedEnumTextAttribute class
 
-Specifies a localized text representation for an Enum field, retrieving the display text from a resource file.
+Specifies a localized text representation for an enum field or property, retrieving its display text from a resource file at runtime.
 
 ```csharp
 [AttributeUsage(AttributeTargets.Enum | AttributeTargets.Property | AttributeTargets.Field)]
@@ -15,12 +15,12 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 
 | name | description |
 | --- | --- |
-| [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Specifies a localized text representation for an Enum field, retrieving the display text from a resource file. |
-| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Gets the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) for the specified Enum value. (2 methods) |
+| [LocalizedEnumTextAttribute](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Specifies a localized text representation for an enum field or property, retrieving its display text from a resource file at runtime. |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Retrieves the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) applied to the given *value*, if present. (2 methods) |
 
 ## Remarks
 
-Initializes a new instance of the [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) class.
+Use this attribute to replace raw enum field names with user-friendly, localized display text based on a resource key.
 
 ## Examples
 
@@ -29,18 +29,13 @@ public enum Status
 {
     [LocalizedEnumText("PendingApproval")]
     Pending,
-    
+
     [LocalizedEnumText("Approved")]
     Approved,
-    
+
     [LocalizedEnumText("Rejected")]
     Rejected
 }
-```
-
-```csharp
-[LocalizedEnumText("PropertyName_EnumText")]
-public int PropertyName { get; set; }
 ```
 
 ## See Also

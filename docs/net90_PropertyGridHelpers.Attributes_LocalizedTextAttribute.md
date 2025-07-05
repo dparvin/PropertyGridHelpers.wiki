@@ -1,6 +1,6 @@
 # LocalizedTextAttribute class
 
-Base class for localized text attributes.
+Provides a base attribute class for attaching localized display text to properties or fields using a resource key.
 
 ```csharp
 [AttributeUsage(AttributeTargets.All)]
@@ -9,15 +9,15 @@ public abstract class LocalizedTextAttribute : Attribute
 
 | parameter | description |
 | --- | --- |
-| resourceKey | The resource key. |
+| resourceKey | The key used to look up the localized string in the resource file. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_Get)(…) | Gets the [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) from the specified context. |
-| [ResourceKey](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_ResourceKey) { get; } | Gets the resource key. |
-| [GetLocalizedText](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_GetLocalizedText)(…) | Gets the localized text. |
+| static [Get](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_Get)(…) | Retrieves the [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) from the given type descriptor context, if available. |
+| [ResourceKey](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_ResourceKey) { get; } | Gets the resource key associated with this attribute. |
+| [GetLocalizedText](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_GetLocalizedText)(…) | Resolves and retrieves the localized text for this attribute using the provided target type's associated [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute). |
 
 ## See Also
 

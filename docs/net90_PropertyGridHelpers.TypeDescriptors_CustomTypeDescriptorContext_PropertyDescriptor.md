@@ -1,14 +1,10 @@
 # CustomTypeDescriptorContext.PropertyDescriptor property
 
-Gets the property descriptor.
+Gets the `PropertyDescriptor` describing the property being edited.
 
 ```csharp
 public PropertyDescriptor PropertyDescriptor { get; }
 ```
-
-## Property Value
-
-The property descriptor.
 
 ## See Also
 

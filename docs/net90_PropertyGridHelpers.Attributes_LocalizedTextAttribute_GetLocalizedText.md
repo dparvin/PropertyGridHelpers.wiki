@@ -1,6 +1,6 @@
 # LocalizedTextAttribute.GetLocalizedText method
 
-Gets the localized text.
+Resolves and retrieves the localized text for this attribute using the provided target type's associated [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute).
 
 ```csharp
 public string GetLocalizedText(Type targetType)
@@ -8,7 +8,17 @@ public string GetLocalizedText(Type targetType)
 
 | parameter | description |
 | --- | --- |
-| targetType | Type of the target. |
+| targetType | The type whose resource path is used to locate the resource class. |
+
+## Return Value
+
+The resolved localized string based on the [`ResourceKey`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute_ResourceKey) and the target type's resource path.
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| InvalidOperationException | Thrown if the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) is missing or if the resource type cannot be located in the assembly. |
 
 ## See Also
 

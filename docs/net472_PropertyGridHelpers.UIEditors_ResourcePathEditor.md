@@ -10,11 +10,11 @@ public class ResourcePathEditor : UITypeEditor
 
 | name | description |
 | --- | --- |
-| [ResourcePathEditor](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_ResourcePathEditor)() | Initializes a new instance of the [`ResourcePathEditor`](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor) class. |
-| override [IsDropDownResizable](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_IsDropDownResizable) { get; } | Gets a value indicating whether this instance is drop down resizable. |
-| override [EditValue](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_EditValue)(…) | Edits the value. |
-| override [GetEditStyle](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetEditStyle)(…) | Gets the edit style. |
-| override [GetPaintValueSupported](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetPaintValueSupported)(…) | Gets the paint value supported. |
+| [ResourcePathEditor](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_ResourcePathEditor)() | Initializes a new instance of the [`ResourcePathEditor`](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor) class, using the appropriate resource base name extractor for the current target framework. |
+| override [IsDropDownResizable](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_IsDropDownResizable) { get; } | Gets a value indicating whether the dropdown UI is resizable. |
+| override [EditValue](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_EditValue)(…) | Edits the specified value using a dropdown list of resource base names. |
+| override [GetEditStyle](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetEditStyle)(…) | Returns the editing style of the editor, which is DropDown. |
+| override [GetPaintValueSupported](net472_PropertyGridHelpers.UIEditors_ResourcePathEditor_GetPaintValueSupported)(…) | Indicates whether this editor supports painting a visual representation of a value. |
 
 ## Remarks
 

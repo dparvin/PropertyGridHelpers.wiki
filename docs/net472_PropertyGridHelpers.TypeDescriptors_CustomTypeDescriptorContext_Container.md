@@ -1,14 +1,10 @@
 # CustomTypeDescriptorContext.Container property
 
-Gets the container.
+Gets the container object associated with this context. Always returns `null` since this implementation does not provide container services.
 
 ```csharp
 public IContainer Container { get; }
 ```
-
-## Property Value
-
-The container.
 
 ## See Also
 

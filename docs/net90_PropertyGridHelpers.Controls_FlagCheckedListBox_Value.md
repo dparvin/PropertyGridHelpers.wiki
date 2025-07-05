@@ -1,6 +1,6 @@
 # FlagCheckedListBox.Value property
 
-Gets or sets the value to be edited.
+Gets or sets the composite enum value represented by the checked items, in a non-generic interface-friendly way.
 
 ```csharp
 public object Value { get; set; }

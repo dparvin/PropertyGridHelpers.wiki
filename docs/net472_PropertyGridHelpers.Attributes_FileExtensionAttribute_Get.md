@@ -1,6 +1,6 @@
 # FileExtensionAttribute.Get method
 
-Gets the [`FileExtensionAttribute`](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute) from the passed context.
+Retrieves the [`FileExtensionAttribute`](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute) applied to the property described by the given context, if any.
 
 ```csharp
 public static FileExtensionAttribute Get(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public static FileExtensionAttribute Get(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The type descriptor context. |
+
+## Return Value
+
+The [`FileExtensionAttribute`](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute), or `null` if none is applied.
 
 ## See Also
 

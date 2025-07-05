@@ -1,6 +1,6 @@
 # EnumTextConverter.GetStandardValues method
 
-Gets the standard values.
+Returns a collection of standard enum values for the associated type.
 
 ```csharp
 public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public override StandardValuesCollection GetStandardValues(ITypeDescriptorContex
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | A type descriptor context providing information about the component. |
+
+## Return Value
+
+A StandardValuesCollection containing the enum values, or the base implementation if no enum type is detected.
 
 ## See Also
 

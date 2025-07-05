@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.IsReadOnly property
 
-Gets a value indicating whether this instance is read only.
-
 ```csharp
 public override bool IsReadOnly { get; }
 ```
-
-## Property Value
-
-`true` if this instance is read only; otherwise, `false`.
 
 ## See Also
 

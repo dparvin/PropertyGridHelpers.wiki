@@ -1,25 +1,12 @@
 # EnumTextConverter.CanConvertTo method
 
-Determines whether this instance can convert to the specified context.
-
 ```csharp
 public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType)
 ```
 
-| parameter | description |
-| --- | --- |
-| context | The context. |
-| destinationType | Type of the destination. |
+## Remarks
 
-## Return Value
-
-`true` if this instance can convert to the specified context; otherwise, `false`.
-
-## Exceptions
-
-| exception | condition |
-| --- | --- |
-| ArgumentNullException | context or destinationType |
+Supports conversion to String or Int32 representations.
 
 ## See Also
 

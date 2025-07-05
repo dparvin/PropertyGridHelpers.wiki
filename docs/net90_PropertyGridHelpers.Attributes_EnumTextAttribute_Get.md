@@ -1,6 +1,6 @@
 # EnumTextAttribute.Get method (1 of 2)
 
-Retrieves the [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) applied to the specified Enum field.
+Retrieves the [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) applied to the specified enum value.
 
 ```csharp
 public static EnumTextAttribute Get(Enum value)
@@ -8,11 +8,11 @@ public static EnumTextAttribute Get(Enum value)
 
 | parameter | description |
 | --- | --- |
-| value | The Enum value to retrieve the attribute for. |
+| value | The enum value to retrieve the attribute from. |
 
 ## Return Value
 
-The associated [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute), or `null` if not found.
+The [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) instance, or `null` if not found.
 
 ## See Also
 
@@ -24,7 +24,7 @@ The associated [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTe
 
 # EnumTextAttribute.Get method (2 of 2)
 
-Gets the [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) based on the passed context.
+Retrieves the [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) using the supplied type descriptor context.
 
 ```csharp
 public static EnumTextAttribute Get(ITypeDescriptorContext context)
@@ -32,7 +32,11 @@ public static EnumTextAttribute Get(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The context providing information about the component and its property. |
+
+## Return Value
+
+The [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute) if found, or `null` if not available.
 
 ## See Also
 

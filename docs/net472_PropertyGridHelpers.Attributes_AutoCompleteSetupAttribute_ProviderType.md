@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.ProviderType property
 
-Gets the type of the provider.
+Gets the type that provides the source of auto-complete values when [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) is set to `CustomSource`. Typically, this can be an enum type or a class with a static `string[] Values` property.
 
 ```csharp
 public Type ProviderType { get; }
@@ -8,7 +8,7 @@ public Type ProviderType { get; }
 
 ## Property Value
 
-The type of the provider.
+A Type representing the provider of suggestions for the editor, or `null` if not specified.
 
 ## See Also
 

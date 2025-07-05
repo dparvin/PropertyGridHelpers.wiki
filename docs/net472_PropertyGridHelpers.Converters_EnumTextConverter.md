@@ -1,26 +1,42 @@
 # EnumTextConverter class
 
-Enum Text Converter
+Provides a type converter for enums that supports displaying custom user-friendly text for enum fields using the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) or [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute).
 
 ```csharp
-public class EnumTextConverter : EnumConverter, IDisposable
+public class EnumTextConverter : EnumConverter
 ```
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [EnumTextConverter](net472_PropertyGridHelpers.Converters_EnumTextConverter_EnumTextConverter)(…) | Initializes a new instance of the [`EnumTextConverter`](net472_PropertyGridHelpers.Converters_EnumTextConverter) class. |
-| override [CanConvertFrom](net472_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertFrom)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](net472_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertTo)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertFrom](net472_PropertyGridHelpers.Converters_EnumTextConverter_ConvertFrom)(…) | Converts from String or int to Enum. |
-| override [ConvertTo](net472_PropertyGridHelpers.Converters_EnumTextConverter_ConvertTo)(…) | Converts to an int or string from an enum. |
-| [Dispose](net472_PropertyGridHelpers.Converters_EnumTextConverter_Dispose)() | Releases unmanaged and - optionally - managed resources. |
-| override [GetStandardValues](net472_PropertyGridHelpers.Converters_EnumTextConverter_GetStandardValues)(…) | Gets the standard values. |
+| [EnumTextConverter](net472_PropertyGridHelpers.Converters_EnumTextConverter_EnumTextConverter)(…) | Initializes a new instance of the [`EnumTextConverter`](net472_PropertyGridHelpers.Converters_EnumTextConverter) class for the given enum type. |
+| override [CanConvertFrom](net472_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertFrom)(…) |  |
+| override [CanConvertTo](net472_PropertyGridHelpers.Converters_EnumTextConverter_CanConvertTo)(…) |  |
+| override [ConvertFrom](net472_PropertyGridHelpers.Converters_EnumTextConverter_ConvertFrom)(…) | Converts from a string or integer to the corresponding enum value. |
+| override [ConvertTo](net472_PropertyGridHelpers.Converters_EnumTextConverter_ConvertTo)(…) | Converts the specified enum value to a String or Int32 based on the requested destination type. |
+| override [GetStandardValues](net472_PropertyGridHelpers.Converters_EnumTextConverter_GetStandardValues)(…) | Returns a collection of standard enum values for the associated type. |
 
 ## Remarks
 
-This converter is used to display specialized text in the PropertyGrid where the text is tied to the elements of an Enum. Use the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) to attach the text to the Enum elements.
+This converter allows enum values to be shown in a property grid or dropdown list with more readable labels instead of their default names. For localization or specialized labeling, decorate the enum fields with [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) or [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute).
+
+## Examples
+
+```csharp
+public enum Status
+{
+    [EnumText("Pending Approval")]
+    Pending,
+    [EnumText("Approved")]
+    Approved,
+    [EnumText("Rejected")]
+    Rejected
+}
+
+[TypeConverter(typeof(EnumTextConverter))]
+public Status Status { get; set; }
+```
 
 ## See Also
 

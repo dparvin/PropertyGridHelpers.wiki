@@ -1,14 +1,8 @@
 # OnlySelectableTypeConverter.GetStandardValuesSupported method
 
-Gets the standard values supported.
-
 ```csharp
 public override bool GetStandardValuesSupported(ITypeDescriptorContext context)
 ```
-
-| parameter | description |
-| --- | --- |
-| context | The context. |
 
 ## See Also
 

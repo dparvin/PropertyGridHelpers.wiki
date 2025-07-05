@@ -1,6 +1,6 @@
 # ResourcePathEditor.GetEditStyle method
 
-Gets the edit style.
+Returns the editing style of the editor, which is DropDown.
 
 ```csharp
 public override UITypeEditorEditStyle GetEditStyle(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public override UITypeEditorEditStyle GetEditStyle(ITypeDescriptorContext contex
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The editing context. |
+
+## Return Value
+
+Always DropDown.
 
 ## See Also
 

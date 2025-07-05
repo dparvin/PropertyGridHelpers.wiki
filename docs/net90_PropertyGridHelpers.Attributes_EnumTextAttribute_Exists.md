@@ -1,6 +1,6 @@
 # EnumTextAttribute.Exists method
 
-Determines whether the specified Enum value has an associated [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute).
+Determines whether the specified enum value has an associated [`EnumTextAttribute`](net90_PropertyGridHelpers.Attributes_EnumTextAttribute).
 
 ```csharp
 public static bool Exists(Enum value)
@@ -8,11 +8,11 @@ public static bool Exists(Enum value)
 
 | parameter | description |
 | --- | --- |
-| value | The Enum value to check. |
+| value | The enum value to check. |
 
 ## Return Value
 
-`true` if the attribute is applied to the Enum field; otherwise, `false`.
+`true` if the attribute is applied to the enum field; otherwise, `false`.
 
 ## See Also
 

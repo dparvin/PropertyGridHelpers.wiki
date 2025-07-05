@@ -1,14 +1,10 @@
 # LocalizedPropertyDescriptor.Category property
 
-Gets the category.
+Gets the localized category name for this property.
 
 ```csharp
 public override string Category { get; }
 ```
-
-## Property Value
-
-The category.
 
 ## See Also
 

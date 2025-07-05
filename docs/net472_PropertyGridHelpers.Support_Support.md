@@ -18,7 +18,7 @@ public static class Support
 | static [GetResourcePath](net472_PropertyGridHelpers.Support_Support_GetResourcePath)(…) | Determines the resource path based on the specified property or related data type. |
 | static [GetResourcesNames](net472_PropertyGridHelpers.Support_Support_GetResourcesNames)(…) | Gets the resources names from the assembly where the enum is located. |
 | static [GetResourceString](net472_PropertyGridHelpers.Support_Support_GetResourceString)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
-| static [SetLanguage](net472_PropertyGridHelpers.Support_Support_SetLanguage)(…) | Sets the language. |
+| static [SetLanguage](net472_PropertyGridHelpers.Support_Support_SetLanguage)(…) | Sets the current thread's culture and UI culture to the specified language identifier. |
 
 ## See Also
 

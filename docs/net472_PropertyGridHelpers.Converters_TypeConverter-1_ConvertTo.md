@@ -1,6 +1,6 @@
 # TypeConverter&lt;T&gt;.ConvertTo method
 
-Converts to.
+Converts an object of type *T* to the requested destination type.
 
 ```csharp
 public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, 
@@ -9,10 +9,14 @@ public override object ConvertTo(ITypeDescriptorContext context, CultureInfo cul
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
-| culture | The culture. |
-| value | The value. |
-| destinationType | Type of the destination. |
+| context | Context information from the property grid. |
+| culture | The culture to use during conversion. |
+| value | The current value to convert. |
+| destinationType | The type to convert to (typically string). |
+
+## Return Value
+
+A string representation of the value if *destinationType* is `string`; otherwise defers to the base implementation.
 
 ## See Also
 

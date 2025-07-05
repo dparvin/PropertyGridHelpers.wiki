@@ -1,6 +1,6 @@
 # OnlySelectableTypeConverter.GetStandardValues method
 
-Gets a list of resource paths.
+Returns a list of resource paths found in the current instance’s assembly, suitable for selection in a property grid editor or a dropdown.
 
 ```csharp
 public override StandardValuesCollection GetStandardValues(ITypeDescriptorContext context)
@@ -8,7 +8,15 @@ public override StandardValuesCollection GetStandardValues(ITypeDescriptorContex
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | Provides contextual information, including the instance whose assembly will be inspected. |
+
+## Return Value
+
+A StandardValuesCollection containing the names of resources (without the assembly prefix and without the `.resources` extension) that are embedded in the same assembly as the edited object. If no assembly is available in the context, an empty collection is returned.
+
+## Remarks
+
+This is used to present a list of available resource names (for example, localization resources or embedded files) that a user might select from in the property grid.
 
 ## See Also
 

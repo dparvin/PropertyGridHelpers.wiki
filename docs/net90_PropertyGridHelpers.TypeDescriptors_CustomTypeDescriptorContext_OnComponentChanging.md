@@ -1,10 +1,14 @@
 # CustomTypeDescriptorContext.OnComponentChanging method
 
-Called when component changing.
+Called before a component is changed. This implementation always returns `true`, indicating that changes are permitted.
 
 ```csharp
 public bool OnComponentChanging()
 ```
+
+## Return Value
+
+Always `true`.
 
 ## See Also
 

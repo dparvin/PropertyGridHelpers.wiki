@@ -1,14 +1,10 @@
 # CustomTypeDescriptorContext.Instance property
 
-Gets the instance.
+Gets the instance whose property is being edited.
 
 ```csharp
 public object Instance { get; }
 ```
-
-## Property Value
-
-The instance.
 
 ## See Also
 

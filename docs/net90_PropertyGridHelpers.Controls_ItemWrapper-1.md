@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt; class
 
-Represents a wrapper for items in a ComboBox that allows for custom display text and value.
+Represents a strongly-typed wrapper for a ComboBox item, associating custom display text with an underlying value.
 
 ```csharp
 public class ItemWrapper<T>
@@ -8,18 +8,18 @@ public class ItemWrapper<T>
 
 | parameter | description |
 | --- | --- |
-| T | The type of the value associated with the ComboBox item. |
-| displayText | The display text. |
-| value | The value. |
+| T | The type of the value associated with this ComboBox item. |
+| displayText | The text shown to the user. |
+| value | The backing value represented by this item. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [ItemWrapper](net90_PropertyGridHelpers.Controls_ItemWrapper-1_ItemWrapper)(…) | Represents a wrapper for items in a ComboBox that allows for custom display text and value. |
-| [DisplayText](net90_PropertyGridHelpers.Controls_ItemWrapper-1_DisplayText) { get; } | Gets the display text. |
-| [Value](net90_PropertyGridHelpers.Controls_ItemWrapper-1_Value) { get; } | Gets the value. |
-| override [ToString](net90_PropertyGridHelpers.Controls_ItemWrapper-1_ToString)() | Converts to string. |
+| [ItemWrapper](net90_PropertyGridHelpers.Controls_ItemWrapper-1_ItemWrapper)(…) | Represents a strongly-typed wrapper for a ComboBox item, associating custom display text with an underlying value. |
+| [DisplayText](net90_PropertyGridHelpers.Controls_ItemWrapper-1_DisplayText) { get; } | Gets the text displayed in the ComboBox for this item. |
+| [Value](net90_PropertyGridHelpers.Controls_ItemWrapper-1_Value) { get; } | Gets the value associated with this item. |
+| override [ToString](net90_PropertyGridHelpers.Controls_ItemWrapper-1_ToString)() | Returns the display text for this item. |
 
 ## See Also
 

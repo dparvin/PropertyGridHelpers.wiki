@@ -1,6 +1,6 @@
 # LocalizedPropertyDescriptor constructor
 
-Localized Property Descriptor
+A specialized PropertyDescriptor that supports localizing the category, description, and display name of a property based on resource attributes.
 
 ```csharp
 public LocalizedPropertyDescriptor(PropertyDescriptor baseProperty)
@@ -8,7 +8,11 @@ public LocalizedPropertyDescriptor(PropertyDescriptor baseProperty)
 
 | parameter | description |
 | --- | --- |
-| baseProperty | The base property. |
+| baseProperty | The wrapped base property descriptor to decorate. |
+
+## Remarks
+
+This class is intended to wrap a standard property descriptor and provide localized versions of its metadata (category, description, display name) using associated [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute)-derived attributes. At runtime, it retrieves localized strings from the appropriate resource files configured through the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute).
 
 ## See Also
 

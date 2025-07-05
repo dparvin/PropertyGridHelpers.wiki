@@ -1,6 +1,6 @@
 # CustomTypeDescriptorContext constructor
 
-Custom Type Descriptor Context
+Provides a custom ITypeDescriptorContext implementation for use in property editors, supporting design-time or test-time scenarios.
 
 ```csharp
 public CustomTypeDescriptorContext(PropertyDescriptor propertyDescriptor, object instance)
@@ -8,8 +8,8 @@ public CustomTypeDescriptorContext(PropertyDescriptor propertyDescriptor, object
 
 | parameter | description |
 | --- | --- |
-| propertyDescriptor | The property descriptor. |
-| instance | The instance. |
+| propertyDescriptor | The [`PropertyDescriptor`](net90_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) describing the property being edited. |
+| instance | The object instance whose property is being edited. |
 
 ## See Also
 

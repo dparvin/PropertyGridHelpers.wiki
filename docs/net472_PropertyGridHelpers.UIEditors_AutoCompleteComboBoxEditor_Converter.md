@@ -1,14 +1,14 @@
 # AutoCompleteComboBoxEditor.Converter property
 
-Gets or sets the converter.
+Gets or sets the EnumConverter used to convert between the displayed text in the combo box and the corresponding enum value.
 
 ```csharp
 public EnumConverter Converter { get; set; }
 ```
 
-## Property Value
+## Remarks
 
-The converter.
+This converter supports mapping from the display name to the actual enum constant, ensuring that the editor returns the correct enum value even when the display text differs.
 
 ## See Also
 

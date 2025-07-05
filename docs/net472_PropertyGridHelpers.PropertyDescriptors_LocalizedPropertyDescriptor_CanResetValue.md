@@ -1,18 +1,8 @@
 # LocalizedPropertyDescriptor.CanResetValue method
 
-Determines whether the specified component can reset its value.
-
 ```csharp
 public override bool CanResetValue(object component)
 ```
-
-| parameter | description |
-| --- | --- |
-| component | The component. |
-
-## Return Value
-
-`true` if the specified component can reset its value; otherwise, `false`.
 
 ## See Also
 

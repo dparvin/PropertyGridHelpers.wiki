@@ -1,6 +1,6 @@
 # LocalizedTextAttribute.Get method
 
-Gets the [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) from the specified context.
+Retrieves the [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) from the given type descriptor context, if available.
 
 ```csharp
 public static LocalizedTextAttribute Get(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public static LocalizedTextAttribute Get(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The design-time or runtime type descriptor context. |
+
+## Return Value
+
+The [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute) if found, or `null` if not present.
 
 ## See Also
 

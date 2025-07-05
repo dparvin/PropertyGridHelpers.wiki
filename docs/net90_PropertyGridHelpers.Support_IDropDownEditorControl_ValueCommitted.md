@@ -1,10 +1,14 @@
 # IDropDownEditorControl.ValueCommitted event
 
-Event raised when the user indicates they are done editing.
+Occurs when the user has completed editing and committed the value.
 
 ```csharp
 public event EventHandler ValueCommitted;
 ```
+
+## Remarks
+
+Implementations should raise this event to notify the hosting editor that the value has changed and the drop-down should be closed.
 
 ## See Also
 

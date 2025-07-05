@@ -1,6 +1,6 @@
 # FlagCheckedListBox.Add method (1 of 2)
 
-Adds the specified item.
+Adds an existing [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) to the checklist.
 
 ```csharp
 public FlagCheckedListBoxItem Add(FlagCheckedListBoxItem item)
@@ -8,7 +8,11 @@ public FlagCheckedListBoxItem Add(FlagCheckedListBoxItem item)
 
 | parameter | description |
 | --- | --- |
-| item | The item. |
+| item | The item to add. |
+
+## Return Value
+
+The added [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem).
 
 ## See Also
 
@@ -21,16 +25,20 @@ public FlagCheckedListBoxItem Add(FlagCheckedListBoxItem item)
 
 # FlagCheckedListBox.Add method (2 of 2)
 
-Adds the specified value.
+Adds a new item to the checklist with the specified bitwise value and display caption.
 
 ```csharp
-public FlagCheckedListBoxItem Add(int v, string c)
+public FlagCheckedListBoxItem Add(int value, string caption)
 ```
 
 | parameter | description |
 | --- | --- |
-| v | The value. |
-| c | The caption. |
+| value | The bitwise integer value representing a flag. |
+| caption | The display text for the item. |
+
+## Return Value
+
+A [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) representing the added item.
 
 ## See Also
 

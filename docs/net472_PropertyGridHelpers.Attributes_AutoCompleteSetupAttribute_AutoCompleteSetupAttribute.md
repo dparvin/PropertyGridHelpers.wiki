@@ -8,7 +8,7 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource = AutoCo
 
 | parameter | description |
 | --- | --- |
-| autoCompleteSource | The automatic complete source. |
+| autoCompleteSource | Sets [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource). |
 
 ## See Also
 
@@ -28,7 +28,7 @@ public AutoCompleteSetupAttribute(params string[] values)
 
 | parameter | description |
 | --- | --- |
-| values | The values. |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## See Also
 
@@ -48,7 +48,7 @@ public AutoCompleteSetupAttribute(Type providerType)
 
 | parameter | description |
 | --- | --- |
-| providerType | Type of the provider. |
+| providerType | Sets [`ProviderType`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType). |
 
 ## See Also
 
@@ -68,8 +68,8 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, params stri
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The automatic complete mode. |
-| values | The values. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## See Also
 
@@ -89,8 +89,8 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, Type provid
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The automatic complete mode. |
-| providerType | Type of the provider. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| providerType | Sets [`ProviderType`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType). |
 
 ## See Also
 
@@ -111,8 +111,8 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource,
 
 | parameter | description |
 | --- | --- |
-| autoCompleteSource | The automatic complete source. |
-| dropDownStyle | The drop down style. |
+| autoCompleteSource | Sets [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource). |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
 
 ## See Also
 
@@ -132,8 +132,8 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, params string[] v
 
 | parameter | description |
 | --- | --- |
-| dropDownStyle | The drop down style. |
-| values | The values. |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## See Also
 
@@ -153,8 +153,8 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, Type providerType
 
 | parameter | description |
 | --- | --- |
-| dropDownStyle | The drop down style. |
-| providerType | Type of the provider. |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
+| providerType | Sets [`ProviderType`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType). |
 
 ## See Also
 
@@ -166,7 +166,7 @@ public AutoCompleteSetupAttribute(ComboBoxStyle dropDownStyle, Type providerType
 
 # AutoCompleteSetupAttribute constructor (9 of 13)
 
-Initializes a new instance using a predefined source and mode.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, 
@@ -175,9 +175,9 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode,
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The automatic complete mode. |
-| autoCompleteSource | The automatic complete source. |
-| dropDownStyle | The drop down style. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| autoCompleteSource | Sets [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource). |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
 
 ## See Also
 
@@ -189,7 +189,7 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode,
 
 # AutoCompleteSetupAttribute constructor (10 of 13)
 
-Initializes a new instance using a list of values and an optional mode.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxStyle dropDownStyle, 
@@ -198,9 +198,9 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The automatic complete mode. |
-| dropDownStyle | The drop down style. |
-| values | The values. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## See Also
 
@@ -212,7 +212,7 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 # AutoCompleteSetupAttribute constructor (11 of 13)
 
-Initializes a new instance using a type provider.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxStyle dropDownStyle, 
@@ -221,9 +221,9 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, ComboBoxSty
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The mode. |
-| dropDownStyle | The drop down style. |
-| providerType | Type of the provider. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
+| providerType | Sets [`ProviderType`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType). |
 
 ## Exceptions
 
@@ -253,9 +253,9 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource,
 
 | parameter | description |
 | --- | --- |
-| autoCompleteSource | The automatic complete source. |
-| autoCompleteMode | The automatic complete mode. |
-| values | The values. |
+| autoCompleteSource | Sets [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource). |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## See Also
 
@@ -267,7 +267,7 @@ public AutoCompleteSetupAttribute(AutoCompleteSource autoCompleteSource,
 
 # AutoCompleteSetupAttribute constructor (13 of 13)
 
-Initializes a new instance using a list of values and an optional mode.
+Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class.
 
 ```csharp
 public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode, 
@@ -276,10 +276,10 @@ public AutoCompleteSetupAttribute(AutoCompleteMode autoCompleteMode,
 
 | parameter | description |
 | --- | --- |
-| autoCompleteMode | The automatic complete mode. |
-| autoCompleteSource | The automatic complete source. |
-| dropDownStyle | The drop down style. |
-| values | The values. |
+| autoCompleteMode | Sets [`AutoCompleteMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode). |
+| autoCompleteSource | Sets [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource). |
+| dropDownStyle | Sets [`DropDownStyle`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle). |
+| values | Sets [`Values`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values). |
 
 ## Exceptions
 

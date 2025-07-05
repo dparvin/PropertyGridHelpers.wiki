@@ -1,6 +1,6 @@
 # FlagCheckedListBoxItem class
 
-Represents an item in the CheckListBox
+Represents an item displayed in a checklist box for editing bitwise enum values (flags). This item stores both the integer flag value and a user-friendly caption.
 
 ```csharp
 public class FlagCheckedListBoxItem : ItemWrapper<int>
@@ -10,9 +10,9 @@ public class FlagCheckedListBoxItem : ItemWrapper<int>
 
 | name | description |
 | --- | --- |
-| [FlagCheckedListBoxItem](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_FlagCheckedListBoxItem)(…) | Initializes a new instance of the [`FlagCheckedListBoxItem`](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) class. |
-| [IsFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsFlag) { get; } | Returns true if the value corresponds to a single bit being set |
-| [IsMemberFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsMemberFlag)(…) | Returns true if this value is a member of the composite bit value |
+| [FlagCheckedListBoxItem](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_FlagCheckedListBoxItem)(…) | Initializes a new instance of the [`FlagCheckedListBoxItem`](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) class with the specified flag value and display caption. |
+| [IsFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsFlag) { get; } | Gets a value indicating whether this item represents a single flag (a single bit set). |
+| [IsMemberFlag](net472_PropertyGridHelpers.Controls_FlagCheckedListBoxItem_IsMemberFlag)(…) | Determines whether this flag item is a member of the specified composite flag value. |
 
 ## See Also
 

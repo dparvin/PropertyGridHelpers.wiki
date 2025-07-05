@@ -1,6 +1,6 @@
 # CustomTypeDescriptorContext class
 
-Custom Type Descriptor Context
+Provides a custom ITypeDescriptorContext implementation for use in property editors, supporting design-time or test-time scenarios.
 
 ```csharp
 public class CustomTypeDescriptorContext : ITypeDescriptorContext
@@ -11,13 +11,13 @@ public class CustomTypeDescriptorContext : ITypeDescriptorContext
 | name | description |
 | --- | --- |
 | [CustomTypeDescriptorContext](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_CustomTypeDescriptorContext)(…) | Initializes a new instance of the [`CustomTypeDescriptorContext`](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext) class. |
-| [Container](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Container) { get; } | Gets the container. |
-| [Instance](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Instance) { get; } | Gets the instance. |
-| [PropertyDescriptor](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) { get; } | Gets the property descriptor. |
-| [GetService](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_GetService)(…) | Gets the service. |
-| [OnComponentChanged](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanged)() | Called when component changed. |
-| [OnComponentChanging](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanging)() | Called when component changing. |
-| static [Create](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Create)(…) | Creates the context. |
+| [Container](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Container) { get; } | Gets the container object associated with this context. Always returns `null` since this implementation does not provide container services. |
+| [Instance](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Instance) { get; } | Gets the instance whose property is being edited. |
+| [PropertyDescriptor](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) { get; } | Gets the [`PropertyDescriptor`](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_PropertyDescriptor) describing the property being edited. |
+| [GetService](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_GetService)(…) | Gets a service object of the specified type. Always returns `null` in this implementation, as no services are provided. |
+| [OnComponentChanged](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanged)() | Called when a component has changed. This implementation does nothing. |
+| [OnComponentChanging](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_OnComponentChanging)() | Called before a component is changed. This implementation always returns `true`, indicating that changes are permitted. |
+| static [Create](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext_Create)(…) | Creates a new [`CustomTypeDescriptorContext`](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext) for the specified type and property name. |
 
 ## See Also
 

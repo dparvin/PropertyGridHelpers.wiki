@@ -1,10 +1,14 @@
 # FlagCheckedListBox.GetCurrentValue method
 
-Gets the current value.
+Gets the composite integer value representing all currently checked flags.
 
 ```csharp
 public int GetCurrentValue()
 ```
+
+## Return Value
+
+An Int32 value encoding the combined flags of checked items.
 
 ## See Also
 

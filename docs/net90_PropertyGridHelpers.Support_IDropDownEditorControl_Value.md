@@ -1,10 +1,14 @@
 # IDropDownEditorControl.Value property
 
-Gets or sets the value to be edited.
+Gets or sets the current value being edited by the drop-down control.
 
 ```csharp
 public object Value { get; set; }
 ```
+
+## Property Value
+
+The value to edit or the value resulting from the edit operation.
 
 ## See Also
 

@@ -1,14 +1,14 @@
 # FileExtensionAttribute constructor
 
-Initializes a new instance of the [`FileExtensionAttribute`](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute) class.
+Gets the name of the property containing the file extension.
 
 ```csharp
 public FileExtensionAttribute(string propertyName)
 ```
 
-| parameter | description |
-| --- | --- |
-| propertyName | Name of the property. |
+## Property Value
+
+The name of the property on the target object that will be used to determine the file extension when building the resource path.
 
 ## See Also
 

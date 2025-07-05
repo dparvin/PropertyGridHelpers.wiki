@@ -1,6 +1,6 @@
 # Support.SetLanguage method
 
-Sets the language.
+Sets the current thread's culture and UI culture to the specified language identifier.
 
 ```csharp
 public static void SetLanguage(string language)
@@ -8,7 +8,11 @@ public static void SetLanguage(string language)
 
 | parameter | description |
 | --- | --- |
-| language | The language. |
+| language | The language code (e.g., `"en-US"`, `"fr-FR"`, `"de-DE"`) to apply to CurrentCulture and CurrentUICulture. |
+
+## Remarks
+
+This method is intended primarily for testing and debugging localization or globalization scenarios, allowing the current thread to simulate running under a specific culture.
 
 ## See Also
 

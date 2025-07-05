@@ -1,15 +1,8 @@
 # TypeConverter&lt;T&gt;.CanConvertFrom method
 
-Determines whether this instance can convert from the specified context.
-
 ```csharp
 public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType)
 ```
-
-| parameter | description |
-| --- | --- |
-| context | The context. |
-| sourceType | Type of the source. |
 
 ## See Also
 

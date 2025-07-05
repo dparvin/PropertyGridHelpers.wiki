@@ -1,6 +1,6 @@
 # ResourcePathEditor.EditValue method
 
-Edits the value.
+Edits the specified value using a dropdown list of resource base names.
 
 ```csharp
 public override object EditValue(ITypeDescriptorContext context, IServiceProvider provider, 
@@ -9,9 +9,13 @@ public override object EditValue(ITypeDescriptorContext context, IServiceProvide
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
-| provider | The provider. |
-| value | The value. |
+| context | The editing context, typically provided by the PropertyGrid. May be `null`. |
+| provider | A service provider that can supply an IWindowsFormsEditorService for managing the dropdown UI. May be `null`. |
+| value | The current property value. May be updated by the user’s selection. |
+
+## Return Value
+
+The edited value, or the original value if editing was canceled or no selection was made.
 
 ## See Also
 

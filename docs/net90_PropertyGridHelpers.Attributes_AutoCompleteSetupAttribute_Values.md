@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.Values property
 
-Gets the set of custom string values used for auto-complete suggestions.
+Gets the set of custom string values used for auto-complete suggestions when [`AutoCompleteSource`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) is set to `CustomSource`.
 
 ```csharp
 public string[] Values { get; }
@@ -8,11 +8,11 @@ public string[] Values { get; }
 
 ## Remarks
 
-This is only used when [`AutoCompleteSource`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) is set to `CustomSource`. The values can be supplied:
+These values can be specified:
 
 * Directly via the attribute constructor.
-* From an `enum` (uses enum names).
-* From a `public static string[] Values` property on a provider type.
+* Derived from an `enum` type (using its names).
+* Loaded from a class with a public static `string[] Values` property.
 
 ## See Also
 

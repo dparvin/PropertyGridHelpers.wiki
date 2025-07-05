@@ -1,6 +1,6 @@
 # EnumTextAttribute.EnumText property
 
-Gets the custom text associated with the Enum field.
+Gets the custom text associated with the enum field.
 
 ```csharp
 public string EnumText { get; }
@@ -8,7 +8,7 @@ public string EnumText { get; }
 
 ## Property Value
 
-The custom text associated with the Enum field.
+A user-friendly string to display instead of the enum's raw name.
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # AutoCompleteComboBoxEditor.EditValue method
 
-Displays the editor control in a dropdown and returns the updated value after editing completes.
+Displays an [`AutoCompleteComboBox`](net90_PropertyGridHelpers.Controls_AutoCompleteComboBox) editor in a dropdown and returns the updated value after editing completes. Supports dynamic item lists and enum mapping when configured.
 
 ```csharp
 public override object EditValue(ITypeDescriptorContext context, IServiceProvider provider, 
@@ -15,7 +15,7 @@ public override object EditValue(ITypeDescriptorContext context, IServiceProvide
 
 ## Return Value
 
-The edited value as returned by the control, or the original value if editing is canceled or fails.
+The edited value as returned by the control. This is typically a string, but may be the corresponding enum value if the editor is configured with an enum type. If editing is canceled or fails, returns the original value.
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # OnlySelectableTypeConverter.ConvertFrom method
 
-Converts from.
+Converts from a string to a element in an Enum.
 
 ```csharp
 public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo culture, 
@@ -9,9 +9,9 @@ public override object ConvertFrom(ITypeDescriptorContext context, CultureInfo c
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
-| culture | The culture. |
-| value | The value. |
+| context | Context information from the property grid. |
+| culture | Culture info to use for parsing. |
+| value | The string to convert from. |
 
 ## Exceptions
 

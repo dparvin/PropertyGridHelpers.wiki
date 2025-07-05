@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.DropDownStyle property
 
-Gets the style of the drop-down editor.
+Gets the style of the drop-down editor used in the UI.
 
 ```csharp
 public ComboBoxStyle DropDownStyle { get; }
@@ -8,11 +8,11 @@ public ComboBoxStyle DropDownStyle { get; }
 
 ## Remarks
 
-Controls how the user can interact with the drop-down:
+Controls how the user can edit and interact with the drop-down:
 
-* DropDown – Editable text box with drop-down list.
-* DropDownList – Drop-down list only (no free-form input).
-* Simple – Always visible list and editable text box.
+* DropDown – Editable text box with a drop-down list.
+* DropDownList – Drop-down list only, no free-form input allowed.
+* Simple – Always visible list with an editable text box.
 
 ## See Also
 

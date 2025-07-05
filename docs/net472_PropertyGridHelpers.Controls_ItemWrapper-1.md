@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt; class
 
-Represents a wrapper for items in a ComboBox that allows for custom display text and value.
+Represents a strongly-typed wrapper for a ComboBox item, associating custom display text with an underlying value.
 
 ```csharp
 public class ItemWrapper<T>
@@ -8,16 +8,16 @@ public class ItemWrapper<T>
 
 | parameter | description |
 | --- | --- |
-| T | The type of the value associated with the ComboBox item. |
+| T | The type of the value associated with this ComboBox item. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
 | [ItemWrapper](net472_PropertyGridHelpers.Controls_ItemWrapper-1_ItemWrapper)(…) | Initializes a new instance of the [`ItemWrapper`](net472_PropertyGridHelpers.Controls_ItemWrapper-1) class. |
-| [DisplayText](net472_PropertyGridHelpers.Controls_ItemWrapper-1_DisplayText) { get; } | Gets the display text. |
-| [Value](net472_PropertyGridHelpers.Controls_ItemWrapper-1_Value) { get; } | Gets the value. |
-| override [ToString](net472_PropertyGridHelpers.Controls_ItemWrapper-1_ToString)() | Converts to string. |
+| [DisplayText](net472_PropertyGridHelpers.Controls_ItemWrapper-1_DisplayText) { get; } | Gets the text displayed in the ComboBox for this item. |
+| [Value](net472_PropertyGridHelpers.Controls_ItemWrapper-1_Value) { get; } | Gets the value associated with this item. |
+| override [ToString](net472_PropertyGridHelpers.Controls_ItemWrapper-1_ToString)() | Returns the display text for this item. |
 
 ## See Also
 

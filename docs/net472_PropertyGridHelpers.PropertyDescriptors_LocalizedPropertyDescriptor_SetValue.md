@@ -1,15 +1,8 @@
 # LocalizedPropertyDescriptor.SetValue method
 
-Sets the value.
-
 ```csharp
 public override void SetValue(object component, object value)
 ```
-
-| parameter | description |
-| --- | --- |
-| component | The component. |
-| value | The value. |
 
 ## See Also
 

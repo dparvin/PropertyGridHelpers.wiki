@@ -1,6 +1,6 @@
 # AutoCompleteComboBoxEditor&lt;T&gt; class
 
-A generic [`AutoCompleteComboBoxEditor`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) for editing enum values in a PropertyGrid.
+Provides a type-safe [`AutoCompleteComboBoxEditor`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) for editing enum-based values in a PropertyGrid. This generic variant allows specifying a custom EnumConverter to control display and parsing behavior.
 
 ```csharp
 public class AutoCompleteComboBoxEditor<T> : AutoCompleteComboBoxEditor
@@ -9,13 +9,17 @@ public class AutoCompleteComboBoxEditor<T> : AutoCompleteComboBoxEditor
 
 | parameter | description |
 | --- | --- |
-| T |  |
+| T | A custom EnumConverter type that provides conversion logic for the target enum. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
 | [AutoCompleteComboBoxEditor](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor-1_AutoCompleteComboBoxEditor)() | Initializes a new instance of the [`AutoCompleteComboBoxEditor`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor-1) class. |
+
+## Remarks
+
+This editor automatically creates an instance of *T* and assigns it to the [`Converter`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor_Converter) property, allowing for customized enum text representation in the drop-down.
 
 ## See Also
 

@@ -1,19 +1,12 @@
 # EnumTextConverter.CanConvertFrom method
 
-Determines whether this instance can convert from the specified context.
-
 ```csharp
 public override bool CanConvertFrom(ITypeDescriptorContext context, Type sourceType)
 ```
 
-| parameter | description |
-| --- | --- |
-| context | The context. |
-| sourceType | Type of the source. |
+## Remarks
 
-## Return Value
-
-`true` if this instance can convert from the specified context; otherwise, `false`.
+Supports conversion from String or Int32 to the target enum.
 
 ## See Also
 

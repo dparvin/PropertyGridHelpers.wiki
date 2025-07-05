@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt;.Value property
 
-Gets the value.
+Gets the value associated with this item.
 
 ```csharp
 public T Value { get; }
@@ -8,7 +8,7 @@ public T Value { get; }
 
 ## Property Value
 
-The value.
+The strongly-typed backing value.
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.AutoCompleteMode property
 
-Gets the mode that controls how suggestions are shown in the UI.
+Gets the mode that determines how suggestions appear in the UI as the user types.
 
 ```csharp
 public AutoCompleteMode AutoCompleteMode { get; }
@@ -8,11 +8,11 @@ public AutoCompleteMode AutoCompleteMode { get; }
 
 ## Remarks
 
-This controls how suggestions are presented as the user types:
+Controls the behavior of suggestion display:
 
-* Suggest – Shows a dropdown of matches.
-* Append – Appends the closest match to the typed value.
-* SuggestAppend – Combines both behaviors.
+* Suggest – Shows a list of matches.
+* Append – Auto-completes the typed text with the closest match.
+* SuggestAppend – Combines suggest and append modes.
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.Mode property
 
-Gets the mode that the attribute was created in.
+Gets the source mode used to determine how auto-complete values were initialized for this attribute.
 
 ```csharp
 public SourceMode Mode { get; }
@@ -8,7 +8,7 @@ public SourceMode Mode { get; }
 
 ## Property Value
 
-The mode.
+A [`SourceMode`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute.SourceMode) enumeration value indicating how the values were resolved (e.g., via direct array, enum, or provider type).
 
 ## See Also
 

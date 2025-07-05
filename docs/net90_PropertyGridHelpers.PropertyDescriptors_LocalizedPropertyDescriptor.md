@@ -1,6 +1,6 @@
 # LocalizedPropertyDescriptor class
 
-Localized Property Descriptor
+A specialized PropertyDescriptor that supports localizing the category, description, and display name of a property based on resource attributes.
 
 ```csharp
 public class LocalizedPropertyDescriptor : PropertyDescriptor
@@ -8,24 +8,28 @@ public class LocalizedPropertyDescriptor : PropertyDescriptor
 
 | parameter | description |
 | --- | --- |
-| baseProperty | The base property. |
+| baseProperty | The wrapped base property descriptor to decorate. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [LocalizedPropertyDescriptor](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_LocalizedPropertyDescriptor)(…) | Localized Property Descriptor |
-| override [Category](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Category) { get; } | Gets the category. |
-| override [ComponentType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ComponentType) { get; } | Gets the type of the component. |
-| override [Description](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Description) { get; } | Gets the description. |
-| override [DisplayName](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_DisplayName) { get; } | Gets the display name. |
-| override [IsReadOnly](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_IsReadOnly) { get; } | Gets a value indicating whether this instance is read only. |
-| override [PropertyType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_PropertyType) { get; } | Gets the type of the property. |
-| override [CanResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_CanResetValue)(…) | Determines whether the specified component can reset its value. |
-| override [GetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_GetValue)(…) | Gets the value. |
-| override [ResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ResetValue)(…) | Resets the value. |
-| override [SetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_SetValue)(…) | Sets the value. |
-| override [ShouldSerializeValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ShouldSerializeValue)(…) | Determines whether the value of the specified component should be serialized. |
+| [LocalizedPropertyDescriptor](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_LocalizedPropertyDescriptor)(…) | A specialized PropertyDescriptor that supports localizing the category, description, and display name of a property based on resource attributes. |
+| override [Category](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Category) { get; } | Gets the localized category name for this property. |
+| override [ComponentType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ComponentType) { get; } |  |
+| override [Description](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_Description) { get; } | Gets the localized description for this property. |
+| override [DisplayName](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_DisplayName) { get; } | Gets the localized display name for this property. |
+| override [IsReadOnly](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_IsReadOnly) { get; } |  |
+| override [PropertyType](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_PropertyType) { get; } |  |
+| override [CanResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_CanResetValue)(…) |  |
+| override [GetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_GetValue)(…) |  |
+| override [ResetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ResetValue)(…) |  |
+| override [SetValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_SetValue)(…) |  |
+| override [ShouldSerializeValue](net90_PropertyGridHelpers.PropertyDescriptors_LocalizedPropertyDescriptor_ShouldSerializeValue)(…) |  |
+
+## Remarks
+
+This class is intended to wrap a standard property descriptor and provide localized versions of its metadata (category, description, display name) using associated [`LocalizedTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedTextAttribute)-derived attributes. At runtime, it retrieves localized strings from the appropriate resource files configured through the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute).
 
 ## See Also
 

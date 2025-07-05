@@ -1,6 +1,6 @@
 # ResourcePathEditor.IsDropDownResizable property
 
-Gets a value indicating whether this instance is drop down resizable.
+Gets a value indicating whether the dropdown UI is resizable.
 
 ```csharp
 public override bool IsDropDownResizable { get; }
@@ -8,7 +8,7 @@ public override bool IsDropDownResizable { get; }
 
 ## Property Value
 
-`true` if this instance is drop down resizable; otherwise, `false`.
+Always `false`.
 
 ## See Also
 

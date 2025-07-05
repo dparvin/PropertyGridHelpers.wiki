@@ -1,15 +1,15 @@
 # FlagCheckedListBoxItem constructor
 
-Initializes a new instance of the [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) class.
+Initializes a new instance of the [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) class with the specified flag value and display caption.
 
 ```csharp
-public FlagCheckedListBoxItem(int v, string c)
+public FlagCheckedListBoxItem(int value, string caption)
 ```
 
 | parameter | description |
 | --- | --- |
-| v | The value. |
-| c | The caption. |
+| value | The integer value representing the flag. |
+| caption | The caption displayed to the user. |
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # CustomTypeDescriptorContext.GetService method
 
-Gets the service.
+Gets a service object of the specified type. Always returns `null` in this implementation, as no services are provided.
 
 ```csharp
 public object GetService(Type serviceType)
@@ -8,7 +8,11 @@ public object GetService(Type serviceType)
 
 | parameter | description |
 | --- | --- |
-| serviceType | Type of the service. |
+| serviceType | The type of service requested. |
+
+## Return Value
+
+Always `null`.
 
 ## See Also
 

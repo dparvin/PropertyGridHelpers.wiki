@@ -1,14 +1,10 @@
 # LocalizedPropertyDescriptor.DisplayName property
 
-Gets the display name.
+Gets the localized display name for this property.
 
 ```csharp
 public override string DisplayName { get; }
 ```
-
-## Property Value
-
-The display name.
 
 ## See Also
 

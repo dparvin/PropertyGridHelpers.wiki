@@ -1,6 +1,6 @@
 # LocalizedEnumTextAttribute class
 
-Specifies a localized text representation for an Enum field, retrieving the display text from a resource file.
+Specifies a localized text representation for an enum field or property, retrieving its display text from a resource file at runtime.
 
 ```csharp
 [AttributeUsage(AttributeTargets.Enum | AttributeTargets.Property | AttributeTargets.Field)]
@@ -12,19 +12,25 @@ public class LocalizedEnumTextAttribute : LocalizedTextAttribute
 | name | description |
 | --- | --- |
 | [LocalizedEnumTextAttribute](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_LocalizedEnumTextAttribute)(…) | Initializes a new instance of the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) class. |
-| static [Get](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Gets the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) for the specified Enum value. (2 methods) |
+| static [Get](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute_Get)(…) | Retrieves the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) applied to the given *value*, if present. (2 methods) |
+
+## Remarks
+
+Initializes a new instance of the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) class to link an enum field or property to a resource string key.
 
 ## Examples
 
 ```csharp
 public enum Status
 {
-[LocalizedEnumText("PendingApproval")]
-Pending,
-[LocalizedEnumText("Approved")]
-Approved,
-[LocalizedEnumText("Rejected")]
-Rejected
+    [LocalizedEnumText("PendingApproval")]
+    Pending,
+
+    [LocalizedEnumText("Approved")]
+    Approved,
+
+    [LocalizedEnumText("Rejected")]
+    Rejected
 }
 ```
 

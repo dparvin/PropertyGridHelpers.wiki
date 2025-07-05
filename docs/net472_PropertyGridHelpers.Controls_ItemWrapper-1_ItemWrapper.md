@@ -8,8 +8,8 @@ public ItemWrapper(string displayText, T value)
 
 | parameter | description |
 | --- | --- |
-| displayText | The display text. |
-| value | The value. |
+| displayText | The text shown to the user. |
+| value | The backing value represented by this item. |
 
 ## See Also
 

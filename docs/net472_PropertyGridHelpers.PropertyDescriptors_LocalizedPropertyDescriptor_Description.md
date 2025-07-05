@@ -1,14 +1,10 @@
 # LocalizedPropertyDescriptor.Description property
 
-Gets the description.
+Gets the localized description for this property.
 
 ```csharp
 public override string Description { get; }
 ```
-
-## Property Value
-
-The description.
 
 ## See Also
 

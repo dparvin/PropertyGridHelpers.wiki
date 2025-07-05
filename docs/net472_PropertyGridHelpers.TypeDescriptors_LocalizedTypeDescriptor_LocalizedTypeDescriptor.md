@@ -8,7 +8,7 @@ public LocalizedTypeDescriptor(ICustomTypeDescriptor parent)
 
 | parameter | description |
 | --- | --- |
-| parent | The parent. |
+| parent | The parent ICustomTypeDescriptor to wrap. |
 
 ## See Also
 

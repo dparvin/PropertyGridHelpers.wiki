@@ -13,11 +13,11 @@ public class FlagCheckedListBox : CheckedListBox, IDropDownEditorControl
 | [FlagCheckedListBox](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_FlagCheckedListBox)() | Initializes a new instance of the [`FlagCheckedListBox`](net472_PropertyGridHelpers.Controls_FlagCheckedListBox) class. |
 | [Converter](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Converter) { get; set; } | Gets or sets the EnumConverter used to control how the enum values are displayed in the list. |
 | [EnumValue](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_EnumValue) { get; set; } | Gets or sets the current enum value represented by the checked items in the list. This property serves as the main interface for binding a flags-based enum to the control. |
-| [Value](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Value) { get; set; } | Gets or sets the value to be edited. |
-| event [ValueCommitted](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_ValueCommitted) | Event raised when the user indicates they are done editing. |
-| [Add](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Add)(…) | Adds the specified value. (2 methods) |
-| [Clear](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Clear)() | Clears this instance. |
-| [GetCurrentValue](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_GetCurrentValue)() | Gets the current value. |
+| [Value](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Value) { get; set; } | Gets or sets the composite enum value represented by the checked items, in a non-generic interface-friendly way. |
+| event [ValueCommitted](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_ValueCommitted) | Occurs when the user has finished editing the selection and commits the current value. |
+| [Add](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Add)(…) | Adds a new item to the checklist with the specified bitwise value and display caption. (2 methods) |
+| [Clear](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Clear)() | Removes all items from the checklist and resets its state. |
+| [GetCurrentValue](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_GetCurrentValue)() | Gets the composite integer value representing all currently checked flags. |
 
 ## Remarks
 

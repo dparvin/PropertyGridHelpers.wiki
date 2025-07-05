@@ -1,6 +1,6 @@
 # EnumTextConverter&lt;T&gt; class
 
-Generic version of Enum Text Converter
+A strongly-typed generic version of [`EnumTextConverter`](net472_PropertyGridHelpers.Converters_EnumTextConverter) for handling enums with display text annotations in a PropertyGrid.
 
 ```csharp
 public class EnumTextConverter<T> : EnumTextConverter
@@ -9,7 +9,7 @@ public class EnumTextConverter<T> : EnumTextConverter
 
 | parameter | description |
 | --- | --- |
-| T |  |
+| T | The enumeration type whose members are decorated with [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute). |
 
 ## Public Members
 
@@ -19,10 +19,30 @@ public class EnumTextConverter<T> : EnumTextConverter
 
 ## Remarks
 
-This converter is used to display specialized text in the PropertyGrid where the text is tied to the elements of an Enum. Use the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) to attach the text to the Enum elements. It uses the specified enum type set as a generic type for the class.
+This converter simplifies using [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) on enum members by automatically associating the generic parameter *T* as the enum to convert. This enables the property grid to display friendly names for enum values without requiring manual type configuration.
+
+## Examples
+
+```csharp
+public enum Status
+{
+    [EnumText("Pending Approval")]
+    Pending,
+
+    [EnumText("Approved")]
+    Approved,
+
+    [EnumText("Rejected")]
+    Rejected
+}
+
+[TypeConverter(typeof(EnumTextConverter<Status>))]
+public Status CurrentStatus { get; set; }
+```
 
 ## See Also
 
+* class [EnumTextAttribute](net472_PropertyGridHelpers.Attributes_EnumTextAttribute)
 * class [EnumTextConverter](net472_PropertyGridHelpers.Converters_EnumTextConverter)
 * namespace [PropertyGridHelpers.Converters](net472_PropertyGridHelpers.ConvertersNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)

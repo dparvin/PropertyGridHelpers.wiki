@@ -1,6 +1,6 @@
 # EnumTextConverter.ConvertTo method
 
-Converts to an int or string from an enum.
+Converts the specified enum value to a String or Int32 based on the requested destination type.
 
 ```csharp
 public override object ConvertTo(ITypeDescriptorContext context, CultureInfo culture, object value, 
@@ -9,16 +9,20 @@ public override object ConvertTo(ITypeDescriptorContext context, CultureInfo cul
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
-| culture | The culture. |
-| value | The value. |
-| destinationType | Type of the destination. |
+| context | An optional format context. |
+| culture | Culture information for the conversion. |
+| value | The value to convert, expected to be an enum of the specified type. |
+| destinationType | The target type for conversion (string or int). |
+
+## Return Value
+
+The converted value, or `null` if the input is `null`.
 
 ## Exceptions
 
 | exception | condition |
 | --- | --- |
-| ArgumentException | value is expected to be of type {_enumType}. - value |
+| ArgumentException | Thrown if *value* is not of the expected enum type, or if the destination type is unsupported. |
 
 ## See Also
 

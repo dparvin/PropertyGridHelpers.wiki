@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.PropertyType property
 
-Gets the type of the property.
-
 ```csharp
 public override Type PropertyType { get; }
 ```
-
-## Property Value
-
-The type of the property.
 
 ## See Also
 

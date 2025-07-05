@@ -13,14 +13,14 @@ public class AutoCompleteSetupAttribute : Attribute
 | --- | --- |
 | [AutoCompleteSetupAttribute](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSetupAttribute)(…) | Initializes a new instance of the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) class. (13 constructors) |
 | static [Get](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Get)(…) | Get the [`AutoCompleteSetupAttribute`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute) for the specified context. |
-| [AutoCompleteMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode) { get; } | Gets the mode that controls how suggestions are shown in the UI. |
-| [AutoCompleteSource](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) { get; } | Gets the source of auto-complete suggestions. |
-| [DropDownStyle](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle) { get; } | Gets the style of the drop-down editor. |
-| [Mode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Mode) { get; } | Gets the mode that the attribute was created in. |
-| [ProviderType](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType) { get; } | Gets the type of the provider. |
-| [Values](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values) { get; } | Gets the set of custom string values used for auto-complete suggestions. |
+| [AutoCompleteMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteMode) { get; } | Gets the mode that determines how suggestions appear in the UI as the user types. |
+| [AutoCompleteSource](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) { get; } | Gets the source from which auto-complete suggestions are retrieved. |
+| [DropDownStyle](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_DropDownStyle) { get; } | Gets the style of the drop-down editor used in the UI. |
+| [Mode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Mode) { get; } | Gets the source mode used to determine how auto-complete values were initialized for this attribute. |
+| [ProviderType](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ProviderType) { get; } | Gets the type that provides the source of auto-complete values when [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) is set to `CustomSource`. Typically, this can be an enum type or a class with a static `string[] Values` property. |
+| [Values](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values) { get; } | Gets the set of custom string values used for auto-complete suggestions when [`AutoCompleteSource`](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_AutoCompleteSource) is set to `CustomSource`. |
 | override [ToString](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_ToString)() | Converts to string. |
-| enum [SourceMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute.SourceMode) | Defines the mode for auto-complete suggestions. |
+| enum [SourceMode](net472_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute.SourceMode) | Defines the mode that determines how auto-complete suggestions are provided. |
 
 ## Remarks
 

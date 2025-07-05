@@ -1,6 +1,6 @@
 # FlagCheckedListBox.ValueCommitted event
 
-Event raised when the user indicates they are done editing.
+Occurs when the user has finished editing the selection and commits the current value.
 
 ```csharp
 public event EventHandler ValueCommitted;

@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt;.DisplayText property
 
-Gets the display text.
+Gets the text displayed in the ComboBox for this item.
 
 ```csharp
 public string DisplayText { get; }
@@ -8,7 +8,7 @@ public string DisplayText { get; }
 
 ## Property Value
 
-The display text.
+The human-readable text shown to the user.
 
 ## See Also
 

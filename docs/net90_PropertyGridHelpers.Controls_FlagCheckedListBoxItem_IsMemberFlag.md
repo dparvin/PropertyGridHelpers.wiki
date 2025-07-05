@@ -1,6 +1,6 @@
 # FlagCheckedListBoxItem.IsMemberFlag method
 
-Returns true if this value is a member of the composite bit value
+Determines whether this flag item is a member of the specified composite flag value.
 
 ```csharp
 public bool IsMemberFlag(FlagCheckedListBoxItem composite)
@@ -8,11 +8,11 @@ public bool IsMemberFlag(FlagCheckedListBoxItem composite)
 
 | parameter | description |
 | --- | --- |
-| composite | The composite. |
+| composite | A [`FlagCheckedListBoxItem`](net90_PropertyGridHelpers.Controls_FlagCheckedListBoxItem) representing the composite flags to test against. |
 
 ## Return Value
 
-`true` if flag is member flag the specified composite; otherwise, `false`.
+`true` if this flag is included in the composite; otherwise, `false`.
 
 ## See Also
 

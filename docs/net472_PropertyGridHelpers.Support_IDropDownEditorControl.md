@@ -1,6 +1,6 @@
 # IDropDownEditorControl interface
 
-Interface for a control that can be used to edit a value in a drop-down editor.
+Defines the contract for a control used within a drop-down editor in a property grid.
 
 ```csharp
 public interface IDropDownEditorControl : IDisposable
@@ -10,8 +10,12 @@ public interface IDropDownEditorControl : IDisposable
 
 | name | description |
 | --- | --- |
-| [Value](net472_PropertyGridHelpers.Support_IDropDownEditorControl_Value) { get; set; } | Gets or sets the value to be edited. |
-| event [ValueCommitted](net472_PropertyGridHelpers.Support_IDropDownEditorControl_ValueCommitted) | Event raised when the user indicates they are done editing. |
+| [Value](net472_PropertyGridHelpers.Support_IDropDownEditorControl_Value) { get; set; } | Gets or sets the current value being edited by the drop-down control. |
+| event [ValueCommitted](net472_PropertyGridHelpers.Support_IDropDownEditorControl_ValueCommitted) | Occurs when the user has completed editing and committed the value. |
+
+## Remarks
+
+Implementations of this interface are intended to provide interactive editors that can be hosted inside a drop-down area of a PropertyGrid. The editor control must support assigning and retrieving a value and notify when editing is committed.
 
 ## See Also
 

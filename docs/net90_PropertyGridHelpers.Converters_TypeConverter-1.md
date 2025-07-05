@@ -1,24 +1,47 @@
 # TypeConverter&lt;T&gt; class
 
-Convert a type to another type. Used for expandable objects.
+A generic ExpandableObjectConverter that enables editing of complex types with nested properties directly in a PropertyGrid.
 
 ```csharp
-public class TypeConverter<T> : ExpandableObjectConverter, IDisposable
+public class TypeConverter<T> : ExpandableObjectConverter
 ```
 
 | parameter | description |
 | --- | --- |
-| T | type to convert to or from |
+| T | The type to expand in the property grid. This type should expose public properties to be displayed as editable sub-properties. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
 | [TypeConverter](net90_PropertyGridHelpers.Converters_TypeConverter-1_TypeConverter)() | The default constructor. |
-| override [CanConvertFrom](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertFrom)(…) | Determines whether this instance can convert from the specified context. |
-| override [CanConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertTo)(…) | Determines whether this instance can convert to the specified context. |
-| override [ConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_ConvertTo)(…) | Converts to. |
-| [Dispose](net90_PropertyGridHelpers.Converters_TypeConverter-1_Dispose)() | Releases unmanaged and - optionally - managed resources. |
+| override [CanConvertFrom](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertFrom)(…) |  |
+| override [CanConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_CanConvertTo)(…) |  |
+| override [ConvertFrom](net90_PropertyGridHelpers.Converters_TypeConverter-1_ConvertFrom)(…) | Converts from a string to an instance of *T*, if supported. |
+| override [ConvertTo](net90_PropertyGridHelpers.Converters_TypeConverter-1_ConvertTo)(…) | Converts an object of type *T* to the requested destination type. |
+
+## Remarks
+
+This converter supports:
+
+* Expanding nested objects in the property grid for inline editing.
+* Conversion of *T* to and from string via `ToString()` and optional parsing if *T* implements `IParsable<T>`.
+* Compatibility with .NET 7+ `IParsable<T>` interface when present.
+
+## Examples
+
+```csharp
+public class Size
+{
+    public int Width { get; set; }
+    public int Height { get; set; }
+}
+
+[TypeConverter(typeof(TypeConverter<Size>))]
+public Size MySize { get; set; }
+```
+
+This will allow `MySize` to expand in a property grid with separate editors for `Width` and `Height`.
 
 ## See Also
 

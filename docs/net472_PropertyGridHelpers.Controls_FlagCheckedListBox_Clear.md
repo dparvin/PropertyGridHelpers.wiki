@@ -1,6 +1,6 @@
 # FlagCheckedListBox.Clear method
 
-Clears this instance.
+Removes all items from the checklist and resets its state.
 
 ```csharp
 public void Clear()

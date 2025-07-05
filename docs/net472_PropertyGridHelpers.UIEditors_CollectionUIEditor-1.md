@@ -1,6 +1,6 @@
 # CollectionUIEditor&lt;T&gt; class
 
-Generic class for dealing with a list of items of a specific type
+Provides a strongly-typed collection editor for editing List properties in a PropertyGrid. This allows users to add, remove, and edit items of type *T* using the standard collection editor dialog.
 
 ```csharp
 public class CollectionUIEditor<T> : CollectionEditor
@@ -8,13 +8,17 @@ public class CollectionUIEditor<T> : CollectionEditor
 
 | parameter | description |
 | --- | --- |
-| T | type of item in the list |
+| T | The type of the items in the collection being edited. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [CollectionUIEditor](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1_CollectionUIEditor)() | Initializes a new instance of the [`CollectionUIEditor`](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) class. |
+| [CollectionUIEditor](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1_CollectionUIEditor)() | Initializes a new instance of the [`CollectionUIEditor`](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) class, targeting collections of type List. |
+
+## Remarks
+
+This editor automatically uses a List as the collection type, and supports simple creation of string elements or any other type with a parameterless constructor.
 
 ## See Also
 

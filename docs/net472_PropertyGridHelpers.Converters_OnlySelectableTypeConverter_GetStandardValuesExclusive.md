@@ -1,14 +1,8 @@
 # OnlySelectableTypeConverter.GetStandardValuesExclusive method
 
-Gets the standard values exclusive.
-
 ```csharp
 public override bool GetStandardValuesExclusive(ITypeDescriptorContext context)
 ```
-
-| parameter | description |
-| --- | --- |
-| context | The context. |
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # FlagCheckedListBoxItem.IsFlag property
 
-Returns true if the value corresponds to a single bit being set
+Gets a value indicating whether this item represents a single flag (a single bit set).
 
 ```csharp
 public bool IsFlag { get; }
@@ -8,7 +8,7 @@ public bool IsFlag { get; }
 
 ## Property Value
 
-`true` if this instance is flag; otherwise, `false`.
+`true` if this value has exactly one bit set; otherwise, `false`.
 
 ## See Also
 

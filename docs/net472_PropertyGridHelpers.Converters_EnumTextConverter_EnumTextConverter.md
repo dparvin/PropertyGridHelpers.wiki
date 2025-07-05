@@ -1,6 +1,6 @@
 # EnumTextConverter constructor
 
-Initializes a new instance of the [`EnumTextConverter`](net472_PropertyGridHelpers.Converters_EnumTextConverter) class.
+Initializes a new instance of the [`EnumTextConverter`](net472_PropertyGridHelpers.Converters_EnumTextConverter) class for the given enum type.
 
 ```csharp
 public EnumTextConverter(Type type)
@@ -8,7 +8,13 @@ public EnumTextConverter(Type type)
 
 | parameter | description |
 | --- | --- |
-| type | The type. |
+| type | The target enum type to convert. |
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentNullException | Thrown if *type* is null. |
 
 ## See Also
 

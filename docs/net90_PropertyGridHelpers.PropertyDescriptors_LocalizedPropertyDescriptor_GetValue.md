@@ -1,14 +1,8 @@
 # LocalizedPropertyDescriptor.GetValue method
 
-Gets the value.
-
 ```csharp
 public override object GetValue(object component)
 ```
-
-| parameter | description |
-| --- | --- |
-| component | The component. |
 
 ## See Also
 

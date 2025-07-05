@@ -7,9 +7,9 @@ The PropertyGridHelpers.UIEditors namespace contains UI editors that provide a l
 
 | public type | description |
 | --- | --- |
-| class [AutoCompleteComboBoxEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor-1) | A generic [`AutoCompleteComboBoxEditor`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) for editing enum values in a PropertyGrid. |
-| class [AutoCompleteComboBoxEditor](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) | Provides a UITypeEditor that displays an [`AutoCompleteComboBox`](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox) in a drop-down editor within the PropertyGrid. |
-| class [CollectionUIEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) | Generic class for dealing with a list of items of a specific type |
+| class [AutoCompleteComboBoxEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor-1) | Provides a type-safe [`AutoCompleteComboBoxEditor`](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) for editing enum-based values in a PropertyGrid. This generic variant allows specifying a custom EnumConverter to control display and parsing behavior. |
+| class [AutoCompleteComboBoxEditor](net472_PropertyGridHelpers.UIEditors_AutoCompleteComboBoxEditor) | Provides a UITypeEditor that shows an auto-complete-enabled drop-down list using an [`AutoCompleteComboBox`](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox), allowing quick selection of string values within a PropertyGrid. |
+| class [CollectionUIEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) | Provides a strongly-typed collection editor for editing List properties in a PropertyGrid. This allows users to add, remove, and edit items of type *T* using the standard collection editor dialog. |
 | class [DropDownVisualizer&lt;TControl&gt;](net472_PropertyGridHelpers.UIEditors_DropDownVisualizer-1) | A reusable drop-down UITypeEditor that hosts a custom Windows Forms control to edit a property value. |
 | class [FlagEnumUIEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_FlagEnumUIEditor-1) | A generic UITypeEditor for editing flag-style enums in a PropertyGrid, with support for customized display text using a specified EnumConverter. |
 | class [FlagEnumUIEditor](net472_PropertyGridHelpers.UIEditors_FlagEnumUIEditor) | A reusable UITypeEditor for editing [Flags]-decorated enums in a PropertyGrid using a drop-down checklist. |

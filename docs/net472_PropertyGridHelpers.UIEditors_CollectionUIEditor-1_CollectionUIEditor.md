@@ -1,6 +1,6 @@
 # CollectionUIEditor&lt;T&gt; constructor
 
-Initializes a new instance of the [`CollectionUIEditor`](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) class.
+Initializes a new instance of the [`CollectionUIEditor`](net472_PropertyGridHelpers.UIEditors_CollectionUIEditor-1) class, targeting collections of type List.
 
 ```csharp
 public CollectionUIEditor()

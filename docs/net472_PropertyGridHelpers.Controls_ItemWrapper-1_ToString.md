@@ -1,6 +1,6 @@
 # ItemWrapper&lt;T&gt;.ToString method
 
-Converts to string.
+Returns the display text for this item.
 
 ```csharp
 public override string ToString()
@@ -8,7 +8,7 @@ public override string ToString()
 
 ## Return Value
 
-A String that represents this instance.
+A string containing the [`DisplayText`](net472_PropertyGridHelpers.Controls_ItemWrapper-1_DisplayText).
 
 ## See Also
 

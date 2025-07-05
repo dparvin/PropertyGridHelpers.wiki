@@ -1,15 +1,8 @@
 # TypeConverter&lt;T&gt;.CanConvertTo method
 
-Determines whether this instance can convert to the specified context.
-
 ```csharp
 public override bool CanConvertTo(ITypeDescriptorContext context, Type destinationType)
 ```
-
-| parameter | description |
-| --- | --- |
-| context | The context. |
-| destinationType | Type of the destination. |
 
 ## See Also
 

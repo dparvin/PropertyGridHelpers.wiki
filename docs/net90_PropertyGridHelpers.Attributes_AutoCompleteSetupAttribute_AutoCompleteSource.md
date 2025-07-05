@@ -1,6 +1,6 @@
 # AutoCompleteSetupAttribute.AutoCompleteSource property
 
-Gets the source of auto-complete suggestions.
+Gets the source from which auto-complete suggestions are retrieved.
 
 ```csharp
 public AutoCompleteSource AutoCompleteSource { get; }
@@ -8,11 +8,11 @@ public AutoCompleteSource AutoCompleteSource { get; }
 
 ## Remarks
 
-This determines where the combo box will look to find suggestions, such as:
+Controls where the combo box obtains its suggestions:
 
 * FileSystem – File and directory paths.
 * HistoryList – URL history.
-* CustomSource – Values provided via [`Values`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values).
+* CustomSource – User-supplied values via [`Values`](net90_PropertyGridHelpers.Attributes_AutoCompleteSetupAttribute_Values).
 
 ## See Also
 

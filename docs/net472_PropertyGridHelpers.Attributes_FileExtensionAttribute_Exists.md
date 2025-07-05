@@ -1,6 +1,6 @@
 # FileExtensionAttribute.Exists method
 
-Exists the specified value.
+Checks whether a [`FileExtensionAttribute`](net472_PropertyGridHelpers.Attributes_FileExtensionAttribute) exists on the current property within the given context.
 
 ```csharp
 public static bool Exists(ITypeDescriptorContext context)
@@ -8,7 +8,11 @@ public static bool Exists(ITypeDescriptorContext context)
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The type descriptor context. |
+
+## Return Value
+
+`true` if the attribute is applied; otherwise, `false`.
 
 ## See Also
 

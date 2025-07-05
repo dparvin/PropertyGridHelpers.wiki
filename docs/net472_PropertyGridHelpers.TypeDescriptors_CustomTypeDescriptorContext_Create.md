@@ -1,6 +1,6 @@
 # CustomTypeDescriptorContext.Create method
 
-Creates the context.
+Creates a new [`CustomTypeDescriptorContext`](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext) for the specified type and property name.
 
 ```csharp
 public static ITypeDescriptorContext Create(Type type, string propertyName)
@@ -8,8 +8,12 @@ public static ITypeDescriptorContext Create(Type type, string propertyName)
 
 | parameter | description |
 | --- | --- |
-| type | The type. |
-| propertyName | Name of the property. |
+| type | The type whose property is to be described. |
+| propertyName | The name of the property to describe. |
+
+## Return Value
+
+An instance of [`CustomTypeDescriptorContext`](net472_PropertyGridHelpers.TypeDescriptors_CustomTypeDescriptorContext) representing the requested type and property.
 
 ## See Also
 

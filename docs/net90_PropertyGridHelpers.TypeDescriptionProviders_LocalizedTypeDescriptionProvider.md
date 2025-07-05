@@ -16,7 +16,7 @@ public class LocalizedTypeDescriptionProvider : TypeDescriptionProvider
 | --- | --- |
 | [LocalizedTypeDescriptionProvider](net90_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_LocalizedTypeDescriptionProvider)() | Initializes a new instance of the [`LocalizedTypeDescriptionProvider`](net90_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider) class. |
 | [LocalizedTypeDescriptionProvider](net90_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_LocalizedTypeDescriptionProvider)(…) | Localized Type Description Provider |
-| override [GetTypeDescriptor](net90_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_GetTypeDescriptor)(…) | Gets the type descriptor. |
+| override [GetTypeDescriptor](net90_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider_GetTypeDescriptor)(…) | Returns a custom type descriptor for the specified type and instance, enabling localization or other metadata customization. |
 
 ## Remarks
 

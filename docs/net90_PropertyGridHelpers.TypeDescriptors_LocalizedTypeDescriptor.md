@@ -1,6 +1,6 @@
 # LocalizedTypeDescriptor class
 
-Type Descriptor used to localize property names, categories and descriptions.
+A type descriptor that provides localization for property names, categories, and descriptions.
 
 ```csharp
 public class LocalizedTypeDescriptor : CustomTypeDescriptor
@@ -8,19 +8,15 @@ public class LocalizedTypeDescriptor : CustomTypeDescriptor
 
 | parameter | description |
 | --- | --- |
-| parent | The parent. |
+| parent | The parent ICustomTypeDescriptor to wrap. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [LocalizedTypeDescriptor](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_LocalizedTypeDescriptor)(…) | Type Descriptor used to localize property names, categories and descriptions. |
-| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)() | Gets the properties of the referenced class. |
-| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)(…) | Gets the properties. |
-
-## Remarks
-
-Initializes a new instance of the [`LocalizedTypeDescriptor`](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor) class.
+| [LocalizedTypeDescriptor](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_LocalizedTypeDescriptor)(…) | A type descriptor that provides localization for property names, categories, and descriptions. |
+| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)() | Returns the collection of properties for the current object, using the default attributes. |
+| override [GetProperties](net90_PropertyGridHelpers.TypeDescriptors_LocalizedTypeDescriptor_GetProperties)(…) | Returns the collection of properties for the current object that match the specified attributes, with each property descriptor decorated to support localization. |
 
 ## See Also
 

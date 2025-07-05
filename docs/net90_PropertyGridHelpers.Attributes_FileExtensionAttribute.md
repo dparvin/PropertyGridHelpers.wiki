@@ -1,6 +1,6 @@
 # FileExtensionAttribute class
 
-File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class.
+Specifies a property containing the file extension to use when resolving resource names for an [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor).
 
 ```csharp
 [AttributeUsage(AttributeTargets.Property)]
@@ -9,20 +9,20 @@ public class FileExtensionAttribute : Attribute
 
 | parameter | description |
 | --- | --- |
-| propertyName | Name of the property to get the file extension from. |
+| propertyName | The name of the property on the same object that provides the file extension value. |
 
 ## Public Members
 
 | name | description |
 | --- | --- |
-| [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_FileExtensionAttribute)(…) | File Extension Attribute for modifying the way that resources are loaded into the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class. |
-| static [Get](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Gets the [`FileExtensionAttribute`](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) from the passed context. |
-| [PropertyName](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_PropertyName) { get; } | Gets the name of the property. |
-| static [Exists](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Exists)(…) | Exists the specified value. |
+| [FileExtensionAttribute](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_FileExtensionAttribute)(…) | Specifies a property containing the file extension to use when resolving resource names for an [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor). |
+| static [Get](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Get)(…) | Retrieves the [`FileExtensionAttribute`](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) applied to the property described by the given context, if any. |
+| [PropertyName](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_PropertyName) { get; } | Gets the name of the property containing the file extension. |
+| static [Exists](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute_Exists)(…) | Checks whether a [`FileExtensionAttribute`](net90_PropertyGridHelpers.Attributes_FileExtensionAttribute) exists on the current property within the given context. |
 
 ## Remarks
 
-When this is used on a property to point to an enum that is used to get an image, then this attribute points to a property that contains the file extension. This will work in conjunction with the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) or the [`DynamicPathSourceAttribute`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) and the [`EnumImageAttribute`](net90_PropertyGridHelpers.Attributes_EnumImageAttribute) to form the overall name of the resource to load.
+This attribute is intended for scenarios where an image resource is dynamically constructed from an enum value plus a file extension. It works together with [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute), [`DynamicPathSourceAttribute`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute), and [`EnumImageAttribute`](net90_PropertyGridHelpers.Attributes_EnumImageAttribute) to build a complete resource path for images or icons.
 
 ## See Also
 
