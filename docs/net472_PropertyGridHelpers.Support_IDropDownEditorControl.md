@@ -10,6 +10,8 @@ public interface IDropDownEditorControl : IDisposable
 
 | name | description |
 | --- | --- |
+| [Context](net472_PropertyGridHelpers.Support_IDropDownEditorControl_Context) { get; set; } | Gets or sets the type descriptor context in which the control is being used. |
+| [Culture](net472_PropertyGridHelpers.Support_IDropDownEditorControl_Culture) { get; set; } | Gets or sets the culture to use for localization or formatting. |
 | [Value](net472_PropertyGridHelpers.Support_IDropDownEditorControl_Value) { get; set; } | Gets or sets the current value being edited by the drop-down control. |
 | event [ValueCommitted](net472_PropertyGridHelpers.Support_IDropDownEditorControl_ValueCommitted) | Occurs when the user has completed editing and committed the value. |
 

@@ -1,14 +1,8 @@
 # DropDownVisualizer&lt;TControl&gt;.GetEditStyle method
 
-Gets the edit style.
-
 ```csharp
 public override UITypeEditorEditStyle GetEditStyle(ITypeDescriptorContext context)
 ```
-
-| parameter | description |
-| --- | --- |
-| context | The context. |
 
 ## See Also
 

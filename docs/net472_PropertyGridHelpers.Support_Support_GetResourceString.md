@@ -3,12 +3,13 @@
 Retrieves a localized string from a resource file based on the specified resource key.
 
 ```csharp
-public static string GetResourceString(string resourceKey, Type resourceSource)
+public static string GetResourceString(string resourceKey, CultureInfo culture, Type resourceSource)
 ```
 
 | parameter | description |
 | --- | --- |
 | resourceKey | The key identifying the resource string. |
+| culture | The culture. |
 | resourceSource | The type of the resource class that contains the resource file. |
 
 ## Return Value
@@ -19,6 +20,7 @@ The localized string corresponding to *resourceKey* from the specified *resource
 
 | exception | condition |
 | --- | --- |
+| ArgumentNullException | resourceKey or resourceSource |
 | ArgumentNullException | Thrown if *resourceKey* or *resourceSource* is `null`. |
 
 ## Remarks

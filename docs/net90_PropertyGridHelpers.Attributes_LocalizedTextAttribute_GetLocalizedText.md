@@ -3,11 +3,13 @@
 Resolves and retrieves the localized text for this attribute using the provided target type's associated [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute).
 
 ```csharp
-public string GetLocalizedText(Type targetType)
+public string GetLocalizedText(ITypeDescriptorContext context, CultureInfo culture, Type targetType)
 ```
 
 | parameter | description |
 | --- | --- |
+| context | The context. |
+| culture | The culture. |
 | targetType | The type whose resource path is used to locate the resource class. |
 
 ## Return Value
@@ -18,6 +20,7 @@ The resolved localized string based on the [`ResourceKey`](net90_PropertyGridHel
 
 | exception | condition |
 | --- | --- |
+| InvalidOperationException | ResourcePathAttribute not found on {targetType.FullName} or Resource type '{fullResourcePath}' not found in assembly '{rootNamespace}' |
 | InvalidOperationException | Thrown if the [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute) is missing or if the resource type cannot be located in the assembly. |
 
 ## See Also

@@ -11,7 +11,9 @@ public class FlagCheckedListBox : CheckedListBox, IDropDownEditorControl
 | name | description |
 | --- | --- |
 | [FlagCheckedListBox](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_FlagCheckedListBox)() | Initializes a new instance of the [`FlagCheckedListBox`](net472_PropertyGridHelpers.Controls_FlagCheckedListBox) class. |
+| [Context](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Context) { get; set; } | Gets or sets the type descriptor context in which the control is being used. |
 | [Converter](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Converter) { get; set; } | Gets or sets the EnumConverter used to control how the enum values are displayed in the list. |
+| [Culture](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Culture) { get; set; } | Gets or sets the culture to use for localization or formatting. |
 | [EnumValue](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_EnumValue) { get; set; } | Gets or sets the current enum value represented by the checked items in the list. This property serves as the main interface for binding a flags-based enum to the control. |
 | [Value](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_Value) { get; set; } | Gets or sets the composite enum value represented by the checked items, in a non-generic interface-friendly way. |
 | event [ValueCommitted](net472_PropertyGridHelpers.Controls_FlagCheckedListBox_ValueCommitted) | Occurs when the user has finished editing the selection and commits the current value. |

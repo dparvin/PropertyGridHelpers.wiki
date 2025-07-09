@@ -11,6 +11,8 @@ public class AutoCompleteComboBox : ComboBox, IDropDownEditorControl
 | name | description |
 | --- | --- |
 | [AutoCompleteComboBox](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox_AutoCompleteComboBox)() | Initializes a new instance of the [`AutoCompleteComboBox`](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox) class. |
+| [Context](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox_Context) { get; set; } | Gets or sets the type descriptor context in which the control is being used. |
+| [Culture](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox_Culture) { get; set; } | Gets or sets the culture to use for localization or formatting. |
 | [Value](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox_Value) { get; set; } | Gets or sets the value displayed and edited in the combo box. |
 | event [ValueCommitted](net472_PropertyGridHelpers.Controls_AutoCompleteComboBox_ValueCommitted) | Occurs when the user finishes editing and the value should be committed. |
 

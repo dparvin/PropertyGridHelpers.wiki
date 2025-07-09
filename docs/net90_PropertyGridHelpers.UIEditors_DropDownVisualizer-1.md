@@ -19,7 +19,7 @@ public class DropDownVisualizer<TControl> : UITypeEditor, IDisposable
 | [DropDownControl](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1_DropDownControl) { get; } | The instance of the drop-down control currently used by the editor. This can be configured before editing starts (e.g., setting styles, converters, or event handlers). |
 | [Dispose](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1_Dispose)() | Releases unmanaged and - optionally - managed resources. |
 | override [EditValue](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1_EditValue)(…) | Displays the editor control in a dropdown and returns the updated value after editing completes. |
-| override [GetEditStyle](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1_GetEditStyle)(…) | Gets the edit style. |
+| override [GetEditStyle](net90_PropertyGridHelpers.UIEditors_DropDownVisualizer-1_GetEditStyle)(…) |  |
 
 ## Remarks
 
