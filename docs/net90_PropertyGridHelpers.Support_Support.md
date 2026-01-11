@@ -15,7 +15,7 @@ public static class Support
 | static [GetFileExtension](net90_PropertyGridHelpers.Support_Support_GetFileExtension)(…) | Retrieves the file extension associated with a property, if specified. |
 | static [GetFirstCustomAttribute&lt;T&gt;](net90_PropertyGridHelpers.Support_Support_GetFirstCustomAttribute)(…) | Retrieves the first custom attribute of the specified type applied to the given MemberInfo. |
 | static [GetPropertyInfo](net90_PropertyGridHelpers.Support_Support_GetPropertyInfo)(…) | Retrieves the PropertyInfo for the property described by the specified ITypeDescriptorContext. |
-| static [GetResourcePath](net90_PropertyGridHelpers.Support_Support_GetResourcePath)(…) | Determines the resource path based on the specified property or related data type. |
+| static [GetResourcePath](net90_PropertyGridHelpers.Support_Support_GetResourcePath)(…) | Determines the resource path based on the specified property or related data type, filtered by the specified [`ResourceUsage`](net90_PropertyGridHelpers.Enums_ResourceUsage). |
 | static [GetResourcesNames](net90_PropertyGridHelpers.Support_Support_GetResourcesNames)(…) | Gets the resources names from the assembly where the enum is located. |
 | static [GetResourceString](net90_PropertyGridHelpers.Support_Support_GetResourceString)(…) | Retrieves a localized string from a resource file based on the specified resource key. |
 | static [SetLanguage](net90_PropertyGridHelpers.Support_Support_SetLanguage)(…) | Sets the current thread's culture and UI culture to the specified language identifier. |

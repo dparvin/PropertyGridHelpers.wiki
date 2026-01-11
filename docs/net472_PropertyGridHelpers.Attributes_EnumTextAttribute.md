@@ -12,7 +12,7 @@ public class EnumTextAttribute : Attribute
 | name | description |
 | --- | --- |
 | [EnumTextAttribute](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumTextAttribute)(…) | Initializes a new instance of the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) class. |
-| static [Get](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_Get)(…) | Retrieves the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) applied to the specified enum value. (2 methods) |
+| static [Get](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_Get)(…) | Retrieves the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) applied to the specified enum value. (3 methods) |
 | [EnumText](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_EnumText) { get; } | Gets the custom text associated with the enum field. |
 | static [Exists](net472_PropertyGridHelpers.Attributes_EnumTextAttribute_Exists)(…) | Determines whether the specified enum value has an associated [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute). |
 

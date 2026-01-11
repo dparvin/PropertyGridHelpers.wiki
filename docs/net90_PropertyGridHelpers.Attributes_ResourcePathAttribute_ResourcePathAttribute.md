@@ -1,22 +1,51 @@
 # ResourcePathAttribute constructor
 
-Specifies a resource path for use with the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class.
+Specifies the location of a resource type (e.g., strings, images, cursors) to be used in conjunction with UI editors, type converters, or design-time attributes.
 
 ```csharp
-public ResourcePathAttribute(string resourcePath, string resourceAssembly = null)
+public ResourcePathAttribute(string resourcePath, string resourceAssembly = null, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| resourcePath | The path to the resource. |
-| resourceAssembly | The resource assembly. |
+| resourcePath | The fully qualified name of the resource class (e.g., `"MyApp.Resources.MyStrings"`). |
+| resourceAssembly | Optional assembly name containing the resource. If null, defaults to the calling assembly. |
+| resourceUsage | Optional usage flag to indicate what the resource is used for (e.g., strings, images). Defaults to All. |
 
 ## Remarks
 
-This attribute is applied to properties or enum values to specify the resource path that the [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) should use when displaying images.
+This attribute can be applied to properties, enum types, or classes to associate them with a strongly-typed resource class (e.g., `Properties.Resources`). The optional [`ResourceUsage`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceUsage) flag allows specifying what the path is used for, enabling separation of string resources, image resources, and more. If multiple [`ResourcePathAttribute`](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute)s are applied, the resolution order is:
+
+1. Property-level attributes
+2. Enum type or property type-level attributes
+3. Class-level attributes (declaring type)
+
+## Examples
+
+Example 1: Use for enum text
+
+```csharp
+[ResourcePath("MyNamespace.MyEnumResources", resourceUsage: ResourceUsage.Strings)]
+public enum ButtonType
+{
+    [EnumText("Primary")]
+    Primary,
+    [EnumText("Secondary")]
+    Secondary
+}
+```
+
+Example 2: Separate image path for UI editor
+
+```csharp
+[ResourcePath("MyNamespace.ButtonImages", resourceUsage: ResourceUsage.Images)]
+public enum ButtonType { ... }
+```
 
 ## See Also
 
+* enum [ResourceUsage](net90_PropertyGridHelpers.Enums_ResourceUsage)
 * class [ResourcePathAttribute](net90_PropertyGridHelpers.Attributes_ResourcePathAttribute)
 * namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)

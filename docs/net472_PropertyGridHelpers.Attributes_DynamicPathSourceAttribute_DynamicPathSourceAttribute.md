@@ -3,15 +3,18 @@
 Initializes a new instance of the [`DynamicPathSourceAttribute`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) class.
 
 ```csharp
-public DynamicPathSourceAttribute(string pathPropertyName)
+public DynamicPathSourceAttribute(string pathPropertyName, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| pathPropertyName | Name of the path property. |
+| pathPropertyName | The name of the property (on the same class) that returns a string resource path. |
+| resourceUsage | The kind of resource this path will be used for. Defaults to All. |
 
 ## See Also
 
+* enum [ResourceUsage](net472_PropertyGridHelpers.Enums_ResourceUsage)
 * class [DynamicPathSourceAttribute](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute)
 * namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)

@@ -1,4 +1,4 @@
-# LocalizedEnumTextAttribute.Get method (1 of 2)
+# LocalizedEnumTextAttribute.Get method (1 of 3)
 
 Retrieves the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) applied to the given *value*, if present.
 
@@ -22,7 +22,27 @@ The associated [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attribu
 
 ---
 
-# LocalizedEnumTextAttribute.Get method (2 of 2)
+# LocalizedEnumTextAttribute.Get method (2 of 3)
+
+Gets the specified FieldInfo.
+
+```csharp
+public static LocalizedEnumTextAttribute Get(FieldInfo fi)
+```
+
+| parameter | description |
+| --- | --- |
+| fi | The FieldInfo. |
+
+## See Also
+
+* class [LocalizedEnumTextAttribute](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute)
+* namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
+* assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
+
+---
+
+# LocalizedEnumTextAttribute.Get method (3 of 3)
 
 Retrieves the [`LocalizedEnumTextAttribute`](net472_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) from the given ITypeDescriptorContext, if present.
 

@@ -1,15 +1,15 @@
-# ImageTextUIEditor&lt;T&gt; class
+# ImageTextUIEditor&lt;TEnum&gt; class
 
 A generic UITypeEditor that displays an enumeration with both images and localized text in a drop-down list.
 
 ```csharp
-public class ImageTextUIEditor<T> : ImageTextUIEditor
-    where T : struct, Enum
+public class ImageTextUIEditor<TEnum> : ImageTextUIEditor
+    where TEnum : struct, Enum
 ```
 
 | parameter | description |
 | --- | --- |
-| T | The enumeration type to be edited. This must be a value type constrained to an Enum (except on .NET Framework 3.5). |
+| TEnum | The enumeration type to be edited. This must be a value type constrained to an Enum (except on .NET Framework 3.5). |
 
 ## Public Members
 
@@ -20,7 +20,7 @@ public class ImageTextUIEditor<T> : ImageTextUIEditor
 
 ## Remarks
 
-This class extends [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) and uses the specified generic enum type *T* to simplify application and enforce type safety. It supports localized display names via [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) and image rendering via [`EnumImageAttribute`](net90_PropertyGridHelpers.Attributes_EnumImageAttribute).
+This class extends [`ImageTextUIEditor`](net90_PropertyGridHelpers.UIEditors_ImageTextUIEditor) and uses the specified generic enum type *TEnum* to simplify application and enforce type safety. It supports localized display names via [`LocalizedEnumTextAttribute`](net90_PropertyGridHelpers.Attributes_LocalizedEnumTextAttribute) and image rendering via [`EnumImageAttribute`](net90_PropertyGridHelpers.Attributes_EnumImageAttribute).
 
 This editor is useful for properties where both textual meaning and visual context help the user choose the correct value.
 
@@ -31,12 +31,12 @@ To use this editor for an enum named `ButtonStyle`, define your enum with attrib
 ```csharp
 public enum ButtonStyle
 {
-    [EnumText("Flat"), EnumImage("FlatIcon")]
-    Flat,
-    [EnumText("Raised"), EnumImage("RaisedIcon")]
-    Raised,
-    [EnumText("3D"), EnumImage("ThreeDIcon")]
-    ThreeD
+[EnumText("Flat"), EnumImage("FlatIcon")]
+Flat,
+[EnumText("Raised"), EnumImage("RaisedIcon")]
+Raised,
+[EnumText("3D"), EnumImage("ThreeDIcon")]
+ThreeD
 }
 ```
 

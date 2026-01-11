@@ -1,9 +1,10 @@
 # ResourcePathAttribute class
 
-Specifies a resource path for use with the [`ImageTextUIEditor`](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class.
+Specifies the location of a resource type (e.g., strings, images, cursors) to be used in conjunction with UI editors, type converters, or design-time attributes.
 
 ```csharp
-[AttributeUsage(AttributeTargets.Class | AttributeTargets.Enum | AttributeTargets.Property)]
+[AttributeUsage(AttributeTargets.Class | AttributeTargets.Enum | AttributeTargets.Property, 
+    AllowMultiple = true)]
 public class ResourcePathAttribute : Attribute
 ```
 
@@ -11,38 +12,41 @@ public class ResourcePathAttribute : Attribute
 
 | name | description |
 | --- | --- |
-| [ResourcePathAttribute](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePathAttribute)(…) | Initializes a new instance of the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) class with the specified resource path. |
-| static [Get](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_Get)(…) | Gets the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the specified Enum value. |
+| [ResourcePathAttribute](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePathAttribute)(…) | Initializes a new instance of the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) class, specifying the path, optional assembly name, and usage. |
+| static [Get](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_Get)(…) | Resolves the most appropriate [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the given context and usage. |
 | [ResourceAssembly](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceAssembly) { get; } | Gets the resource assembly. |
 | [ResourcePath](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourcePath) { get; } | Gets the resource path associated with the property or enum value. |
+| [ResourceUsage](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceUsage) { get; } | Gets the intended usage for the resource path (e.g., Strings or Images). Used to filter multiple attributes for different purposes. |
 | [GetAssembly](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_GetAssembly)() | Resolves the assembly object from the stored assembly name. |
 
 ## Remarks
 
-This attribute is applied to properties or enum values to specify the resource path that the [`ImageTextUIEditor`](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor) should use when displaying images. It can also be applied to classes for use with the [`LocalizedTypeDescriptionProvider`](net472_PropertyGridHelpers.TypeDescriptionProviders_LocalizedTypeDescriptionProvider) to specify the resource path for localized text for the Categories, Descriptions and Display names.
+This attribute can be applied to properties, enum types, or classes to associate them with a strongly-typed resource class (e.g., `Properties.Resources`). The optional [`ResourceUsage`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute_ResourceUsage) flag allows specifying what the path is used for, enabling separation of string resources, image resources, and more. If multiple [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute)s are applied, the resolution order is:
+
+1. Property-level attributes
+2. Enum type or property type-level attributes
+3. Class-level attributes (declaring type)
 
 ## Examples
 
+Example 1: Use for enum text
+
 ```csharp
-[ResourcePath(nameof(TestControl))]
-[TypeDescriptionProvider(typeof(LocalizedTypeDescriptionProvider))]
-public partial class TestControl : UserControl
+[ResourcePath("MyNamespace.MyEnumResources", resourceUsage: ResourceUsage.Strings)]
+public enum ButtonType
 {
-    [LocalizedCategory("Category_Layout")]
-    [LocalizedDescription("Description_Scrollbar")]
-    [LocalizedDisplayName("DisplayName_Scrollbar")]
-    [Editor(typeof(FlagEnumUIEditor<EnumTextConverter<ScrollBars>>), typeof(UITypeEditor))]
-    [TypeConverter(typeof(EnumTextConverter<ScrollBars>))]
-    [DefaultValue(ScrollBars.None)]
-    [DesignerSerializationVisibility(DesignerSerializationVisibility.Visible)]
-    [EditorBrowsable(EditorBrowsableState.Always)]
-    [Bindable(true)]
-    public ScrollBars Scrollbars
-    {
-        get => _Scrollbars;
-        set => _Scrollbars = value;
-    }
+    [EnumText("Primary")]
+    Primary,
+    [EnumText("Secondary")]
+    Secondary
 }
+```
+
+Example 2: Separate image path for UI editor
+
+```csharp
+[ResourcePath("MyNamespace.ButtonImages", resourceUsage: ResourceUsage.Images)]
+public enum ButtonType { ... }
 ```
 
 ## See Also

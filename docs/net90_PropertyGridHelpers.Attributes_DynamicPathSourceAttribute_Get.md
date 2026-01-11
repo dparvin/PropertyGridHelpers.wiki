@@ -1,17 +1,30 @@
 # DynamicPathSourceAttribute.Get method
 
-Gets the specified context.
+Resolves the most appropriate [`DynamicPathSourceAttribute`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) for the given context and usage.
 
 ```csharp
-public static DynamicPathSourceAttribute Get(ITypeDescriptorContext context)
+public static DynamicPathSourceAttribute Get(ITypeDescriptorContext context, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The context containing property and instance metadata. |
+| resourceUsage | The intended type of resource (e.g., strings, images) to retrieve the matching attribute. |
+
+## Return Value
+
+The best-matching [`DynamicPathSourceAttribute`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute), or `null` if none found.
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | Thrown if *resourceUsage* is None. |
 
 ## See Also
 
+* enum [ResourceUsage](net90_PropertyGridHelpers.Enums_ResourceUsage)
 * class [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute)
 * namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)

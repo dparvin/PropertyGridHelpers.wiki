@@ -1,30 +1,44 @@
 # DynamicPathSourceAttribute constructor
 
-Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid.
+Specifies that the resource path used to localize or visualize this property should be dynamically retrieved from another property on the same object.
 
 ```csharp
-public DynamicPathSourceAttribute(string pathPropertyName)
+public DynamicPathSourceAttribute(string pathPropertyName, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| pathPropertyName | The name of the property containing the resource path. |
+| pathPropertyName | The name of the property (on the same class) that returns a string resource path. |
+| resourceUsage | The kind of resource this path will be used for. Defaults to All. |
 
 ## Remarks
 
-Typically used for properties of an Enum type in a PropertyGrid, where the enum values are shown in a dropdown and mapped to resources that provide user-friendly display text. The referenced property contains the path to these resources, allowing the user of the property to specify which resource set to use for what is displayed.
+This attribute is useful for making the resource path configurable at runtime or design time, especially when dealing with localized enum values, icons, or other resource-driven behaviors. You can apply multiple [`DynamicPathSourceAttribute`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) instances to a single property, each with a different [`ResourceUsage`](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_ResourceUsage) value to target specific resource types (e.g. strings vs. images). Resolution logic will select the first matching path based on the requested *resourceUsage*.
 
 ## Examples
 
-```csharp
-[DynamicPathSource(nameof(ResourcePath))]
-public MyEnum DisplayProperty { get; set; }
+Example 1: Dynamic string resource binding for enum display
 
-public string ResourcePath { get; set; } = "MyNamespace.Resources";
+```csharp
+[DynamicPathSource(nameof(MyResourcePath), ResourceUsage.Strings)]
+public MyEnum DisplayOption { get; set; }
+
+public string MyResourcePath => "MyApp.Strings.EnumResources";
+```
+
+Example 2: Separate image path for visual enum dropdown
+
+```csharp
+[DynamicPathSource(nameof(ImagePath), ResourceUsage.Images)]
+public MyEnum IconChoice { get; set; }
+
+public string ImagePath => "MyApp.Images.Icons";
 ```
 
 ## See Also
 
+* enum [ResourceUsage](net90_PropertyGridHelpers.Enums_ResourceUsage)
 * class [DynamicPathSourceAttribute](net90_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute)
 * namespace [PropertyGridHelpers.Attributes](net90_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net90_PropertyGridHelpers)

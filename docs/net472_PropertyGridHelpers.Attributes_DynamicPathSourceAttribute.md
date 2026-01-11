@@ -1,9 +1,9 @@
 # DynamicPathSourceAttribute class
 
-Specifies that another property dynamically provides the path to the resources used to display this property in the PropertyGrid.
+Specifies that the resource path used to localize or visualize this property should be dynamically retrieved from another property on the same object.
 
 ```csharp
-[AttributeUsage(AttributeTargets.Property)]
+[AttributeUsage(AttributeTargets.Property, AllowMultiple = true)]
 public class DynamicPathSourceAttribute : Attribute
 ```
 
@@ -12,20 +12,32 @@ public class DynamicPathSourceAttribute : Attribute
 | name | description |
 | --- | --- |
 | [DynamicPathSourceAttribute](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_DynamicPathSourceAttribute)(…) | Initializes a new instance of the [`DynamicPathSourceAttribute`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) class. |
-| static [Get](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_Get)(…) | Gets the specified context. |
-| [PathPropertyName](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_PathPropertyName) { get; } | Gets the name of the path property. |
+| static [Get](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_Get)(…) | Resolves the most appropriate [`DynamicPathSourceAttribute`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) for the given context and usage. |
+| [PathPropertyName](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_PathPropertyName) { get; } | Gets the name of the property that contains the resource path to use for this context. The referenced property should return a string representing a fully qualified resource class name (e.g., `"MyApp.Resources.MyStrings"`). |
+| [ResourceUsage](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_ResourceUsage) { get; } | Indicates what type of resource this path is intended for (e.g., Strings, Images). Used to filter when multiple attributes are present. |
 
 ## Remarks
 
-Typically used for properties of an Enum type in a PropertyGrid, where the enum values are shown in a dropdown and mapped to resources that provide user-friendly display text. The referenced property contains the path to these resources, allowing the user of the property to specify which resource set to use for what is displayed.
+This attribute is useful for making the resource path configurable at runtime or design time, especially when dealing with localized enum values, icons, or other resource-driven behaviors. You can apply multiple [`DynamicPathSourceAttribute`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute) instances to a single property, each with a different [`ResourceUsage`](net472_PropertyGridHelpers.Attributes_DynamicPathSourceAttribute_ResourceUsage) value to target specific resource types (e.g. strings vs. images). Resolution logic will select the first matching path based on the requested resourceUsage.
 
 ## Examples
 
-```csharp
-[DynamicPathSource(nameof(ResourcePath))]
-public MyEnum DisplayProperty { get; set; }
+Example 1: Dynamic string resource binding for enum display
 
-public string ResourcePath { get; set; } = "MyNamespace.Resources";
+```csharp
+[DynamicPathSource(nameof(MyResourcePath), ResourceUsage.Strings)]
+public MyEnum DisplayOption { get; set; }
+
+public string MyResourcePath => "MyApp.Strings.EnumResources";
+```
+
+Example 2: Separate image path for visual enum dropdown
+
+```csharp
+[DynamicPathSource(nameof(ImagePath), ResourceUsage.Images)]
+public MyEnum IconChoice { get; set; }
+
+public string ImagePath => "MyApp.Images.Icons";
 ```
 
 ## See Also

@@ -1,18 +1,21 @@
 # ResourcePathAttribute constructor
 
-Initializes a new instance of the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) class with the specified resource path.
+Initializes a new instance of the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) class, specifying the path, optional assembly name, and usage.
 
 ```csharp
-public ResourcePathAttribute(string resourcePath, string resourceAssembly = null)
+public ResourcePathAttribute(string resourcePath, string resourceAssembly = null, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| resourcePath | The path to the resource. |
-| resourceAssembly | The resource assembly. |
+| resourcePath | The fully qualified name of the resource class (e.g., `"MyApp.Resources.MyStrings"`). |
+| resourceAssembly | Optional assembly name containing the resource. If null, defaults to the calling assembly. |
+| resourceUsage | Optional usage flag to indicate what the resource is used for (e.g., strings, images). Defaults to All. |
 
 ## See Also
 
+* enum [ResourceUsage](net472_PropertyGridHelpers.Enums_ResourceUsage)
 * class [ResourcePathAttribute](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute)
 * namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)

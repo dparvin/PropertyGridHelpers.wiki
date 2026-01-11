@@ -1,4 +1,4 @@
-# ImageTextUIEditor&lt;T&gt; constructor (1 of 2)
+# ImageTextUIEditor&lt;TEnum&gt; constructor (1 of 2)
 
 Initializes a new instance of the [`ImageTextUIEditor`](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class.
 
@@ -8,13 +8,13 @@ public ImageTextUIEditor()
 
 ## See Also
 
-* class [ImageTextUIEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1)
+* class [ImageTextUIEditor&lt;TEnum&gt;](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1)
 * namespace [PropertyGridHelpers.UIEditors](net472_PropertyGridHelpers.UIEditorsNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
 
 ---
 
-# ImageTextUIEditor&lt;T&gt; constructor (2 of 2)
+# ImageTextUIEditor&lt;TEnum&gt; constructor (2 of 2)
 
 Initializes a new instance of the [`ImageTextUIEditor`](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor) class.
 
@@ -28,7 +28,7 @@ public ImageTextUIEditor(string ResourcePath)
 
 ## See Also
 
-* class [ImageTextUIEditor&lt;T&gt;](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1)
+* class [ImageTextUIEditor&lt;TEnum&gt;](net472_PropertyGridHelpers.UIEditors_ImageTextUIEditor-1)
 * namespace [PropertyGridHelpers.UIEditors](net472_PropertyGridHelpers.UIEditorsNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
 

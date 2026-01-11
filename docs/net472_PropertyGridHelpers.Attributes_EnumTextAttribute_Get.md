@@ -1,4 +1,4 @@
-# EnumTextAttribute.Get method (1 of 2)
+# EnumTextAttribute.Get method (1 of 3)
 
 Retrieves the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) applied to the specified enum value.
 
@@ -22,7 +22,27 @@ The [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribut
 
 ---
 
-# EnumTextAttribute.Get method (2 of 2)
+# EnumTextAttribute.Get method (2 of 3)
+
+Gets the specified FieldInfo.
+
+```csharp
+public static EnumTextAttribute Get(FieldInfo fi)
+```
+
+| parameter | description |
+| --- | --- |
+| fi | The FieldInfo. |
+
+## See Also
+
+* class [EnumTextAttribute](net472_PropertyGridHelpers.Attributes_EnumTextAttribute)
+* namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
+* assembly [PropertyGridHelpers](net472_PropertyGridHelpers)
+
+---
+
+# EnumTextAttribute.Get method (3 of 3)
 
 Retrieves the [`EnumTextAttribute`](net472_PropertyGridHelpers.Attributes_EnumTextAttribute) using the supplied type descriptor context.
 

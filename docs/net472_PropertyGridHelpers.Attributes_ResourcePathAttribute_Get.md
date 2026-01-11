@@ -1,17 +1,37 @@
 # ResourcePathAttribute.Get method
 
-Gets the [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the specified Enum value.
+Resolves the most appropriate [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute) for the given context and usage.
 
 ```csharp
-public static ResourcePathAttribute Get(ITypeDescriptorContext context)
+public static ResourcePathAttribute Get(ITypeDescriptorContext context, 
+    ResourceUsage resourceUsage = ResourceUsage.All)
 ```
 
 | parameter | description |
 | --- | --- |
-| context | The context. |
+| context | The descriptor context containing the property and instance metadata. |
+| resourceUsage | The type of resource being requested (e.g., strings, images). |
+
+## Return Value
+
+The best-matching [`ResourcePathAttribute`](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute), or `null` if none found.
+
+## Exceptions
+
+| exception | condition |
+| --- | --- |
+| ArgumentException | Thrown if *resourceUsage* is None. |
+
+## Remarks
+
+The method checks the following in order:
+
+1. Property-level attributes on *context.PropertyDescriptor.PropertyDescriptor*
+2. Type-level attributes on *context.Instance.GetType().Instance.GetType()*
 
 ## See Also
 
+* enum [ResourceUsage](net472_PropertyGridHelpers.Enums_ResourceUsage)
 * class [ResourcePathAttribute](net472_PropertyGridHelpers.Attributes_ResourcePathAttribute)
 * namespace [PropertyGridHelpers.Attributes](net472_PropertyGridHelpers.AttributesNamespace)
 * assembly [PropertyGridHelpers](net472_PropertyGridHelpers)

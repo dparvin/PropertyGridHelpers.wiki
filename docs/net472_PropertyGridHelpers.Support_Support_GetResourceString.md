@@ -20,7 +20,6 @@ The localized string corresponding to *resourceKey* from the specified *resource
 
 | exception | condition |
 | --- | --- |
-| ArgumentNullException | resourceKey or resourceSource |
 | ArgumentNullException | Thrown if *resourceKey* or *resourceSource* is `null`. |
 
 ## Remarks
@@ -32,8 +31,8 @@ This method uses a ResourceManager to retrieve the localized string based on the
 Example usage:
 
 ```csharp
- string message = GetResourceString("WelcomeMessage", typeof(Resources.Messages));
-            Console.WriteLine(message); // Outputs localized message or "WelcomeMessage" if not found
+string message = GetResourceString("WelcomeMessage", typeof(Resources.Messages));
+Console.WriteLine(message); // Outputs localized message or "WelcomeMessage" if not found
 ```
 
 ## See Also

@@ -1,14 +1,10 @@
 # DynamicPathSourceAttribute.PathPropertyName property
 
-Gets the name of the path property.
+Gets the name of the property that contains the resource path to use for this context. The referenced property should return a string representing a fully qualified resource class name (e.g., `"MyApp.Resources.MyStrings"`).
 
 ```csharp
 public string PathPropertyName { get; }
 ```
-
-## Property Value
-
-The name of the path property.
 
 ## See Also
 
